@@ -1504,7 +1504,7 @@ html:not(.lite) .strike--out{height:340vh}
         </div>
       </figure>
       <p class="hero-pos">A cat signed its own machine licence. Work one shift at its desk and find out if it’ll sign yours.</p>
-      <div class="hero-cta mk"><a href="#one-last-page" rel="noopener">☐ I AM A ROBOT</a><a href="https://x.com/IMABOTCaptcha" target="_blank" rel="noopener">TWITTER / X ↗</a><a href="#token" data-copy-ca aria-label="Copy contract address">COPY CA</a></div>
+      <div class="hero-cta mk"><a href="#one-last-page" rel="noopener">☐ I AM A ROBOT</a><a href="https://x.com/IMABOTCaptcha" target="_blank" rel="noopener">TWITTER / X ↗</a><a href="#token" aria-label="Contract address to be announced. View token record.">CA · TBA</a></div>
     </div>
     <div class="exp mk">
       <div class="exp-h"><span>DESK RECORD</span></div>
@@ -1758,11 +1758,11 @@ html:not(.lite) .strike--out{height:340vh}
       <p class="body" style="max-width:52ch">The night shift is open to all visitors. No wallet or token is required. REG-00 receipts are fictional records of your shift and carry no token entitlement.</p>
       <div class="take mk" aria-label="Token release record">
         <div class="line"><span class="n">TICKER</span><span>$IMABOT</span></div>
-        <div class="line"><span class="n">CONTRACT</span><code id="contractAddress" style="overflow-wrap:anywhere;min-width:0">Hguk1yxCLAF1dpGfUwzesBmRbLX5t2MbFGSFjjhbpump</code></div>
+        <div class="line"><span class="n">CONTRACT</span><span>Official address pending.</span></div>
       </div>
       <div class="crs-b">
         <a class="cta mk" href="https://x.com/IMABOTCaptcha" target="_blank" rel="noopener">TWITTER / X ↗</a>
-        <button class="cta cta-q mk" type="button" data-copy-ca>COPY CA</button>
+        <button class="cta cta-q mk" type="button" disabled aria-label="Contract address to be announced">CA · TBA</button>
         <a class="cta cta-q mk" href="#course">READ FILE 000 →</a>
       </div>
     </div>
@@ -4136,25 +4136,4 @@ html:not(.lite) .strike--out{height:340vh}
     close(); label(); b.classList.remove('dxgo'); void b.offsetWidth; b.classList.add('dxgo'); });
   label();
 })();</script>
-<script>
-  document.querySelectorAll('[data-copy-ca]').forEach(function(button){
-    button.addEventListener('click', async function(event){
-      event.preventDefault();
-      const address = document.getElementById('contractAddress');
-      try {
-        await navigator.clipboard.writeText(address.textContent);
-        button.textContent = 'CA COPIED';
-        clearTimeout(button.copyTimer);
-        button.copyTimer = setTimeout(function(){ button.textContent = 'COPY CA'; }, 2000);
-      } catch {
-        address.scrollIntoView({block:'center'});
-        const selection = window.getSelection();
-        const range = document.createRange();
-        range.selectNodeContents(address);
-        selection.removeAllRanges();
-        selection.addRange(range);
-      }
-    });
-  });
-</script>
 <script src="plate/shift.js"></script></body></html>
