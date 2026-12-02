@@ -1389,9 +1389,9 @@ body{font-size:13px}
 .mk{font-size:10.5px}
 .vl-step,.vl-opt span,.vl-name,.vl-why,.pass-top,.wk-key,.wd-c span,.fam-c div,.xg{font-size:10.5px}
 .tgt-l,.pass-hint,.hp-t,.wd-h{font-size:10px}
-/* desktop: the zoom lands on paper at 57% of the section, then the awards slide up over the blank sheet, no dead scroll */
+/* The profile follows the ink transition as the paper comes into view. */
 html:not(.lite) .strike--out{height:340vh}
-html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background:var(--paper);transform:translateZ(0)}
+@media(prefers-reduced-motion:no-preference){html:not(.lite) .strike--out + #about{margin-top:-100vh;position:relative;z-index:2;background:var(--paper);transform:translateZ(0)}}
 .case{--ink-t:var(--ink)}
 </style>
 
@@ -1559,7 +1559,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       <path class="br" pathlength="1" d="M50 37 L42.5 45 L44.5 46.6 L37 56"></path>
       <path class="br" pathlength="1" d="M45 51 L55.5 58 L53.6 59.6 L59.5 66.5"></path>
     </svg>
-    <div class="strike-label mk" id="strikeLabel">03 — SELECTED WORK</div>
+    <div class="strike-label mk" id="strikeLabel">03 — NIGHT SHIFT INTAKE</div>
   </div>
 </div>
 
@@ -1595,7 +1595,29 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
   </div>
 </section>
 
-<hr class="rule">
+<div class="strike strike--out" aria-hidden="true">
+  <div class="strike-stick">
+    <div class="strike-fill"></div>
+    <div class="strike-flash"></div>
+    <div class="strike-ring"></div>
+    <svg class="bolt" viewbox="0 0 100 100" preserveaspectratio="xMidYMid slice">
+      <path class="main" pathlength="1" d="M30 -4 L24 9 L27.5 10.5 L19 24 L22.5 25.5 L14 40"></path>
+      <path class="main origin" pathlength="1" d="M55 -4 L49 10 L52.5 11.6 L43 27 L47 28.8 L38 44 L42 46 L35 60 L40 62 L33 78"></path>
+      <path class="main" pathlength="1" d="M86 -4 L80 10 L83 11.5 L74 27 L77.5 28.5 L68 45 L72 47 L64 60"></path>
+      <path class="br" pathlength="1" d="M49 10 L57 19 L55 20.5 L62 31"></path>
+      <path class="br" pathlength="1" d="M43 27 L35 34 L37 35.6 L30 45"></path>
+      <path class="br" pathlength="1" d="M74 27 L82 36 L80.5 37.5 L86 46"></path>
+      <path class="br" pathlength="1" d="M38 44 L46 52 L44.5 53.5 L50 62"></path>
+    </svg>
+    <div class="ldr">
+      <div class="ldr-row">
+        <svg class="ic-l"><use href="#m-typ"></use></svg><svg class="ic-l"><use href="#m-brd"></use></svg><svg class="ic-l"><use href="#m-3d"></use></svg>
+      </div>
+      <div class="ldr-c mk"><span>INTAKE</span><span class="ldr-n">00</span><span>/ 03 CASE FILES</span></div>
+    </div>
+    <div class="strike-label mk">04 — MACHINE REGISTRY</div>
+  </div>
+</div>
 
 <section class="field about" id="about">
   <div class="sheet grid">
