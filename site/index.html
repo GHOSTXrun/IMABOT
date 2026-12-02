@@ -2855,7 +2855,7 @@ html:not(.lite) .strike--out{height:340vh}
       else rLn.textContent = myRank ? (myRank === 1 ? 'YOU HOLD №1 · THE PRESS PRINTS YOUR BEST SHOT' : 'YOUR LINE: ' + pad(myRank, 2) + ' / 20') : 'TOP 20 GET A RANK ON THEIR SLIP · №1 GETS THE BEST SHOT';
       nextRival();
       var top = board[0];
-      rangeRec.textContent = top ? 'RECORD ' + pad(top.score, 3) + ' · ' + top.name : (best ? 'YOUR BEST ' + pad(best, 3) : '');
+      if(rangeRec) rangeRec.textContent = top ? 'RECORD ' + pad(top.score, 3) + ' · ' + top.name : (best ? 'YOUR BEST ' + pad(best, 3) : '');
       var li0 = rL.querySelector('li.me'); if(li0 && !rpt.hidden) li0.scrollIntoView({ block: 'nearest' });
     }
     /* the next reachable line: how many points to pass the one above you */
