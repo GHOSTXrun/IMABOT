@@ -51,10 +51,12 @@
   function render() {
     const complete = !shift.picks.includes(null);
     $('#auditNotice').hidden = !complete;
+    $('#vl').hidden = !shift.done;
+    const filed = shift.picks.filter(pick => pick !== null).length;
     const log = cases.map((entry,i) => {
       const pick = shift.picks[i];
       const label = pick === null ? 'Awaiting stamp' : entry.choices[pick];
-      $('[data-file-state="' + i + '"]').textContent = pick === null ? 'Awaiting your stamp.' : 'STAMPED / ' + label;
+      $('[data-file-state="' + i + '"]').textContent = pick === null ? 'Awaiting your stamp.' : 'STAMP FILED · ' + filed + ' OF 3 / ' + label;
       $('[data-log="' + i + '"]').textContent = entry.title + ' · ' + label;
       return entry.code + ' / ' + label;
     });

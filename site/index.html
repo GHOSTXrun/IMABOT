@@ -1101,7 +1101,7 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
 .vl-paper{z-index:1}
 .vl-slot{min-height:150px}
 .vl-done{display:grid;gap:12px;width:100%;margin-top:14px}
-.vl-done[hidden],.vl-done [hidden],#orderForm [hidden]{display:none!important}
+.nav-slip[hidden],.vl[hidden],.vl-hint[hidden],.vl-done[hidden],.vl-done [hidden],#orderForm [hidden]{display:none!important}
 .vl-name{display:grid;gap:4px;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase}
 .vl-name span{opacity:.85}
 .vl-name input{font:inherit;font-family:var(--display);font-size:18px;letter-spacing:.04em;color:var(--ink-t);background:transparent;border:0;border-bottom:1.5px solid var(--ink);padding:4px 0 6px;outline:none;width:100%;text-transform:uppercase}
@@ -1458,13 +1458,12 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
 <header class="bar mk">
   <div class="sheet">
     <a href="#top" class="brand" aria-label="Machine Registry · back to top"><img src="officer.webp" alt="Officer Carbon" style="display:block;width:27px;height:27px;object-fit:cover;border:1px solid currentColor"></a>
-    <a class="sw" href="https://seifrinat.com/" target="_blank" rel="noopener" aria-label="Original Marking Sheet by Rinat Seif"><span class="sw-t" aria-hidden="true"><i></i></span><span data-ru="ОРИГИНАЛ ↗">ORIGINAL TEMPLATE ↗</span></a>
     <nav aria-label="Разделы" id="nav">
       <a href="#work">CASES</a>
-      <a href="#awards" data-ru="НАГРАДЫ">AWARDS</a>
+      <a href="#course">FILE 000</a>
       <a href="#about" data-ru="ОБО МНЕ">ABOUT</a>
-      <a href="#process" data-ru="ПРОЦЕСС">PROCESS</a>
-      <button type="button" class="nav-slip" id="navDx" aria-haspopup="dialog" aria-controls="dxPop" aria-expanded="false">✦ YOUR DIAGNOSIS</button>
+      <a href="#token">$IMABOT</a>
+      <button hidden type="button" class="nav-slip" id="navDx" aria-haspopup="dialog" aria-controls="dxPop" aria-expanded="false">✦ YOUR DIAGNOSIS</button>
       <a href="#contact" class="cta-nav">MY SHIFT</a>
       <button class="menu-t" type="button" aria-expanded="false" aria-controls="nav" data-ru="ИНДЕКС">INDEX</button>
       <button class="snd mk" id="sndBtn" type="button" aria-pressed="false" aria-label="Sound"><svg viewbox="0 0 20 16" aria-hidden="true"><path d="M2 6 H5 L9 2.5 V13.5 L5 10 H2 Z"></path><path class="w1" d="M12 5.5 Q14 8 12 10.5"></path><path class="w2" d="M14.5 3.5 Q18 8 14.5 12.5"></path></svg><span class="snd-l" data-ru="ЗВУК">SOUND</span> <span class="snd-t">OFF</span></button>
@@ -1505,7 +1504,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         </div>
       </figure>
       <p class="hero-pos">A cat signed its own machine licence. Work one shift at its desk and find out if it’ll sign yours.</p>
-      <div class="hero-cta mk"><a href="#one-last-page" rel="noopener">☐ I AM A ROBOT</a><a href="#work">SEE THE FILES ↓</a><a href="#vl">MY RECEIPT</a></div>
+      <div class="hero-cta mk"><a href="#one-last-page" rel="noopener">☐ I AM A ROBOT</a></div>
     </div>
     <div class="exp mk">
       <div class="exp-h"><span>DESK RECORD</span></div>
@@ -1572,7 +1571,6 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     </div>
     <div class="reg">
       <h2 class="lead" style="margin-bottom:16px">Night shift intake</h2>
-      <div class="wk-key mk" aria-label="Key to the marks"><span class="wk-kh" data-ru="КЛЮЧ К ЗНАКАМ">KEY</span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-sel"></use></svg><span data-ru="Главная работа">Flagship work</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-typ"></use></svg><span data-ru="Типографика и шрифтовой дизайн">Typography and type design</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg><span data-ru="Айдентика">Brand identity</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg><span data-ru="Генеративный продакшн">Generative production</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg><span data-ru="Объекты и 3D">Objects and 3D</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg><span data-ru="Иллюстрация и персонажи">Illustration and characters</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span data-ru="Полученная награда">Award received</span></span></div>
       <a class="job" href="#one-last-page" data-case="one-last-page" data-ref="P-17" data-name="One Last Page" data-year="2026" data-mark="m-typ" aria-label="One Last Page, opens the case sheet" data-video="plate/one-last-page.mp4">
         <span class="n mk">[01]</span>
         <span class="t">One Last Page</span>
@@ -1593,185 +1591,11 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         <span class="t">Founding Licence</span>
         <span class="c">FILE 000 · REGISTRY ARCHIVE</span>
       </a>
-      <div class="mk" style="margin:28px 0 8px">REFERENCE ARCHIVE · ORIGINAL WORK BY RINAT SEIF</div><a class="job" href="#ivi-sans" data-case="ivi-sans" data-ref="IVI-SB" data-name="ivi Sans · Display &amp; Base" data-year="2026" data-mark="m-typ" data-video="https://seifrinat.com/media/ivi.mp4">
-        <span class="n mk">[01]</span>
-        <span class="t">ivi Sans · Display &amp; Base<svg class="ic" aria-label="flagship"><use href="#m-sel"></use></svg></span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-typ"></use></svg>TYPE / BRAND · 2026</span>
-      </a>
-      <a class="job" href="#ivi-icons" data-case="ivi-icons" data-ref="IVI-IL" data-name="ivi — Icons &amp; characters" data-year="2024" data-mark="m-ill" data-video="https://seifrinat.com/media/ivi-icons.mp4">
-        <span class="n mk">[02]</span>
-        <span class="t">ivi — Icons &amp; characters</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg>ILLUSTRATION / 3D / BRAND · 2024</span>
-      </a>
-      <a class="job" href="#avito" data-case="avito" data-ref="AVT-AN" data-name="Avito — Animals" data-year="2025" data-mark="m-ill" data-video="https://seifrinat.com/media/avito.mp4">
-        <span class="n mk">[03]</span>
-        <span class="t">Avito — Animals</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg>ILLUSTRATION SYSTEM · 2025</span>
-      </a>
-      <a class="job" href="#whos-where" data-case="whos-where" data-ref="WHO-WH" data-name="Who's Where" data-year="2024" data-mark="m-brd" data-video="https://seifrinat.com/media/who.mp4">
-        <span class="n mk">[04]</span>
-        <span class="t">Who's Where</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>IDENTITY · 2024</span>
-      </a>
-      <a class="job" href="#nebius" data-case="nebius" data-ref="NBS-FC" data-name="Nebius — Frosted Core" data-year="2025" data-mark="m-3d" data-video="https://seifrinat.com/media/nebius.mp4">
-        <span class="n mk">[05]</span>
-        <span class="t">Nebius — Frosted Core</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg>3D / BRAND SYSTEM · 2025</span>
-      </a>
-      <a class="job" href="#ivi-merch" data-case="ivi-merch" data-ref="IVI-MR" data-name="ivi — Merch collection" data-year="2024" data-mark="m-brd" data-video="https://seifrinat.com/media/merch.mp4">
-        <span class="n mk">[06]</span>
-        <span class="t">ivi — Merch collection</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>MERCH / BRAND · 2024</span>
-      </a>
-      <a class="job" href="#street-matter" data-case="street-matter" data-ref="STR-MT" data-name="Street Matter" data-year="2026" data-mark="m-3d" data-video="https://seifrinat.com/media/street.mp4">
-        <span class="n mk">[07]</span>
-        <span class="t">Street Matter</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg>AI / 3D · 2026</span>
-      </a>
-      <a class="job" href="#ivi-showreel" data-case="ivi-showreel" data-ref="IVI-NS" data-name="ivi — Neural showreel" data-year="2023" data-mark="m-gen" data-video="https://seifrinat.com/media/showreel.mp4">
-        <span class="n mk">[08]</span>
-        <span class="t">ivi — Neural showreel</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>AI / MOTION · 2023</span>
-      </a>
-      <a class="job" href="https://designwarmups.com/" target="_blank" rel="noopener" data-ref="DWU-BS" data-name="Design Warm-ups" data-desc="A free educational project since 2023: industry leads bring real briefs to a community of 3,000 designers who solve them together." data-desc-ru="Бесплатный образовательный проект с 2023 года: лиды индустрии приносят реальные брифы сообществу из 3 000 дизайнеров, и они решают их вместе." data-role="FOUNDER · CURATOR" data-role-ru="ОСНОВАТЕЛЬ · КУРАТОР" data-year="2024" data-mark="m-brd" data-video="https://seifrinat.com/media/dw.mp4">
-        <span class="n mk">[09]</span>
-        <span class="t">Design Warm-ups</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>COMMUNITY · EDUCATION · 2024—</span>
-      </a>
-      <a class="job" href="#xsolla-gas" data-case="xsolla-gas" data-ref="XSL-GS" data-name="Xsolla Gas" data-year="2026" data-mark="m-gen" data-video="https://seifrinat.com/media/xsolla.mp4">
-        <span class="n mk">[10]</span>
-        <span class="t">Xsolla Gas</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>PRODUCT CONCEPT / AI · 2026</span>
-      </a>
-      <a class="job" href="#togliatti" data-case="togliatti" data-ref="TGL-OS" data-name="Togliatti. The Other Side" data-year="2026" data-mark="m-gen" data-video="https://seifrinat.com/media/togliatti.mp4">
-        <span class="n mk">[11]</span>
-        <span class="t">Togliatti. The Other Side</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>WEB / AI · 2026</span>
-      </a>
-      <div class="mk" style="margin:34px 0 4px;opacity:.55">ALSO ON FILE</div>
-      <a class="job" href="#ivi-numbers" data-case="ivi-numbers" data-ref="IVI-NM" data-name="ivi — Numbers made by AI" data-year="2024" data-mark="m-gen" data-video="https://seifrinat.com/media/numbers.mp4">
-        <span class="n mk">[12]</span>
-        <span class="t">ivi — Numbers made by AI</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>AI / CRM · 2024</span>
-      </a>
-      <a class="job" href="#celestial" data-case="celestial" data-ref="CLS-CY" data-name="Celestial Cyber: Prophecy" data-year="2023" data-mark="m-gen" data-video="https://seifrinat.com/media/celestial.mp4">
-        <span class="n mk">[13]</span>
-        <span class="t">Celestial Cyber: Prophecy</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>AI TRAILER · 2023</span>
-      </a>
-      <a class="job" href="https://www.behance.net/gallery/71175843/Logofolio-15-19" target="_blank" rel="noopener" data-ref="LGF-19" data-name="Logofolio" data-desc="Selected logos and marks from 2015–2019: studios, events, products and personal brands." data-desc-ru="Избранные логотипы и знаки 2015–2019: студии, события, продукты и личные бренды." data-role="LOGO DESIGNER" data-role-ru="ДИЗАЙНЕР ЛОГОТИПОВ" data-year="2015—19" data-mark="m-brd" data-video="https://seifrinat.com/media/logofolio.mp4">
-        <span class="n mk">[14]</span>
-        <span class="t">Logofolio</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>LOGOS · 2015—19</span>
-      </a>
-      <div class="mk" style="margin:34px 0 4px;opacity:.55" data-ru="ВНЕ РАБОТЫ">OFF THE CLOCK</div>
-      <a class="job" href="#hauricki" data-case="hauricki" data-ref="HAU-WW" data-name="Hauricki · Wall Writings" data-year="2026" data-mark="m-ill" data-video="https://seifrinat.com/media/hauricki.mp4">
-        <span class="n mk">[15]</span>
-        <span class="t">Hauricki · Wall Writings</span>
-        <span class="c"><svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg><span data-ru="ЖИВОПИСЬ / ВЫСТАВКА · 2026">PAINTING / SOLO SHOW · 2026</span></span>
-      </a>
-      <div class="mk hint-h" style="margin-top:22px;opacity:.6" data-ru="НАВЕДИТЕ НА ПРОЕКТ ДЛЯ ПРЕВЬЮ · НАЖМИТЕ, ЧТОБЫ ОТКРЫТЬ ЛИСТ">HOVER A PROJECT TO PREVIEW · CLICK TO OPEN ITS SHEET</div><div class="mk hint-t" style="margin-top:22px;opacity:.6" data-ru="НАЖМИТЕ НА ПРОЕКТ, ЧТОБЫ ОТКРЫТЬ ЛИСТ">TAP A PROJECT TO OPEN ITS SHEET</div>
-      <a class="cta mk" href="#contact">END YOUR SHIFT →</a>
-    </div>
-  </div>
-</section>
-
-<div class="strike strike--out" aria-hidden="true">
-  <div class="strike-stick">
-    <div class="strike-fill"></div>
-    <div class="strike-flash"></div>
-    <div class="strike-ring"></div>
-    <svg class="bolt" viewbox="0 0 100 100" preserveaspectratio="xMidYMid slice">
-      <path class="main" pathlength="1" d="M30 -4 L24 9 L27.5 10.5 L19 24 L22.5 25.5 L14 40"></path>
-      <path class="main origin" pathlength="1" d="M55 -4 L49 10 L52.5 11.6 L43 27 L47 28.8 L38 44 L42 46 L35 60 L40 62 L33 78"></path>
-      <path class="main" pathlength="1" d="M86 -4 L80 10 L83 11.5 L74 27 L77.5 28.5 L68 45 L72 47 L64 60"></path>
-      <path class="br" pathlength="1" d="M49 10 L57 19 L55 20.5 L62 31"></path>
-      <path class="br" pathlength="1" d="M43 27 L35 34 L37 35.6 L30 45"></path>
-      <path class="br" pathlength="1" d="M74 27 L82 36 L80.5 37.5 L86 46"></path>
-      <path class="br" pathlength="1" d="M38 44 L46 52 L44.5 53.5 L50 62"></path>
-    </svg>
-    <div class="ldr">
-      <div class="ldr-row">
-        <svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg><svg class="ic-l"><use href="#m-awd"></use></svg>
-      </div>
-      <div class="ldr-c mk"><span>CERT</span><span class="ldr-n">00</span><span>/ 11 AWARDS · 2023—2026</span></div>
-    </div>
-    <div class="strike-label mk">04 — RECOGNITION</div>
-  </div>
-</div>
-
-<section class="field" id="awards">
-  <div class="sheet grid">
-    <div class="aw">
-      <div class="aw-l"><span class="n mk">2026</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span><a href="https://www.cssdesignawards.com/sites/rinat-seif/49997/" target="_blank" rel="noopener" style="color:inherit">CSS Design Awards, Special Kudos</a><em>Portfolio site · judges’ score 7.66 · UI 7.66 / UX 7.62 / Innovation 7.70</em></span></div>
-      <div class="aw-l"><span class="n mk">2026</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span><a href="https://www.red-dot.org/project/ivi-sans-base-how-ivis-signature-typeface-found-its-match-92149" target="_blank" rel="noopener" style="color:inherit">Red Dot Award, Winner</a><em>Brands &amp; Communication · ivi Sans Base · ivi design team</em></span></div>
-      <div class="aw-l"><span class="n mk">2025</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Dprofile, Best Project<em>Illustration · 1,000+ submissions</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>MUSE Creative Awards, Gold<em>Corporate identity · 8,500+ entries</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Indigo Design Award, Gold<em>Typography</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Indigo Design Award, Silver<em>Branding</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Sreda Design Festival, Gold<em>Typography in identity</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Sreda Design Festival, Gold<em>Innovative design in advertising</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Sreda Design Festival, Silver<em>ivi design showreel</em></span></div>
-      <div class="aw-l"><span class="n mk">2024</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Sreda Design Festival, Organizers' Choice<em>ivi design showreel</em></span></div>
-      <div class="aw-l"><span class="n mk">2023</span><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span>Sreda Design Festival, Gold<em>ivi design showreel</em></span></div>
-    </div>
-    <div class="aw-side mk" data-plx="0.14">
-      <div>04</div>
-      <div style="opacity:.45;margin-bottom:16px">ORIGINAL TEMPLATE / RINAT SEIF · RECOGNITION</div>
-      <div class="lgs" aria-label="Awarding bodies">
-        <span class="lg" role="img" aria-label="Red Dot winner 2026" style="--m:var(--lg-reddot);--r:401/214;--h:58px"></span>
-        <span class="lg" role="img" aria-label="MUSE Creative Awards" style="--m:var(--lg-muse);--r:486/160;--h:34px"></span>
-        <span class="lg" role="img" aria-label="Indigo Design Award" style="--m:var(--lg-indigo);--r:320/118;--h:28px"></span>
-        <span class="lg" role="img" aria-label="Dprofile" style="--m:var(--lg-dprofile);--r:1;--h:44px"></span>
-        <span class="lg" role="img" aria-label="Sreda Design Festival" style="--m:var(--lg-sreda);--r:1;--h:66px"></span>
-      </div>
-      <div class="stamp">
-        <span>CSSDA ×1</span><span>RED DOT ×1</span><span>MUSE ×1</span><span>DPROFILE ×1</span><span>INDIGO ×2</span><span>SREDA ×5</span>
-      </div>
     </div>
   </div>
 </section>
 
 <hr class="rule">
-
-<section class="field">
-  <div class="sheet grid">
-    <div class="reg-side mk" data-plx="0.18">
-      <div>05</div>
-      <div style="opacity:.45">ORIGINAL TEMPLATE / RINAT SEIF · TALKS &amp; PRESS</div>
-    </div>
-    <div class="press">
-      <a href="https://www.youtube.com/live/p1eMJRkOyGQ" target="_blank" rel="noopener">
-        <span class="mk">TALK · 2026 · 8,500+ VIEWS ↗</span>
-        <strong>AI in design: visuals that don't look AI-generated</strong>
-      </a>
-      <a href="https://polakohedonist.club/en/events/the-grill-design-festival-impacthub-belgrade-2025-08-30-14-00-1" target="_blank" rel="noopener">
-        <span class="mk">TALK · 2025 ↗</span>
-        <strong>The Grill Design Festival, Belgrade</strong>
-      </a>
-      <a href="https://design.hse.ru/news/3464" target="_blank" rel="noopener">
-        <span class="mk">TALK · 2024 ↗</span>
-        <strong>Education in IT, HSE Creative Hub</strong>
-      </a>
-      <a href="https://vc.ru/ai/3235819-gid-po-tolyatti-s-kartoy-i-zvukom" target="_blank" rel="noopener">
-        <span class="mk" data-ru="СТАТЬЯ · 2026 · VC.RU ↗">ARTICLE · 2026 · VC.RU ↗</span>
-        <strong data-ru="Один дизайнер, AI и родной город: гид по Тольятти">One designer, AI and a home town: the Togliatti guide</strong>
-      </a>
-      <a href="https://www.techtimes.com/articles/319814/20260708/lessons-other-tech-industries-can-learn-design-warm-ups-education-through-practice-industry.htm" target="_blank" rel="noopener">
-        <span class="mk">PRESS · 2026 · TECH TIMES ↗</span>
-        <strong>Lessons from Design Warm-ups</strong>
-      </a>
-      <a href="https://www.cossa.ru/trends/336720/" target="_blank" rel="noopener">
-        <span class="mk">PRESS · 2024 · COSSA ↗</span>
-        <strong>What is happening to the design market after AI</strong>
-      </a>
-      <a href="https://designwarmups.com/" target="_blank" rel="noopener">
-        <span class="mk">COMMUNITY · 3,000+ ↗</span>
-        <strong>Design Warm-ups, founder and curator</strong>
-      </a>
-    </div>
-  </div>
-</section>
 
 <section class="field about" id="about">
   <div class="sheet grid">
@@ -1810,55 +1634,6 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         </aside>
         </div></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<section class="field" id="process">
-  <div class="sheet grid">
-    <div class="reg-side mk" data-plx="0.18">
-      <div>07</div>
-      <div style="opacity:.45" data-ru="ПРОЦЕСС">PROCESS</div>
-    </div>
-    <div class="reg" style="grid-column:2 / span 8">
-      <p class="lead" style="margin-bottom:16px">Four steps. One signed receipt.</p>
-      <p class="body" style="max-width:54ch">The rulebook tells each machine what to do. The night desk decides when it is worth making an exception. Follow a stage to see how Carbon records the shift.</p>
-      <div class="flow">
-        <svg viewbox="0 0 1000 360" aria-hidden="true">
-          <g class="tags">
-            <rect x="262" y="4" width="76" height="22"></rect><text x="300" y="19" data-ru="БРИФ">BRIEF</text>
-            <rect x="530" y="4" width="80" height="22"></rect><text x="570" y="19" data-ru="ЭТАП">STAGE</text>
-            <rect x="880" y="4" width="110" height="22"></rect><text x="935" y="19" data-ru="ГОТОВНОСТЬ">READY</text>
-          </g>
-          <path class="ln" d="M0 190 H300"></path>
-          <g class="br" data-i="0" data-p="25"><path class="ln" d="M300 190 C 420 190, 410 70, 520 70 M820 70 H852"></path><rect class="hit" x="520" y="48" width="470" height="44"></rect><text class="lbl" x="530" y="75">Intake</text><g transform="translate(852 56)"><circle class="disc" cx="14" cy="14" r="17"></circle><use href="#m-loc" width="28" height="28"></use></g><path class="mt-bg" d="M890 70 H990"></path><path class="mt" d="M890 70 H990" pathlength="1"></path><text class="pct" x="990" y="61">25%</text></g>
-          <g class="br" data-i="1" data-p="50"><path class="ln" d="M300 190 C 420 190, 410 150, 520 150 M820 150 H852"></path><rect class="hit" x="520" y="128" width="470" height="44"></rect><text class="lbl" x="530" y="155">Inspect</text><g transform="translate(852 136)"><circle class="disc" cx="14" cy="14" r="17"></circle><use href="#m-brd" width="28" height="28"></use></g><path class="mt-bg" d="M890 150 H990"></path><path class="mt" d="M890 150 H990" pathlength="1"></path><text class="pct" x="990" y="141">50%</text></g>
-          <g class="br" data-i="2" data-p="75"><path class="ln" d="M300 190 C 420 190, 410 230, 520 230 M820 230 H852"></path><rect class="hit" x="520" y="208" width="470" height="44"></rect><text class="lbl" x="530" y="235">Stamp</text><g transform="translate(852 216)"><circle class="disc" cx="14" cy="14" r="17"></circle><use href="#m-gen" width="28" height="28"></use></g><path class="mt-bg" d="M890 230 H990"></path><path class="mt" d="M890 230 H990" pathlength="1"></path><text class="pct" x="990" y="221">75%</text></g>
-          <g class="br" data-i="3" data-p="100"><path class="ln" d="M300 190 C 420 190, 410 310, 520 310 M820 310 H852"></path><rect class="hit" x="520" y="288" width="470" height="44"></rect><text class="lbl" x="530" y="315">Handover</text><g transform="translate(852 296)"><circle class="disc" cx="14" cy="14" r="17"></circle><use href="#m-typ" width="28" height="28"></use></g><path class="mt-bg" d="M890 310 H990"></path><path class="mt" d="M890 310 H990" pathlength="1"></path><text class="pct" x="990" y="301">100%</text></g>
-          <circle class="hub" cx="300" cy="190" r="9"></circle>
-        </svg>
-      </div>
-      <div class="stg mk" role="tablist" aria-label="Process stages">
-        <button type="button" role="tab" data-i="0">[01] INTAKE</button>
-        <button type="button" role="tab" data-i="1">[02] INSPECT</button>
-        <button type="button" role="tab" data-i="2">[03] STAMP</button>
-        <button type="button" role="tab" data-i="3">[04] HANDOVER</button>
-      </div>
-      <div class="stp" role="tabpanel" aria-live="polite">
-        <div class="stp-h"><span class="mk" id="stN">03</span><span class="stp-t" id="stT" data-ru="Производство">Production</span></div>
-        <div class="stp-g">
-          <div><b class="mk" data-ru="ЧТО Я ДЕЛАЮ">WHAT I DO</b><p id="stDo"></p></div>
-          <div><b class="mk" data-ru="ЧТО ВЫ ПОЛУЧАЕТЕ">YOU GET</b><p id="stGet"></p></div>
-          <div><b class="mk" data-ru="ГДЕ ЭТО ВИДНО">SEEN IN</b><p id="stSeen"></p></div>
-        </div>
-      </div>
-      <div class="mk" style="margin-top:26px">
-        <div><b>SINCE </b>2022, FIRST IN-HOUSE AT IVI</div>
-        <div><b>TOOLS </b>MIDJOURNEY · RECRAFT · SORA · RUNWAY · LUMA · FIGMA</div>
-      </div>
-      <a class="cta mk" href="#work">OPEN THE CASE INDEX →</a>
     </div>
   </div>
 </section>
@@ -1907,7 +1682,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         <div class="line"><span class="n">[B]</span><span data-log="1">The Late Passenger · Awaiting stamp</span></div>
         <div class="line"><span class="n">[C]</span><span data-log="2">One Cent Short · Awaiting stamp</span></div>
       </div>
-      <a class="mail" href="#course">File 000 / $IMABOT</a>
+      <a class="mail" href="#token">$IMABOT / PUBLIC RECORD</a>
       <button class="copy mk" id="copyMail" type="button" hidden="hidden">COPY EMAIL</button>
       <div class="links mk"><a href="#one-last-page">One Last Page</a><a href="#late-passenger">The Late Passenger</a><a href="#one-cent-short">One Cent Short</a></div>
       <form class="of mk" id="orderForm" novalidate>
@@ -1925,8 +1700,8 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         <div class="of-s"><button type="submit" class="cta">END SHIFT &amp; PRINT →</button><span class="of-m" id="ofMsg" aria-live="polite"></span></div>
         <button type="button" class="copy mk vl-btn go of-slip" id="ofSlip" hidden>PRINT SIGNED RECEIPT ↗</button>
       </form>
-      <div class="vl" id="vl">
-        <div class="vl-head mk"><span data-ru="ВАШ ЧЕК">YOUR RECEIPT</span><span class="vl-hint"><span data-ru="ДОСТИЖЕНИЯ">ACHIEVEMENTS</span> <span class="ach-c" id="achCount">00/14</span></span></div>
+      <div class="vl" id="vl" hidden>
+        <div class="vl-head mk"><span data-ru="ВАШ ЧЕК">YOUR RECEIPT</span><span class="vl-hint" hidden><span data-ru="ДОСТИЖЕНИЯ">ACHIEVEMENTS</span> <span class="ach-c" id="achCount">00/14</span></span></div>
         <div class="vl-mouth" aria-hidden="true"></div><div class="vl-slot"><div class="vl-tab mk" id="vlTab" aria-hidden="true"></div><div class="vl-paper" id="vlPaper"><div class="vl-pin" id="vlPin"><iframe id="vlFrame" title="Your printed slip" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div></div><div class="vl-card mk" id="vlCard" aria-live="polite"></div></div>
         <div class="vl-act">
           <button class="copy mk vl-btn go" id="vlPrint" type="button" hidden>PRINT</button><span class="vl-msg mk" id="vlMsg" hidden></span><button class="copy mk" id="vlSave" type="button" hidden>SAVE</button>
@@ -1936,7 +1711,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
             <div class="vl-opts">
               <a class="vl-opt vl-opt-m mk" href="press/#face" data-go="#face"><b data-ru="✦ МОЙ ДИАГНОЗ ↻">✦ MY DIAGNOSIS ↻</b><span data-ru="30 типажей · 1 из 50 джокер">30 types · 1 in 50 is a joker</span></a>
             </div>
-            <div class="vl-row"><button class="copy mk vl-btn go" id="vlSave2" type="button" data-ru="СОХРАНИТЬ PNG ↓">SAVE PNG ↓</button></div>
+            <div class="vl-row"><a class="copy mk" href="#course">VIEW FILE 000 ↗</a><button class="copy mk vl-btn go" id="vlSave2" type="button" data-ru="СОХРАНИТЬ PNG ↓">SAVE PNG ↓</button></div>
             <a id="vlMore" href="press/index.html" hidden></a>
           </div>
           <span class="vl-why mk" id="vlWhy" data-ru="Чек печатается, пока вы листаете. Ваш визит и узор из имени, второго такого нет">The slip prints as you scroll. Your visit and a pattern from your name, no two alike</span>
@@ -1950,12 +1725,30 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
   <div class="case-live-bar mk"><span><i class="case-live-dot"></i><span data-ru="ЖИВОЙ САЙТ">LIVE SITE</span> · aiad.designwarmups.com</span><span class="case-live-act"><button type="button" class="case-live-max" data-ru="СВЕРНУТЬ ✕">CLOSE ✕</button><a href="https://aiad.designwarmups.com/pf" target="_blank" rel="noopener" data-ru="ОТКРЫТЬ ↗">OPEN ↗</a></span></div>
   <div class="case-live-win"><button type="button" class="case-live-run" aria-label="Run the course site here"><span class="mk">▶</span></button></div>
 </figure>
+<hr class="rule">
+
+<section class="field" id="token">
+  <div class="sheet grid">
+    <div class="reg-side mk"><div>FILE 000</div><div>PUBLIC RECORD</div></div>
+    <div class="reg">
+      <h2 class="lead">$IMABOT</h2>
+      <p class="body" style="max-width:52ch">$IMABOT takes its name from the claim entered on FILE 000. Officer Carbon signed the first machine licence twice. The registry kept both signatures.</p>
+      <p class="body" style="max-width:52ch">The night shift is open to all visitors. No wallet or token is required. REG-00 receipts are fictional records of your shift and carry no token entitlement.</p>
+      <div class="take mk" aria-label="Token release record">
+        <div class="line"><span class="n">TICKER</span><span>$IMABOT</span></div>
+        <div class="line"><span class="n">CONTRACT</span><span>Official address pending.</span></div>
+        <div class="line"><span class="n">LINKS</span><span>Official launch and community links pending.</span></div>
+      </div>
+      <a class="cta mk" href="#course">READ FILE 000 →</a>
+    </div>
+  </div>
+</section>
+
 <footer class="foot mk">
   <div class="sheet">
     <span>MACHINE REGISTRY / MARKING SHEET</span>
-    <button class="range mk" id="rangeBtn" type="button">LABEL GUN ▸ <span id="rangeRec"></span></button>
-    <a href="press/index.html">REG-00: RECEIPT PRESS ↗</a>
-    <a class="stub" id="stub" href="https://www.behance.net/gallery/258748933/Marking-Sheet-Portfolio-of-Rinat-Seif?utm_source=site&amp;utm_medium=stub" target="_blank" rel="noopener" aria-label="Making-of on Behance"><span class="stub-bc" aria-hidden="true"></span><span class="stub-t"><b data-ru="КАК ЭТО СДЕЛАНО">MAKING-OF</b> № 258748933 · BEHANCE ↗</span></a>
+    <a href="#contact">MY SHIFT</a>
+    <a href="https://seifrinat.com/" target="_blank" rel="noopener">Design reference: Rinat Seif ↗</a>
     <a href="#top">TOP ↑</a>
   </div>
 </footer>
@@ -2076,840 +1869,6 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     </div>
     <div class="case-foot"><button type="button" class="cta mk" data-stamp="2-0">RETURN THE COINS</button><button type="button" class="cta mk" data-stamp="2-1">DISPENSE THE COFFEE</button><button type="button" class="cta mk case-x2">BACK TO THE SHEET</button></div>
     <p class="body" data-file-state="2" aria-live="polite">Awaiting your stamp.</p><a class="case-next" href="#contact" data-close=""><span class="case-next-t">END YOUR SHIFT →</span></a></div>
-</section>
-<section class="case" id="case-ivi-sans" style="--ink:#1E2A78;--rule:rgba(30,42,120,.25);--field:#1E2A78" role="dialog" aria-modal="true" aria-label="ivi Sans · Display &amp; Base, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.01 · REF IVI-SB · КРАСКА ТЁМНО-СИНЯЯ">SHEET 03.01 · REF IVI-SB · INK NAVY</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-typ"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="ШРИФТ · БРЕНД · ИНТЕРФЕЙС">TYPEFACE · BRAND · UI</span></div>
-        <h2 class="case-h">ivi Sans<br>Display &amp; Base</h2>
-        <p class="body" style="max-width:44ch" data-ru="Шрифтовая семья иви: Display даёт бренду голос в заголовках и промо, Base работает в интерфейсе и читается на любом экране.">ivi’s type family: Display gives the brand its voice in headlines and promo, Base runs the interface and reads on any screen.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="АРТ-ДИРЕКТОР КОММУНИКАЦИОННОГО ДИЗАЙНА · КОМАНДА ИВИ">ART DIRECTOR, COMMUNICATION DESIGN · IVI TEAM</span></div>
-        <div><b data-ru="ШРИФТОВОЙ ДИЗАЙН">TYPE DESIGN </b><span>TYPETYPE FOUNDRY</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="5–6 МЕСЯЦЕВ">5–6 MONTHS</span></div>
-        <div><b data-ru="ВЫПУЩЕНЫ">RELEASED </b><span>DISPLAY 2023 · BASE 2025</span></div>
-        <div><b data-ru="НАГРАДА">AWARD </b><span data-ru="RED DOT 2026 ЗА BASE · WDA 2024 ЗА DISPLAY">RED DOT 2026 FOR BASE · WDA 2024 FOR DISPLAY</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА">HAND</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="IVI-SB" preserveaspectratio="none" aria-hidden="true"></svg><span>*IVI-SB*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-sans/v-reel.mp4" data-poster="https://seifrinat.com/media/cases/ivi-sans/posters/v-reel.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="ivi Sans Base"></video><figcaption class="mk"><span data-ru="РИС. 01 · ШОУРИЛ · IVI SANS В ДВИЖЕНИИ">FIG. 01 · THE SHOWREEL · IVI SANS IN MOTION</span><span><span data-ru="ИВИ">IVI</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Текстовый шрифт иви должен был вмещать больше знаков в строку, сильнее нести бренд, чем старый, и быстро читаться в мелком кегле.">ivi’s text face had to fit more characters on a line, carry more of the brand than the old font and still read fast at small sizes.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Взять фирменный Ivi Sans Pro и упростить его до неогротеска со статичными пропорциями. В Bold осталось больше фирменных деталей для заголовков и акцентов.">Start from the brand’s own Ivi Sans Pro and simplify it into a neo-grotesque with static proportions. Bold keeps more of the brand’s details for headlines and emphasis.</p></div>
-      <div><b class="mk" data-ru="[03] МОЯ РОЛЬ">[03] MY PART</b><p data-ru="Со стороны иви я был арт-директором коммуникационного дизайна в команде, которая ставила задачу и принимала шрифт. Шрифтовой дизайн и техническая часть: TypeType.">On the ivi side I was art director of communication design in the team that briefed and reviewed the typeface. Type design and font engineering by TypeType.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Вместе с командой иви сформулировал бриф: плотность, характер бренда, читаемость в мелких кеглях">Wrote the brief with the ivi team: density, brand character, legibility at small sizes</span></li><li><span data-ru="Проверял каждый раунд TypeType на реальных экранах иви">Reviewed every round from TypeType on real ivi screens</span></li><li><span data-ru="Решал, где Bold сохраняет детали бренда, а где текст остаётся нейтральным">Set where Bold keeps the brand's details and where text stays neutral</span></li><li><span data-ru="Внедрял шрифт в коммуникацию: промо, экраны подписки, ключевые визуалы">Rolled the face out across communication: promos, subscription screens, key visuals</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-sans/01.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/01_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/01.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, specimen · 3 styles, 362 glyphs" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · СПЕЦИМЕН · 3 НАЧЕРТАНИЯ, 362 ГЛИФА">FIG. 02 · SPECIMEN · 3 STYLES, 362 GLYPHS</span><span><span>TYPETYPE × IVI</span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/03.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/03_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/03.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, family · regular, medium, bold" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · СЕМЕЙСТВО · REGULAR, MEDIUM, BOLD">FIG. 03 · FAMILY · REGULAR, MEDIUM, BOLD</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/04.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/04_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/04.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, details · terminals, bowls" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ДЕТАЛИ · ОКОНЧАНИЯ, ОВАЛЫ">FIG. 04 · DETAILS · TERMINALS, BOWLS</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/02.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/02_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/02.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, in use · web" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · НА САЙТЕ">FIG. 05 · IN USE · WEB</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/05.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/05_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/05.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, in use · app" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · В ПРИЛОЖЕНИИ">FIG. 06 · IN USE · APP</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-sans/07.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/07_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/07.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, all glyphs" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 07 · ВСЕ ГЛИФЫ">FIG. 07 · ALL GLYPHS</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/08.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/08_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/08.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, details · symbols and figures" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 08 · ДЕТАЛИ · СИМВОЛЫ И ЦИФРЫ">FIG. 08 · DETAILS · SYMBOLS AND FIGURES</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/09.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/09_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/09.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, pairing · ivi sans pro × base" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 09 · ПАРА · IVI SANS PRO × BASE">FIG. 09 · PAIRING · IVI SANS PRO × BASE</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-sans/06.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/06_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/06.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, 100+ languages" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 10 · 100+ ЯЗЫКОВ">FIG. 10 · 100+ LANGUAGES</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/10.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/10_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/10.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, bold · text with character" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 11 · BOLD · ТЕКСТ С ХАРАКТЕРОМ">FIG. 11 · BOLD · TEXT WITH CHARACTER</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-sans/11.jpg" srcset="https://seifrinat.com/media/cases/ivi-sans/11_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-sans/11.jpg 2160w" sizes="(max-width: 900px) 100vw, 1400px" width="2160" height="1080" alt="ivi Sans Base, in use · subscription screens" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 12 · В ДЕЛЕ · ЭКРАНЫ ПОДПИСКИ">FIG. 12 · IN USE · SUBSCRIPTION SCREENS</span><span></span></figcaption></figure>
-      </div>
-      <div class="fam mk">
-        <div class="fam-c"><b data-ru="IVI SANS DISPLAY · 2023">IVI SANS DISPLAY · 2023</b><p class="body" data-ru="Голос бренда для заголовков и промо. После ребрендинга логотип стал мягким и округлым, а коммуникация говорила простым геометрическим гротеском. Display нарисован с нуля: асимметричный, с характером, под шесть ценностей бренда.">The brand’s voice for headlines and promo. After the rebrand the logo turned soft and round, while communication still spoke a plain geometric grotesque. Display was drawn from scratch: asymmetric, with character, built on the brand’s six values.</p>
-          <div><span data-ru="4 НАЧЕРТАНИЯ · REGULAR, MEDIUM, BOLD, BLACK">4 WEIGHTS · REGULAR, MEDIUM, BOLD, BLACK</span><span data-ru="411 ГЛИФОВ · 75 ЯЗЫКОВ · 12 OPENTYPE-ФИЧ">411 GLYPHS · 75 LANGUAGES · 12 OPENTYPE FEATURES</span><span data-ru="WDA 2024 · 1 МЕСТО, КОРПОРАТИВНЫЙ СТИЛЬ">WDA 2024 · 1ST PLACE, CORPORATE IDENTITY</span></div></div>
-        <div class="fam-c"><b data-ru="IVI SANS BASE · 2025">IVI SANS BASE · 2025</b><p class="body" data-ru="Рабочий шрифт интерфейса: уже, спокойнее, читается в мелком кегле. Вырос из той же семьи, Bold сохраняет детали Display.">The working face of the interface: narrower, calmer, readable at small sizes. Grown from the same family; its Bold keeps Display’s details.</p>
-          <div><span data-ru="3 НАЧЕРТАНИЯ · REGULAR, MEDIUM, BOLD">3 STYLES · REGULAR, MEDIUM, BOLD</span><span data-ru="362 ГЛИФА · 100+ ЯЗЫКОВ · 13 OPENTYPE-ФИЧ">362 GLYPHS · 100+ LANGUAGES · 13 OPENTYPE FEATURES</span><span data-ru="RED DOT 2026 · BRANDS &amp; COMMUNICATION">RED DOT 2026 · BRANDS &amp; COMMUNICATION</span></div></div>
-      </div>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-sans/v-display.mp4" data-poster="https://seifrinat.com/media/cases/ivi-sans/posters/v-display.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="ivi Sans Base, the family · ivi sans display promo"></video><figcaption class="mk"><span data-ru="РИС. 13 · СЕМЕЙСТВО · ПРОМО IVI SANS DISPLAY">FIG. 13 · THE FAMILY · IVI SANS DISPLAY PROMO</span><span><span data-ru="ИВИ">IVI</span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">3</span><span class="mk" data-ru="СТИЛЯ · REGULAR, MEDIUM, BOLD">STYLES · REGULAR, MEDIUM, BOLD</span></div>
-      <div><span class="case-n">13</span><span class="mk" data-ru="OPENTYPE-ФУНКЦИЙ">OPENTYPE FEATURES</span></div>
-      <div><span class="case-n">100+</span><span class="mk" data-ru="ЯЗЫКОВ · 362 ГЛИФА">LANGUAGES · 362 GLYPHS</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="КОМАНДА ИВИ: IGOR RYZHOV, MITYA OSADCHUK, KRISTINA MISKO, ANASTASIA ROLICH, RINAT SEIF · ШРИФТ: TYPETYPE">IVI TEAM: IGOR RYZHOV, MITYA OSADCHUK, KRISTINA MISKO, ANASTASIA ROLICH, RINAT SEIF · TYPE: TYPETYPE</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/231081361/Ivi-Sans-Base" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-icons" aria-label="Next case: ivi — Icons   characters">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.02 · REF IVI-IL</span>
-      <span class="case-next-t">ivi — Icons &amp; characters <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="СИСТЕМА ИЛЛЮСТРАЦИЙ · 3D · РЕБРЕНДИНГ">ILLUSTRATION SYSTEM · 3D · REBRAND</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-ivi-icons" style="--ink:#C8006B;--rule:rgba(200,0,107,.25);--field:#C8006B" role="dialog" aria-modal="true" aria-label="ivi — Icons &amp; characters, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.02 · REF IVI-IL · КРАСКА МАДЖЕНТА">SHEET 03.02 · REF IVI-IL · INK MAGENTA</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="СИСТЕМА ИЛЛЮСТРАЦИЙ · 3D · РЕБРЕНДИНГ">ILLUSTRATION SYSTEM · 3D · REBRAND</span></div>
-        <h2 class="case-h">ivi —<br>Icons &amp; characters</h2>
-        <p class="body" style="max-width:44ch" data-ru="Иллюстративный слой ребрендинга иви: 3D-иконки, эмодзи, руки и персонажи, от ключевых визуалов до мелочей в приложении.">The illustration layer of the ivi rebrand: 3D icons, emoji, hands and characters, from key visuals to the smallest in-app moments.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="АРТ-ДИРЕКТОР · КОМАНДА ИВИ">ART DIRECTOR · IVI TEAM</span></div>
-        <div><b data-ru="ПРОДАКШН">PRODUCTION </b><span data-ru="АГЕНТСТВО FEELFACTORY">FEELFACTORY AGENCY</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2024</span></div>
-        <div><b data-ru="ОБЪЁМ">SCOPE </b><span data-ru="2 НАБОРА · ОТ КЕЙ-ВИЖУАЛОВ ДО ЭМОДЗИ">2 SETS · KEY VISUALS TO EMOJI</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА">HAND</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="IVI-IL" preserveaspectratio="none" aria-hidden="true"></svg><span>*IVI-IL*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-icons/v-film.mp4" data-poster="https://seifrinat.com/media/cases/ivi-icons/posters/v-film.jpg" style="aspect-ratio:2.1477" muted loop playsinline preload="none" aria-label="ivi — Icons &amp; characters"></video><figcaption class="mk"><span data-ru="РИС. 01 · ФИЛЬМ · ПАК ИКОНОК В ДВИЖЕНИИ">FIG. 01 · THE FILM · ICON PACK IN MOTION</span><span><span data-ru="VIMEO">VIMEO</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="После ребрендинга иви нужен был один иллюстративный язык для всех поверхностей: ключевые визуалы, офферы подписки, состояния в приложении и эмодзи.">After the rebrand ivi needed one illustration language for every surface: key visuals, subscription offers, in-app states and emoji.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Раньше иллюстрации показывали предметы. В новом наборе каждая функция стала персонажем с эмоцией и отсылками к кино, чтобы продукт говорил языком кинотеатра.">Earlier illustrations showed objects. In the new set each function becomes a character with an emotion, with references to film, so the product speaks like a cinema.</p></div>
-      <div><b class="mk" data-ru="[03] МОЯ РОЛЬ">[03] MY PART</b><p data-ru="Я был арт-директором со стороны иви; иллюстрации, 3D и моушн делало агентство Feelfactory. Руки и яркие иллюстрации к офферам делают промо личными.">I was art director on the ivi side; Feelfactory produced the illustration, 3D and motion. Hands and bright offer illustrations make promos personal.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Арт-дирекшн иллюстративного слоя ребрендинга со стороны иви">Art-directed the illustration layer of the rebrand on the ivi side</span></li><li><span data-ru="Задал идею: каждая функция становится персонажем с эмоцией и отсылкой к кино">Set the idea: every function becomes a character with an emotion and a film reference</span></li><li><span data-ru="Ставил задачи Feelfactory, принимал 3D-лукдев, персонажей и моушн">Briefed Feelfactory and reviewed 3D lookdev, characters and motion</span></li><li><span data-ru="Встраивал наборы в продукт: офферы, онбординг, эмодзи, промо на ТВ и в вебе">Built the sets into product: offers, onboarding, emoji, TV and web promo</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-icons/b01.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b01_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b01.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1318" alt="ivi — Icons &amp; characters, icon pack · cover" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · НАБОР ИКОНОК · ОБЛОЖКА">FIG. 02 · ICON PACK · COVER</span><span><span data-ru="FEELFACTORY × ИВИ">FEELFACTORY × IVI</span></span></figcaption></figure>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-icons/b09.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b09_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b09.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1255" alt="ivi — Icons &amp; characters, emoji · one language for every screen" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · ЭМОДЗИ · ОДИН ЯЗЫК ДЛЯ ВСЕХ ЭКРАНОВ">FIG. 03 · EMOJI · ONE LANGUAGE FOR EVERY SCREEN</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.8127" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b06.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b06_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b06.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1324" alt="ivi — Icons &amp; characters, the set in one screen" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ВЕСЬ НАБОР НА ОДНОМ ЭКРАНЕ">FIG. 04 · THE SET IN ONE SCREEN</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.0747" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/08.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/08_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/08.jpg 1367w" sizes="(max-width: 900px) 100vw, 1400px" width="1367" height="1272" alt="ivi — Icons &amp; characters, process · lookdev in 3d" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · ПРОЦЕСС · ЛУКДЕВ В 3D">FIG. 05 · PROCESS · LOOKDEV IN 3D</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:2.1107" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/04.jpg" width="1201" height="569" alt="ivi — Icons &amp; characters, character set" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · НАБОР ПЕРСОНАЖЕЙ">FIG. 06 · CHARACTER SET</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7899" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/05.jpg" width="1201" height="671" alt="ivi — Icons &amp; characters, characters · promo" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 07 · ПЕРСОНАЖИ · ПРОМО">FIG. 07 · CHARACTERS · PROMO</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-icons/b04.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b04_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b04.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1067" alt="ivi — Icons &amp; characters, onboarding · in product" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 08 · ОНБОРДИНГ · В ПРОДУКТЕ">FIG. 08 · ONBOARDING · IN PRODUCT</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.6748" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b11.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b11_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b11.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1433" alt="ivi — Icons &amp; characters, hands on the table" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 09 · РУКИ НА СТОЛ">FIG. 09 · HANDS ON THE TABLE</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.3099" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b12.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b12_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b12.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1039" alt="ivi — Icons &amp; characters, hands · gesture set" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 10 · РУКИ · НАБОР ЖЕСТОВ">FIG. 10 · HANDS · GESTURE SET</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.3115" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b13.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b13_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b13.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1830" alt="ivi — Icons &amp; characters, numbers pack" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 11 · ПАК ЦИФР">FIG. 11 · NUMBERS PACK</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.3415" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b14.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b14_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b14.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1025" alt="ivi — Icons &amp; characters, numbers · prices and offers" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 12 · ЦИФРЫ · ЦЕНЫ И ОФФЕРЫ">FIG. 12 · NUMBERS · PRICES AND OFFERS</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.3590" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b07.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b07_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b07.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1766" alt="ivi — Icons &amp; characters, on tv · promo" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 13 · НА ТВ · ПРОМО">FIG. 13 · ON TV · PROMO</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.9293" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b08.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b08_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b08.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1244" alt="ivi — Icons &amp; characters, on web · screens" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 14 · В ВЕБЕ · ЭКРАНЫ">FIG. 14 · ON WEB · SCREENS</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:2.1486" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b03.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b03_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b03.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1117" alt="ivi — Icons &amp; characters, objects · fire, bird, device" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 15 · ОБЪЕКТЫ · ОГОНЬ, ПТИЦА, УСТРОЙСТВО">FIG. 15 · OBJECTS · FIRE, BIRD, DEVICE</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.5290" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-icons/b05.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b05_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b05.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="949" alt="ivi — Icons &amp; characters, objects · gift, lock, price" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 16 · ОБЪЕКТЫ · ПОДАРОК, ЗАМОК, ЦЕНА">FIG. 16 · OBJECTS · GIFT, LOCK, PRICE</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-icons/b02.jpg" srcset="https://seifrinat.com/media/cases/ivi-icons/b02_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-icons/b02.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="893" alt="ivi — Icons &amp; characters, 100+ illustrations in the brand style" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 17 · 100+ ИЛЛЮСТРАЦИЙ В СТИЛЕ БРЕНДА">FIG. 17 · 100+ ILLUSTRATIONS IN THE BRAND STYLE</span><span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">17.2K</span><span class="mk" data-ru="ПРОСМОТРОВ ПАКА ИКОНОК НА BEHANCE">VIEWS OF THE ICON PACK ON BEHANCE</span></div>
-      <div><span class="case-n">100+</span><span class="mk" data-ru="ИКОНОК, ЭМОДЗИ И ЖЕСТОВ">ICONS, EMOJI AND GESTURES</span></div>
-      <div><span class="case-n">2</span><span class="mk" data-ru="НАБОРА · ИКОНКИ И ПЕРСОНАЖИ">SETS · ICONS AND CHARACTERS</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="ИВИ: MITYA OSADCHUK (ДИЗАЙН-ДИРЕКТОР), RINAT SEIF (АРТ-ДИРЕКТОР), IGOR RYZHOV · FEELFACTORY">IVI: MITYA OSADCHUK (DESIGN DIRECTOR), RINAT SEIF (ART DIRECTOR), IGOR RYZHOV · FEELFACTORY</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/193224391/IVI-Streaming-Service-ICON-PACK" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#avito" aria-label="Next case: Avito — Animals">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.03 · REF AVT-AN</span>
-      <span class="case-next-t">Avito — Animals <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="СИСТЕМА ИЛЛЮСТРАЦИЙ · ВЕБ">ILLUSTRATION SYSTEM · WEB</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-avito" style="--ink:#00783F;--rule:rgba(0,120,63,.25);--field:#00783F" role="dialog" aria-modal="true" aria-label="Avito — Animals, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.03 · REF AVT-AN · КРАСКА ЗЕЛЁНАЯ">SHEET 03.03 · REF AVT-AN · INK GREEN</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="СИСТЕМА ИЛЛЮСТРАЦИЙ · ВЕБ">ILLUSTRATION SYSTEM · WEB</span></div>
-        <h2 class="case-h">Avito —<br>Animals</h2>
-        <p class="body" style="max-width:44ch" data-ru="Единая система иллюстраций, которая дала каждому животному на Avito свой характер.">A unified illustration system that gives every animal on Avito its own character.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="АВИТО · 70 МЛН+ ПОЛЬЗОВАТЕЛЕЙ В МЕСЯЦ">AVITO · 70M+ USERS A MONTH</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ВИЗУАЛЬНОЕ НАПРАВЛЕНИЕ">VISUAL DIRECTION</span></div>
-        <div><b data-ru="СТУДИЯ">STUDIO </b><span>TSEKH</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="2–3 МЕСЯЦА">2–3 MONTHS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2025</span></div>
-        <div><b data-ru="СТАТУС">STATUS </b><span data-ru="РАБОТАЕТ ВО ВСЁМ РАЗДЕЛЕ">LIVE ACROSS THE SECTION</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-b"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА + ИИ">HAND + AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="AVT-AN" preserveaspectratio="none" aria-hidden="true"></svg><span>*AVT-AN*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/avito.mp4" poster="https://seifrinat.com/media/posters/avito.jpg" style="aspect-ratio:4.0816" muted loop playsinline preload="none" aria-label="Avito — Animals"></video><figcaption class="mk"><span data-ru="РИС. 01 · СЕТКА КАТЕГОРИЙ, В ПРОДУКТЕ">FIG. 01 · CATEGORY GRID, LIVE</span><span><span>AVITO.RU</span></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Категория «Животные» помогает миллионам людей найти будущего питомца. Все объявления выглядели одинаково.">The Animals category connects millions of people with their future pets. Every listing looked the same.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Дать каждому животному свой характер: ошейник, особенность, личность, чтобы категория ожила.">Give each animal its own character: a collar, a feature, a personality, so the category feels alive instead of generic.</p></div>
-      <div><b class="mk" data-ru="[03] МОЯ РОЛЬ">[03] MY PART</b><p data-ru="Я вёл визуальное направление; иллюстрации по всей категории, от собак и кошек до птиц и грызунов, делала студия TSEKH. Один тёплый стиль, который масштабируется и сохраняет узнаваемость каждого животного.">I led the visual direction; studio TSEKH produced the illustrations across the category, from dogs and cats to birds and small pets. One warm style that scales and keeps every animal recognisable.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Предложил идею: свой характер у каждого животного, чтобы категория перестала быть безликой">Proposed the idea: a character per animal, so the category stops looking generic</span></li><li><span data-ru="Вёл визуальное направление всего раздела «Животные» и всех подкатегорий">Led visual direction for the whole Animals section and every subcategory</span></li><li><span data-ru="Ставил задачи студии ЦЕХ и принимал работу на всём производстве">Briefed and reviewed studio TSEKH through production</span></li><li><span data-ru="Вписал систему в обновлённый к 15-летию визуальный язык Авито, в светлой и тёмной теме">Fitted the system into Avito's 15th-anniversary visual language, light and dark</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/avito/01.jpg" width="1200" height="675" alt="Avito — Animals, idea · a character per animal" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · ИДЕЯ · ПЕРСОНАЖ НА КАЖДОЕ ЖИВОТНОЕ">FIG. 02 · IDEA · A CHARACTER PER ANIMAL</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/avito/02.jpg" width="1200" height="675" alt="Avito — Animals, idea · cats and goods" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · ИДЕЯ · КОТЫ И ТОВАРЫ">FIG. 03 · IDEA · CATS AND GOODS</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/avito/04.jpg" width="1200" height="675" alt="Avito — Animals, system · categories" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · СИСТЕМА · КАТЕГОРИИ">FIG. 04 · SYSTEM · CATEGORIES</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/avito/03.jpg" width="1200" height="675" alt="Avito — Animals, system · light and dark" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · СИСТЕМА · СВЕТЛАЯ И ТЁМНАЯ">FIG. 05 · SYSTEM · LIGHT AND DARK</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/avito/05.jpg" width="1200" height="675" alt="Avito — Animals, system · all animals" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · СИСТЕМА · ВСЕ ЖИВОТНЫЕ">FIG. 06 · SYSTEM · ALL ANIMALS</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/avito/06.jpg" width="1200" height="675" alt="Avito — Animals, in product · avito.ru" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 07 · В ПРОДУКТЕ · AVITO.RU">FIG. 07 · IN PRODUCT · AVITO.RU</span><span><span data-ru="ЖИВОЙ САЙТ">LIVE</span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">70M+</span><span class="mk" data-ru="ПОЛЬЗОВАТЕЛЕЙ AVITO В МЕСЯЦ">USERS A MONTH ON AVITO</span></div>
-      <div><span class="case-n">4,645,260</span><span class="mk" data-ru="ОБЪЯВЛЕНИЙ ТОЛЬКО В «КОШКАХ»">LISTINGS IN CATS ALONE</span></div>
-      <div><span class="case-n">15</span><span class="mk" data-ru="ЛЕТ: ЗАПУСК ВМЕСТЕ С ЮБИЛЕЙНЫМ ОБНОВЛЕНИЕМ">YEARS: LAUNCHED WITH THE ANNIVERSARY REFRESH</span></div>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.avito.ru/all/zhivotnye" target="_blank" rel="noopener">AVITO.RU <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#whos-where" aria-label="Next case: Who’s Where">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.04 · REF WHO-WH</span>
-      <span class="case-next-t">Who’s Where <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="АЙДЕНТИКА · ЛОГОТИП · ПОДКАСТ">IDENTITY · LOGOTYPE · PODCAST</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-whos-where" style="--ink:#3D2EE6;--rule:rgba(61,46,230,.25);--field:#3D2EE6" role="dialog" aria-modal="true" aria-label="Who’s Where, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.04 · REF WHO-WH · КРАСКА УЛЬТРАМАРИН">SHEET 03.04 · REF WHO-WH · INK ULTRAMARINE</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="АЙДЕНТИКА · ЛОГОТИП · ПОДКАСТ">IDENTITY · LOGOTYPE · PODCAST</span></div>
-        <h2 class="case-h">Who’s<br>Where</h2>
-        <p class="body" style="max-width:44ch" data-ru="Айдентика подкаста об эмиграции: логотип нарисовали эмигранты, по букве каждый.">An identity for a podcast about emigration, with a logotype drawn letter by letter by emigrants.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span>PODCAST «КТО КУДА»</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ИДЕЯ, АЙДЕНТИКА, ИНТЕРВЬЮ, СЪЁМКА">IDEA, IDENTITY, INTERVIEWS, FILMING</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="2 НЕДЕЛИ">2 WEEKS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2024</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА">HAND</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="WHO-WH" preserveaspectratio="none" aria-hidden="true"></svg><span>*WHO-WH*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/who.mp4" poster="https://seifrinat.com/media/posters/who.jpg" style="aspect-ratio:2.2059" muted loop playsinline preload="none" aria-label="Who’s Where"></video><figcaption class="mk"><span data-ru="РИС. 01 · АЙДЕНТИКА В ДВИЖЕНИИ">FIG. 01 · IDENTITY IN MOTION</span><span><span data-ru="ПОДКАСТ">PODCAST</span></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Подкасту о том, как люди уезжают, привыкают и пытаются почувствовать себя дома на новом месте, нужно было лицо.">A podcast about leaving, adapting and trying to feel at home somewhere new needed a face.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Если подкаст об эмигрантах, его логотип должны нарисовать эмигранты.">If the podcast is about emigrants, emigrants should draw its logotype.</p></div>
-      <div><b class="mk" data-ru="[03] МОЯ РОЛЬ">[03] MY PART</b><p data-ru="Я попросил людей разных профессий нарисовать по одной букве, не видя чужих, и снял каждую сессию. Тяжёлую первую «К» оставил: её вес держит всё слово.">I asked people of different professions to draw one letter each, blind to the others, and filmed every session. The heavy first letter «К» stayed: its weight anchors the word.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Придумал идею: логотип рисуют сами эмигранты">Came up with the idea: emigrants draw the logotype</span></li><li><span data-ru="Нашёл пять человек разных профессий и снял каждую сессию рисования">Found five people of different professions and filmed each drawing session</span></li><li><span data-ru="Собрал логотип и оставил тяжёлую «К» как опору слова">Assembled the logotype and kept the heavy «К» as its anchor</span></li><li><span data-ru="Нарисовал меняющееся лицо в четырёх состояниях и собрал палитру">Drew the changing face in four states and built the palette</span></li></ol></div>
-    <div class="case-extra"><b class="mk" data-ru="МЕНЯЮЩИЕСЯ ЛИЦА">CHANGING FACES</b><p data-ru="Одна грубая, нарисованная от руки голова в четырёх состояниях и четырёх цветах. Глаза, рот и контур меняются, как в разговоре гостей: «ты куда?», «пока хз», «а ты куда?», «я в Лондон». Знак так и не застывает в одной форме.">One rough hand-drawn head in four states and four colours. Eyes, mouth and outline change, like guests talking: “where are you going?” — “no idea yet” — “and you?” — “London.” The mark never settles into one shape.</p></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/whos-where/01.jpg" width="1200" height="678" alt="Who’s Where, cover · kto kuda" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · ОБЛОЖКА · КТО КУДА">FIG. 02 · COVER · KTO KUDA</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.7804" class="case-fig"><img src="https://seifrinat.com/media/cases/whos-where/04.jpg" width="1200" height="674" alt="Who’s Where, logotype · five hands" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · ЛОГОТИП · ПЯТЬ РУК">FIG. 03 · LOGOTYPE · FIVE HANDS</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/whos-where/05.jpg" width="1200" height="675" alt="Who’s Where, logotype · red" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ЛОГОТИП · КРАСНЫЙ">FIG. 04 · LOGOTYPE · RED</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/whos-where/02.jpg" width="1200" height="675" alt="Who’s Where, changing faces · a dialogue" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · МЕНЯЮЩИЕСЯ ЛИЦА · ДИАЛОГ">FIG. 05 · CHANGING FACES · A DIALOGUE</span><span></span></figcaption></figure>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/whos-where/03.jpg" width="1200" height="676" alt="Who’s Where, four states · palette" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · FOUR STATES · PALETTE">FIG. 06 · FOUR STATES · PALETTE</span><span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">5</span><span class="mk" data-ru="ПРОФЕССИЙ: СТОМАТОЛОГ, ДИЗАЙНЕР, ШЕФ, РУКОВОДИТЕЛЬ, МУЗЫКАНТ">PROFESSIONS: DENTIST, DESIGNER, CHEF, BUSINESS LEAD, MUSICIAN</span></div>
-      <div><span class="case-n">4</span><span class="mk" data-ru="ЛИЦА ЗНАКА">FACES OF THE MARK</span></div>
-      <div><span class="case-n">2</span><span class="mk" data-ru="НЕДЕЛИ ОТ ИДЕИ ДО СИСТЕМЫ">WEEKS FROM IDEA TO SYSTEM</span></div>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://ktokuda.mave.digital" target="_blank" rel="noopener" data-ru='ПОДКАСТ &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'>PODCAST <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#nebius" aria-label="Next case: Nebius — Frosted Core">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.05 · REF NBS-FC</span>
-      <span class="case-next-t">Nebius — Frosted Core <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="СИСТЕМА БРЕНД-ИЛЛЮСТРАЦИЙ · 3D">BRAND ILLUSTRATION SYSTEM · 3D</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-nebius" style="--ink:#4A7300;--rule:rgba(74,115,0,.25);--field:#4A7300" role="dialog" aria-modal="true" aria-label="Nebius — Frosted Core, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.05 · REF NBS-FC · КРАСКА ОЛИВКОВАЯ">SHEET 03.05 · REF NBS-FC · INK OLIVE</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="СИСТЕМА БРЕНД-ИЛЛЮСТРАЦИЙ · 3D">BRAND ILLUSTRATION SYSTEM · 3D</span></div>
-        <h2 class="case-h">Nebius —<br>Frosted Core</h2>
-        <p class="body" style="max-width:44ch" data-ru="Заказное исследование визуального языка для Nebius AI Cloud: объекты из матового стекла, каждый отвечает за свой сервис.">A commissioned visual-language exploration for Nebius AI Cloud: frosted-glass objects, each one standing for one service.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span>NEBIUS AI CLOUD</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ДИЗАЙНЕР, ОТ ИДЕИ ДО РЕЛИЗА">DESIGNER, END TO END</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="2–3 НЕДЕЛИ">2–3 WEEKS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2025</span></div>
-        <div><b data-ru="СТАТУС">STATUS </b><span data-ru="ЗАКАЗНОЕ ИССЛЕДОВАНИЕ, НЕ ЗАПУЩЕНО">COMMISSIONED EXPLORATION, NOT LAUNCHED</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-b"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА + ИИ">HAND + AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="NBS-FC" preserveaspectratio="none" aria-hidden="true"></svg><span>*NBS-FC*</span></div>
-      </div>
-    </div>
-    <figure class="case-live" data-src="https://seifrinat.com/live/nebius/index.html">
-      <div class="case-live-bar mk"><span><i class="case-live-dot"></i><span data-ru="ЖИВОЙ САЙТ">LIVE SITE</span> · seifrinat.com/nebius</span><span class="case-live-act"><button type="button" class="case-live-max" data-ru="НА ВЕСЬ ЭКРАН ⤢">FULL SCREEN ⤢</button><a href="https://old.seifrinat.com/nebius" target="_blank" rel="noopener" data-ru="ОТКРЫТЬ ↗">OPEN ↗</a></span></div>
-      <div class="case-live-win"><button type="button" class="case-live-run" aria-label="Run seifrinat.com/nebius here"><img data-src="https://seifrinat.com/media/cases/nebius/live.jpg" data-srcset="https://seifrinat.com/media/cases/nebius/live_m.jpg 1200w, https://seifrinat.com/media/cases/nebius/live.jpg 1600w" sizes="(max-width: 900px) 100vw, 1400px" alt="" loading="lazy" decoding="async"><span class="mk" data-ru="▶ ЗАПУСТИТЬ САЙТ ЗДЕСЬ">▶ RUN THE SITE HERE</span></button></div>
-      <figcaption class="mk"><span data-ru="ЭТО НАСТОЯЩИЙ САЙТ, А НЕ ЗАПИСЬ: ЛИСТАЙТЕ И НАЖИМАЙТЕ">THE ACTUAL SITE, NOT A RECORDING: SCROLL AND CLICK</span><span></span></figcaption>
-    </figure>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Бренды ИИ-инфраструктуры обычно берут абстрактные градиенты или буквальные иконки серверов. Nebius нужен был третий путь, который объясняет продукты.">AI-infrastructure brands mostly use abstract gradients or literal server icons. Nebius needed a third way that explains its products.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Одна грамматика: матовое стекло, светящееся лаймовое ядро, орбиты как связи. Форма несёт смысл: куб это контейнер, стопка это масштаб, тор это цикл интеграций.">One grammar: frosted glass, a glowing lime core, orbits for connections. Form carries meaning: cube is a container, stack is scale, torus is an integration loop.</p></div>
-      <div><b class="mk" data-ru="[03] ПРОЦЕСС">[03] PROCESS</b><p data-ru="Разобрал 8+ сервисов, проверил 20+ форм и вёл два направления: 3D Frosted Core и 2D Orbit Patterns. Победило 3D: у каждой продуктовой страницы свой объект из того же материала и света.">I mapped 8+ services, tested 20+ forms and ran two directions, 3D Frosted Core against 2D Orbit Patterns. 3D won; each product page gets its own object from the same material and light.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Разобрал 8+ сервисов Nebius и роль каждого">Mapped 8+ Nebius services and what each one does</span></li><li><span data-ru="Протестировал 20+ форм и вёл два направления, 3D и 2D">Tested 20+ forms and ran two directions, 3D and 2D</span></li><li><span data-ru="Сделал шесть объектов в одном материале и одной схеме света, без стока">Built six objects in one material and light rig, zero stock</span></li><li><span data-ru="Спроектировал и собрал сайт-презентацию">Designed and built the presentation site</span></li></ol></div>
-    <div class="case-nums">
-      <div><span class="case-n">6</span><span class="mk" data-ru="ОБЪЕКТОВ, ПО ОДНОМУ НА СЕРВИС">OBJECTS, ONE PER SERVICE</span></div>
-      <div><span class="case-n">20+</span><span class="mk" data-ru="ФОРМ ПРОВЕРЕНО">FORMS TESTED</span></div>
-      <div><span class="case-n">0</span><span class="mk" data-ru="СТОКОВЫХ МАТЕРИАЛОВ">STOCK ASSETS</span></div>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-merch" aria-label="Next case: ivi — Merch">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.06 · REF IVI-MR</span>
-      <span class="case-next-t">ivi — Merch <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="МЕРЧ · КОММУНИКАЦИЯ БРЕНДА">MERCH · BRAND COMMUNICATION</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-ivi-merch" style="--ink:#161616;--rule:rgba(22,22,22,.25);--field:#161616" role="dialog" aria-modal="true" aria-label="ivi — Merch, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.06 · REF IVI-MR · КРАСКА ЧЁРНАЯ">SHEET 03.06 · REF IVI-MR · INK BLACK</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="МЕРЧ · КОММУНИКАЦИЯ БРЕНДА">MERCH · BRAND COMMUNICATION</span></div>
-        <h2 class="case-h">ivi —<br>Merch</h2>
-        <p class="body" style="max-width:44ch" data-ru="Полная линия мерча для команды иви: велкам-паки, стикеры, сумки, бутылки и стритвир в новом бренде.">A full merch line for the ivi team: welcome packs, stickers, bags, bottles and streetwear in the new brand.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="АРТ-ДИРЕКТОР КОММУНИКАЦИЙ И БРЕНДА">ART DIRECTOR, COMMUNICATION &amp; BRAND</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="3–4 МЕСЯЦА">3–4 MONTHS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2024</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА">HAND</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="IVI-MR" preserveaspectratio="none" aria-hidden="true"></svg><span>*IVI-MR*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-merch/v-main.mp4" data-poster="https://seifrinat.com/media/cases/ivi-merch/posters/v-main.jpg" style="aspect-ratio:1.3605" muted loop playsinline preload="none" aria-label="ivi — Merch"></video><figcaption class="mk"><span data-ru="РИС. 01 · КОЛЛЕКЦИЯ В ДЕЛЕ">FIG. 01 · THE COLLECTION IN USE</span><span><span data-ru="ИВИ">IVI</span></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Вынести новый бренд иви с экрана в повседневность команды, начиная с велкам-пака в первый день.">Carry the new ivi brand off the screen and into the team’s day, from the first day’s welcome pack on.</p></div>
-      <div><b class="mk" data-ru="[02] СОСТАВ">[02] SCOPE</b><p data-ru="Велкам-паки, стикеры, сумки-подушки, бутылки, футболки и худи, готический леттеринг и лимитированный дрип-пакет кофе с московской кофейней «Хороший тигр».">Welcome packs, stickers, pillow bags, bottles, tees and hoodies, a gothic lettering edition and a limited drip-coffee pack with Moscow coffee shop Good Tiger.</p></div>
-      <div><b class="mk" data-ru="[03] ИНСТРУМЕНТЫ">[03] MADE WITH</b><p data-ru="Figma, Cinema 4D и Redshift для визуализации, Midjourney и Procreate для графики, After Effects для моушна.">Figma, Cinema 4D and Redshift for product visuals, Midjourney and Procreate for graphics, After Effects for motion.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Арт-дирекшн всей линейки мерча в новом бренде иви">Art-directed the full merch line in the new ivi brand</span></li><li><span data-ru="Дизайн велкам-паков, стикеров, сумок, бутылок, футболок и худи">Designed welcome packs, stickers, bags, bottles, tees and hoodies</span></li><li><span data-ru="Сделал издание с готическим леттерингом и дрип-кофе с Good Tiger">Made the gothic lettering edition and the drip-coffee pack with Good Tiger</span></li><li><span data-ru="Продуктовые визуалы в Cinema 4D и Redshift, моушн в After Effects">Product visuals in Cinema 4D and Redshift, motion in After Effects</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-merch/01.jpg" width="1201" height="675" alt="ivi — Merch, lanyard and bag" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · ЛАНЬЯРД И СУМКА">FIG. 02 · LANYARD AND BAG</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-merch/v-bottle.mp4" data-poster="https://seifrinat.com/media/cases/ivi-merch/posters/v-bottle.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="ivi — Merch, bottle for everyone"></video><figcaption class="mk"><span data-ru="РИС. 03 · БУТЫЛКА ДЛЯ ВСЕГО">FIG. 03 · BOTTLE FOR EVERYONE</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-merch/v-tee.mp4" data-poster="https://seifrinat.com/media/cases/ivi-merch/posters/v-tee.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="ivi — Merch, tee · gothic edition"></video><figcaption class="mk"><span data-ru="РИС. 04 · ФУТБОЛКА · ГОТИЧЕСКАЯ СЕРИЯ">FIG. 04 · TEE · GOTHIC EDITION</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.4558" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-merch/02.jpg" width="1201" height="825" alt="ivi — Merch, welcome pack · stickers" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · ВЕЛКОМ-ПАК · СТИКЕРЫ">FIG. 05 · WELCOME PACK · STICKERS</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.1485" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-merch/03.jpg" width="1201" height="559" alt="ivi — Merch, gothic edition · drip coffee" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · ГОТИЧЕСКАЯ СЕРИЯ · ДРИП-КОФЕ">FIG. 06 · GOTHIC EDITION · DRIP COFFEE</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.3722" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-merch/v-char.mp4" data-poster="https://seifrinat.com/media/cases/ivi-merch/posters/v-char.jpg" style="aspect-ratio:1.3722" muted loop playsinline preload="none" aria-label="ivi — Merch, character × lettering"></video><figcaption class="mk"><span data-ru="РИС. 07 · ПЕРСОНАЖ × ЛЕТТЕРИНГ">FIG. 07 · CHARACTER × LETTERING</span><span></span></figcaption></figure>
-      <figure style="flex-grow:2.0000" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-merch/v-bag.mp4" data-poster="https://seifrinat.com/media/cases/ivi-merch/posters/v-bag.jpg" style="aspect-ratio:2.0000" muted loop playsinline preload="none" aria-label="ivi — Merch, the bag · product film"></video><figcaption class="mk"><span data-ru="РИС. 08 · СУМКА · ПРОДУКТОВЫЙ РОЛИК">FIG. 08 · THE BAG · PRODUCT FILM</span><span></span></figcaption></figure>
-      </div>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/198472937/Merch-Design-Collection-for-IVI" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#street-matter" aria-label="Next case: Street Matter">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.07 · REF STR-MT</span>
-      <span class="case-next-t">Street Matter <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="АРТ-ДИРЕКШН · AI-ПРОДАКШН · ВЕБ">ART DIRECTION · AI PRODUCTION · WEB</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-street-matter" style="--ink:#0052AD;--rule:rgba(0,82,173,.25);--field:#0052AD" role="dialog" aria-modal="true" aria-label="Street Matter, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.07 · REF STR-MT · КРАСКА ДОРОЖНАЯ СИНЯЯ">SHEET 03.07 · REF STR-MT · INK SIGN BLUE</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="АРТ-ДИРЕКШН · AI-ПРОДАКШН · ВЕБ">ART DIRECTION · AI PRODUCTION · WEB</span></div>
-        <h2 class="case-h">Street<br>Matter</h2>
-        <p class="body" style="max-width:44ch" data-ru="Городские объекты стали пронумерованным лимитированным дропом: бренд, кампания и работающий сайт, сделанные одним арт-директором с ИИ.">City objects turned into a numbered limited drop: brand, campaign and a working site, made by one art director with AI.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ИДЕЯ, АРТ-ДИРЕКШН, ДИЗАЙН, AI-ПРОДАКШН">IDEA, ART DIRECTION, DESIGN, AI PRODUCTION</span></div>
-        <div><b data-ru="КОМАНДА">TEAM </b><span data-ru="В ОДИНОЧКУ">SOLO</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2026</span></div>
-        <div><b data-ru="ТИП">TYPE </b><span data-ru="СОБСТВЕННЫЙ ПРОЕКТ">SELF-INITIATED</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-a"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="ИИ">AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="STR-MT" preserveaspectratio="none" aria-hidden="true"></svg><span>*STR-MT*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/street-matter/v-site.mp4" poster="https://seifrinat.com/media/posters/street.jpg" style="aspect-ratio:1.9692" muted loop playsinline preload="none" aria-label="Street Matter"></video><figcaption class="mk"><span data-ru="РИС. 01 · САЙТ">FIG. 01 · THE SITE</span><span><span data-ru="ЖИВОЙ САЙТ">LIVE</span></span></figcaption></figure>
-    </div>
-    <figure class="case-live" data-src="https://seifrinat.com/live/streetmatter/index.html">
-      <div class="case-live-bar mk"><span><i class="case-live-dot"></i><span data-ru="ЖИВОЙ САЙТ">LIVE SITE</span> · streetmatter.vercel.app</span><span class="case-live-act"><button type="button" class="case-live-max" data-ru="НА ВЕСЬ ЭКРАН ⤢">FULL SCREEN ⤢</button><a href="https://streetmatterfinalcinematicfast.vercel.app" target="_blank" rel="noopener" data-ru="ОТКРЫТЬ ↗">OPEN ↗</a></span></div>
-      <div class="case-live-win"><button type="button" class="case-live-run" aria-label="Run streetmatter.vercel.app here"><img data-src="https://seifrinat.com/media/cases/street-matter/live.jpg" data-srcset="https://seifrinat.com/media/cases/street-matter/live_m.jpg 1200w, https://seifrinat.com/media/cases/street-matter/live.jpg 1600w" sizes="(max-width: 900px) 100vw, 1400px" alt="" loading="lazy" decoding="async"><span class="mk" data-ru="▶ ЗАПУСТИТЬ САЙТ ЗДЕСЬ">▶ RUN THE SITE HERE</span></button></div>
-      <figcaption class="mk"><span data-ru="ЭТО НАСТОЯЩИЙ САЙТ, А НЕ ЗАПИСЬ: ЛИСТАЙТЕ И НАЖИМАЙТЕ">THE ACTUAL SITE, NOT A RECORDING: SCROLL AND CLICK</span><span></span></figcaption>
-    </figure>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Проверить, закроет ли один арт-директор с ИИ работу студии: от уличных фото до бренда, кампании и живого сайта.">Test whether one art director with AI can cover a studio’s workflow: from street photos to brand, campaign and a live site.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Таблички, столбики, кондиционеры и кнопки лифтов становятся дропом. У каждого объекта свой номер, история и место в серии.">Signs, bollards, air conditioners and lift buttons become a drop. Every object has its number, its story and its place in the series.</p></div>
-      <div><b class="mk" data-ru="[03] ПРОЦЕСС">[03] PROCESS</b><p data-ru="Стиль Swiss × Japan, постеры кампании и 17 вырезанных объектов с сохранёнными царапинами и наклейками. На сайте объекты летят в камеру при скролле. Код писал ИИ; масштаб, глубину, паузы и удар решал я.">A Swiss × Japan style, campaign posters and 17 cut-outs with scratches and stickers kept. On the site objects fly at the camera as you scroll. AI wrote the code; I decided scale, depth, pauses and impact.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Поставил задачу: один арт-директор с ИИ против процесса целой студии">Set the task: one art director with AI against a studio's workflow</span></li><li><span data-ru="Снял городские объекты и превратил 17 из них в 3D-вырезки">Shot the city objects and turned 17 of them into 3D cut-outs</span></li><li><span data-ru="Собрал айдентику, постеры Swiss × Japan и кампанию">Built the identity, Swiss × Japan posters and the campaign</span></li><li><span data-ru="Режиссировал сайт: масштаб, глубина, паузы, удар; сжал с 51 до 8 МБ">Directed the site: scale, depth, pauses, impact; cut it from 51 to 8 MB</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/street-matter/01.jpg" width="1200" height="675" alt="Street Matter, campaign · key visual" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · КАМПАНИЯ · КЕЙ-ВИЖУАЛ">FIG. 02 · CAMPAIGN · KEY VISUAL</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/street-matter/02.jpg" width="1000" height="1000" alt="Street Matter, series · the street is your dataset" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · СЕРИЯ · УЛИЦА: ТВОЙ ДАТАСЕТ">FIG. 03 · SERIES · THE STREET IS YOUR DATASET</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/street-matter/03.jpg" width="1000" height="1000" alt="Street Matter, photo → 3d" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ФОТО → 3D">FIG. 04 · PHOTO → 3D</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/street-matter/04.jpg" width="1000" height="1000" alt="Street Matter, visual system · posters" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · ВИЗУАЛЬНАЯ СИСТЕМА · ПОСТЕРЫ">FIG. 05 · VISUAL SYSTEM · POSTERS</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.0000" class="case-fig"><img src="https://seifrinat.com/media/cases/street-matter/05.jpg" width="1000" height="1000" alt="Street Matter, landing and presentation" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · ЛЕНДИНГ И ПРЕЗЕНТАЦИЯ">FIG. 06 · LANDING AND PRESENTATION</span><span></span></figcaption></figure>
-      </div>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">17</span><span class="mk" data-ru="ОБЪЕКТОВ В ДРОПЕ">OBJECTS IN THE DROP</span></div>
-      <div><span class="case-n">1.5–2 H</span><span class="mk" data-ru="ЧТОБЫ СОБРАТЬ СЦЕНУ">TO BUILD THE SCENE</span></div>
-      <div><span class="case-n">51 → 8 MB</span><span class="mk" data-ru="ПОСЛЕ ОПТИМИЗАЦИИ">AFTER OPTIMISATION</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="ИТОГ: РАБОТА, ДЛЯ КОТОРОЙ РАНЬШЕ НУЖНЫ БЫЛИ ДИЗАЙНЕР, 3D-ХУДОЖНИК И РАЗРАБОТЧИК. ПАЙПЛАЙН ЛЁГ В ОСНОВУ КУРСА AI/AD.">RESULT: WORK THAT USED TO NEED A DESIGNER, A 3D ARTIST AND A DEVELOPER. THE PIPELINE BECAME THE BASE OF THE AI/AD COURSE.</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://streetmatterfinalcinematicfast.vercel.app" target="_blank" rel="noopener" data-ru='ЖИВОЙ САЙТ &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'>LIVE SITE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-showreel" aria-label="Next case: ivi — Neural showreel">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.08 · REF IVI-NS</span>
-      <span class="case-next-t">ivi — Neural showreel <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="AI · МОУШН · КОМАНДНЫЙ ПРОДАКШН">AI · MOTION · TEAM PRODUCTION</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-ivi-showreel" style="--ink:#6A2BD9;--rule:rgba(106,43,217,.25);--field:#6A2BD9" role="dialog" aria-modal="true" aria-label="ivi — Neural showreel, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.08 · REF IVI-NS · КРАСКА ФИОЛЕТОВАЯ">SHEET 03.08 · REF IVI-NS · INK VIOLET</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="AI · МОУШН · КОМАНДНЫЙ ПРОДАКШН">AI · MOTION · TEAM PRODUCTION</span></div>
-        <h2 class="case-h">ivi —<br>Neural showreel</h2>
-        <p class="body" style="max-width:44ch" data-ru="Как дизайн-команда иви использовала нейросети в реальном продакшне, от концепт-арта до апскейла в 4K.">How the ivi design team used neural networks in real production, from concept art to 4K upscaling.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="АРТ-ДИРЕКТОР · ДИЗАЙН-КОМАНДА ИВИ">ART DIRECTOR · IVI DESIGN TEAM</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2022—24</span></div>
-        <div><b data-ru="ИНСТРУМЕНТЫ">TOOLS </b><span>FIREFLY · CHATGPT · PIKA · RUNWAY · SUNO · C4D</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-a"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="ИИ">AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="IVI-NS" preserveaspectratio="none" aria-hidden="true"></svg><span>*IVI-NS*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-reel-1.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-reel-1.jpg" style="aspect-ratio:1.9231" muted loop playsinline preload="none" aria-label="ivi — Neural showreel"></video><figcaption class="mk"><span data-ru="РИС. 01 · ШОУРИЛ, ЧАСТЬ 1">FIG. 01 · THE SHOWREEL, PART 1</span><span><span data-ru="ИВИ">IVI</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Показать бренд технологичным и показать, как дизайн-команда на самом деле работает с генеративными инструментами: не как фокус, а внутри задач.">Show the brand as tech-savvy and show how the design team really works with generative tools, not as a trick but inside briefs.</p></div>
-      <div><b class="mk" data-ru="[02] ЧТО ВНУТРИ">[02] WHAT IT SHOWS</b><p data-ru="Концепт-арт, титры, варианты логотипа, ресайзы, переводы, поиск и восстановление старых фильмов и постеров в 4K, всё внутри реальных задач иви.">Concept art, title sequences, logo variations, resizes, translations, search and 4K restoration of old films and posters, all inside real ivi tasks.</p></div>
-      <div><b class="mk" data-ru="[03] ПОЧЕМУ ЭТО ВАЖНО">[03] WHY IT MATTERS</b><p data-ru="Генеративные инструменты пришли в продакшн иви в 2022 году. Шоурил фиксирует эту работу всей команды.">Generative tools entered ivi’s in-house production in 2022. The reel records that work across the team.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="В 2022 году ввёл генеративные инструменты в продакшн дизайн-команды иви">Brought generative tools into the ivi design team's production in 2022</span></li><li><span data-ru="Определил, где ИИ работает в реальных задачах: концепт-арт, перевод, поиск, 4K-реставрация">Set where AI goes into real briefs: concept art, translation, search, 4K restoration</span></li><li><span data-ru="Собрал работы команды и срежиссировал шоурил">Collected the team's work and directed the showreel</span></li><li><span data-ru="Шоурил получил 3 награды «Среды», 2023–2024">The reel took 3 Sreda awards, 2023–2024</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-reel-2.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-reel-2.jpg" style="aspect-ratio:1.9231" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, the showreel, part 2"></video><figcaption class="mk"><span data-ru="РИС. 02 · ШОУРИЛ, ЧАСТЬ 2">FIG. 02 · THE SHOWREEL, PART 2</span><span><span data-ru="ИВИ">IVI</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.4452" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-showreel/01.jpg" width="1201" height="831" alt="ivi — Neural showreel, cover" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · ОБЛОЖКА">FIG. 03 · COVER</span><span><span>2022—24</span></span></figcaption></figure>
-      <figure style="flex-grow:1.6634" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-showreel/02.jpg" width="1201" height="722" alt="ivi — Neural showreel, what · how · who" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ЧТО · КАК · КТО">FIG. 04 · WHAT · HOW · WHO</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.5123" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1098418036.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1098418036.jpg" style="aspect-ratio:1.5123" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, translate · one shot, five languages"></video><figcaption class="mk"><span data-ru="РИС. 05 · ПЕРЕВОД · ОДИН КАДР, ПЯТЬ ЯЗЫКОВ">FIG. 05 · TRANSLATE · ONE SHOT, FIVE LANGUAGES</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.4706" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1098418109.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1098418109.jpg" style="aspect-ratio:1.4706" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, search · the best moments"></video><figcaption class="mk"><span data-ru="РИС. 06 · ПОИСК · ЛУЧШИЕ МОМЕНТЫ">FIG. 06 · SEARCH · THE BEST MOMENTS</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1098428067.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1098428067.jpg" style="aspect-ratio:2.3256" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, restore · old films in 4k"></video><figcaption class="mk"><span data-ru="РИС. 07 · РЕСТАВРАЦИЯ · СТАРЫЕ ФИЛЬМЫ В 4K">FIG. 07 · RESTORE · OLD FILMS IN 4K</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.2841" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1098730679.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1098730679.jpg" style="aspect-ratio:1.2841" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, concept art · neural ivi"></video><figcaption class="mk"><span data-ru="РИС. 08 · КОНЦЕПТ-АРТ · НЕЙРО-ИВИ">FIG. 08 · CONCEPT ART · NEURAL IVI</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.6771" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1086681942.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1086681942.jpg" style="aspect-ratio:1.6771" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, prompts · 539 and counting"></video><figcaption class="mk"><span data-ru="РИС. 09 · ПРОМПТЫ · 539 И БОЛЬШЕ">FIG. 09 · PROMPTS · 539 AND COUNTING</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-showreel/v-1098829442.mp4" data-poster="https://seifrinat.com/media/cases/ivi-showreel/posters/v-1098829442.jpg" style="aspect-ratio:2.2923" muted loop playsinline preload="none" aria-label="ivi — Neural showreel, 4k quality · upscale"></video><figcaption class="mk"><span data-ru="РИС. 10 · 4K-КАЧЕСТВО · АПСКЕЙЛ">FIG. 10 · 4K QUALITY · UPSCALE</span><span></span></figcaption></figure>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/226543225/Neural-Showreel-ivi" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#xsolla-gas" aria-label="Next case: Xsolla Gas">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.10 · REF XSL-GS</span>
-      <span class="case-next-t">Xsolla Gas <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="ПРОДУКТОВЫЙ КОНЦЕПТ · АРТ-ДИРЕКШН · AI 3D">PRODUCT CONCEPT · ART DIRECTION · AI 3D</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-xsolla-gas" style="--ink:#007590;--rule:rgba(0,117,144,.25);--field:#007590" role="dialog" aria-modal="true" aria-label="Xsolla Gas, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.10 · REF XSL-GS · КРАСКА БИРЮЗОВАЯ">SHEET 03.10 · REF XSL-GS · INK TEAL</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="ПРОДУКТОВЫЙ КОНЦЕПТ · АРТ-ДИРЕКШН · AI 3D">PRODUCT CONCEPT · ART DIRECTION · AI 3D</span></div>
-        <h2 class="case-h">Xsolla<br>Gas</h2>
-        <p class="body" style="max-width:44ch" data-ru="Самостоятельное исследование: как абстрактная комиссия за транзакцию становится видимым объектом с запасом внутри.">An independent exploration: how an abstract transaction fee becomes a visible object with a reserve inside.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ПРОДУКТОВЫЙ ДИЗАЙНЕР И АРТ-ДИРЕКТОР, ОТ ИДЕИ ДО ПРОТОТИПА">PRODUCT DESIGNER &amp; ART DIRECTOR, END TO END</span></div>
-        <div><b data-ru="ТИП">TYPE </b><span data-ru="НЕЗАВИСИМЫЙ КОНЦЕПТ">INDEPENDENT CONCEPT</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="3 НЕДЕЛИ">3 WEEKS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2026</span></div>
-        <div><b data-ru="ПРИМЕЧАНИЕ">NOTE </b><span data-ru="НАПРАВЛЕНИЕ 03 ОПИРАЕТСЯ НА АЙДЕНТИКУ XSOLLA ОТ PENTAGRAM; ARCHIVE И SOL ПРИНАДЛЕЖАТ ИМ">DIRECTION 03 BUILDS ON PENTAGRAM’S XSOLLA IDENTITY; ARCHIVE AND SOL ARE THEIRS</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-b"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА + ИИ">HAND + AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="XSL-GS" preserveaspectratio="none" aria-hidden="true"></svg><span>*XSL-GS*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/xsolla.mp4" poster="https://seifrinat.com/media/posters/xsolla.jpg" style="aspect-ratio:2.1286" muted loop playsinline preload="none" aria-label="Xsolla Gas"></video><figcaption class="mk"><span data-ru="РИС. 01 · ТРИ КОНЦЕПТА ВХОДА · ОДИН ЖИВОЙ СЦЕНАРИЙ">FIG. 01 · THREE SIGN-IN CONCEPTS · ONE LIVE FLOW</span><span><span data-ru="ПРОТОТИП">PROTOTYPE</span></span></figcaption></figure>
-    </div>
-    <figure class="case-live" data-src="https://seifrinat.com/live/xsolla-gas/index.html">
-      <div class="case-live-bar mk"><span><i class="case-live-dot"></i><span data-ru="ЖИВОЙ САЙТ">LIVE SITE</span> · xsolla-gas.vercel.app</span><span class="case-live-act"><button type="button" class="case-live-max" data-ru="НА ВЕСЬ ЭКРАН ⤢">FULL SCREEN ⤢</button><a href="https://xsolla-gas.vercel.app" target="_blank" rel="noopener" data-ru="ОТКРЫТЬ ↗">OPEN ↗</a></span></div>
-      <div class="case-live-win"><button type="button" class="case-live-run" aria-label="Run xsolla-gas.vercel.app here"><img data-src="https://seifrinat.com/media/cases/xsolla-gas/live.jpg" data-srcset="https://seifrinat.com/media/cases/xsolla-gas/live_m.jpg 1200w, https://seifrinat.com/media/cases/xsolla-gas/live.jpg 1600w" sizes="(max-width: 900px) 100vw, 1400px" alt="" loading="lazy" decoding="async"><span class="mk" data-ru="▶ ЗАПУСТИТЬ САЙТ ЗДЕСЬ">▶ RUN THE SITE HERE</span></button></div>
-      <figcaption class="mk"><span data-ru="ЭТО НАСТОЯЩИЙ САЙТ, А НЕ ЗАПИСЬ: ЛИСТАЙТЕ И НАЖИМАЙТЕ">THE ACTUAL SITE, NOT A RECORDING: SCROLL AND CLICK</span><span></span></figcaption>
-    </figure>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Пакеты, статус, Backpack и вход через ID уже работали, но сам Gas ощущался как плата за комиссию: невидимый и абстрактный.">Packages, status, Backpack and ID sign-in already worked, but Gas itself felt like paying a fee: invisible and abstract.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Дать запасу форму, а каждой трате видимое последствие: 300 → 299 → 298. Один платёж, один пакет, растущий статус.">Give the reserve a form and every spend a visible consequence: 300 → 299 → 298. One payment, one package, status that grows.</p></div>
-      <div><b class="mk" data-ru="[03] ПРОЦЕСС">[03] PROCESS</b><p data-ru="Три направления на одном сценарии: Картридж, Игровой кейс и Archive на языке самого бренда. 3D-рендеры с помощью ИИ, потом каждое направление стало рабочим HTML-прототипом через вайбкодинг.">Three directions on one flow: Cartridge, Game case, and Archive in the brand’s own language. AI-assisted 3D renders, then each direction vibe-coded into a working HTML prototype.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Переформулировал задачу: сделать комиссию видимым объектом с запасом">Reframed the task: make the fee a visible object with a reserve</span></li><li><span data-ru="Разработал три направления на одном сценарии: Картридж, Игровой кейс, Архив">Designed three directions on one flow: Cartridge, Game case, Archive</span></li><li><span data-ru="Срежиссировал 16+ 3D-рендеров с ИИ">Directed 16+ AI 3D renders</span></li><li><span data-ru="Собрал три рабочих HTML-прототипа входа и списания">Built three working HTML prototypes of the sign-in and spend flow</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/xsolla-gas/01.jpg" srcset="https://seifrinat.com/media/cases/xsolla-gas/01_m.jpg 1200w, https://seifrinat.com/media/cases/xsolla-gas/01.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1350" alt="Xsolla Gas, the story · starting point" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · ИСТОРИЯ · ОТПРАВНАЯ ТОЧКА">FIG. 02 · THE STORY · STARTING POINT</span><span><span data-ru="ИССЛЕДОВАНИЕ">EXPLORATION</span></span></figcaption></figure>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/xsolla-gas/v-signin.mp4" data-poster="https://seifrinat.com/media/cases/xsolla-gas/posters/v-signin.jpg" style="aspect-ratio:1.9672" muted loop playsinline preload="none" aria-label="Xsolla Gas, xsolla id · a mascot that watches you type"></video><figcaption class="mk"><span data-ru="РИС. 03 · XSOLLA ID · МАСКОТ, КОТОРЫЙ СЛЕДИТ, КАК ТЫ ПЕЧАТАЕШЬ">FIG. 03 · XSOLLA ID · A MASCOT THAT WATCHES YOU TYPE</span><span><span data-ru="ПРОТОТИП">PROTOTYPE</span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/xsolla-gas/02.jpg" srcset="https://seifrinat.com/media/cases/xsolla-gas/02_m.jpg 1200w, https://seifrinat.com/media/cases/xsolla-gas/02.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1350" alt="Xsolla Gas, direction 01 · cartridge" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · НАПРАВЛЕНИЕ 01 · КАРТРИДЖ">FIG. 04 · DIRECTION 01 · CARTRIDGE</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><img src="https://seifrinat.com/media/cases/xsolla-gas/03.jpg" srcset="https://seifrinat.com/media/cases/xsolla-gas/03_m.jpg 1200w, https://seifrinat.com/media/cases/xsolla-gas/03.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1350" alt="Xsolla Gas, direction 02 · game case" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · НАПРАВЛЕНИЕ 02 · ИГРОВОЙ КЕЙС">FIG. 05 · DIRECTION 02 · GAME CASE</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/xsolla-gas/04.jpg" srcset="https://seifrinat.com/media/cases/xsolla-gas/04_m.jpg 1200w, https://seifrinat.com/media/cases/xsolla-gas/04.jpg 2400w" sizes="(max-width: 900px) 100vw, 1400px" width="2400" height="1350" alt="Xsolla Gas, direction 03 · archive, pentagram language" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · НАПРАВЛЕНИЕ 03 · ARCHIVE, ЯЗЫК PENTAGRAM">FIG. 06 · DIRECTION 03 · ARCHIVE, PENTAGRAM LANGUAGE</span><span><span>w</span></span></figcaption></figure>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/xsolla-gas/v-spend.mp4" data-poster="https://seifrinat.com/media/cases/xsolla-gas/posters/v-spend.jpg" style="aspect-ratio:2.1286" muted loop playsinline preload="none" aria-label="Xsolla Gas, one scenario · 300 → 299 → 297"></video><figcaption class="mk"><span data-ru="РИС. 07 · ОДИН СЦЕНАРИЙ · 300 → 299 → 297">FIG. 07 · ONE SCENARIO · 300 → 299 → 297</span><span><span data-ru="ПРОТОТИП">PROTOTYPE</span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">3</span><span class="mk" data-ru="НАПРАВЛЕНИЯ">DESIGN DIRECTIONS</span></div>
-      <div><span class="case-n">3</span><span class="mk" data-ru="РАБОЧИХ HTML-ПРОТОТИПА">WORKING HTML PROTOTYPES</span></div>
-      <div><span class="case-n">16+</span><span class="mk" data-ru="ИИ-РЕНДЕРОВ">AI RENDERS</span></div>
-    </div>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://xsolla-gas.vercel.app/" target="_blank" rel="noopener" data-ru='ОТКРЫТЬ ПРОТОТИПЫ &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'>OPEN THE PROTOTYPES <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#togliatti" aria-label="Next case: Togliatti. The Other Side">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.11 · REF TGL-OS</span>
-      <span class="case-next-t">Togliatti. The Other Side <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="ВЕБ · АРТ-ДИРЕКШН · AI">WEB · ART DIRECTION · AI</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-togliatti" style="--ink:#2E6A29;--rule:rgba(46,106,41,.25);--field:#2E6A29" role="dialog" aria-modal="true" aria-label="Togliatti. The Other Side, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.11 · REF TGL-OS · КРАСКА ЛЕСНАЯ">SHEET 03.11 · REF TGL-OS · INK FOREST</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="ВЕБ · АРТ-ДИРЕКШН · AI">WEB · ART DIRECTION · AI</span></div>
-        <h2 class="case-h">Togliatti.<br>The Other Side</h2>
-        <p class="body" style="max-width:44ch" data-ru="Бесплатный путеводитель по Жигулёвским горам и Волге, который уговаривает путешественников остаться. Его собрал один человек, управляя ИИ.">A free guide to the Zhiguli Mountains and the Volga that makes travellers stay, built by one person directing AI.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="В ОДИНОЧКУ · АРТ-ДИРЕКШН, ПРОДУКТ, КОНТЕНТ">SOLO · ART DIRECTION, PRODUCT, CONTENT</span></div>
-        <div><b data-ru="СРОК">TIME </b><span data-ru="2 НЕДЕЛИ">2 WEEKS</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2026</span></div>
-        <div><b data-ru="ТИП">TYPE </b><span data-ru="СОБСТВЕННЫЙ ПРОЕКТ, БЕЗ БЮДЖЕТА">SELF-INITIATED, NO BUDGET</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-b"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА + ИИ">HAND + AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="TGL-OS" preserveaspectratio="none" aria-hidden="true"></svg><span>*TGL-OS*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/togliatti/v-site-1.mp4" data-poster="https://seifrinat.com/media/cases/togliatti/posters/v-site-1.jpg" style="aspect-ratio:1.9552" muted loop playsinline preload="none" aria-label="Togliatti. The Other Side"></video><figcaption class="mk"><span data-ru="РИС. 01 · ГИД · СО СВОИМ ЗВУКОМ">FIG. 01 · THE GUIDE · WITH ITS SOUNDSCAPE</span><span><span data-ru="ЖИВОЙ САЙТ">LIVE</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <figure class="case-live" data-src="https://seifrinat.com/live/togliatti/index.html?lang=en">
-      <div class="case-live-bar mk"><span><i class="case-live-dot"></i><span data-ru="ЖИВОЙ САЙТ">LIVE SITE</span> · tolyatti-nature-routes.vercel.app</span><span class="case-live-act"><button type="button" class="case-live-max" data-ru="НА ВЕСЬ ЭКРАН ⤢">FULL SCREEN ⤢</button><a href="https://tolyatti-nature-routes.vercel.app/en/" target="_blank" rel="noopener" data-ru="ОТКРЫТЬ ↗">OPEN ↗</a></span></div>
-      <div class="case-live-win"><button type="button" class="case-live-run" aria-label="Run tolyatti-nature-routes.vercel.app here"><img data-src="https://seifrinat.com/media/cases/togliatti/live.jpg" data-srcset="https://seifrinat.com/media/cases/togliatti/live_m.jpg 1200w, https://seifrinat.com/media/cases/togliatti/live.jpg 1600w" sizes="(max-width: 900px) 100vw, 1400px" alt="" loading="lazy" decoding="async"><span class="mk" data-ru="▶ ЗАПУСТИТЬ САЙТ ЗДЕСЬ">▶ RUN THE SITE HERE</span></button></div>
-      <figcaption class="mk"><span data-ru="ЭТО НАСТОЯЩИЙ САЙТ, А НЕ ЗАПИСЬ: ЛИСТАЙТЕ И НАЖИМАЙТЕ">THE ACTUAL SITE, NOT A RECORDING: SCROLL AND CLICK</span><span></span></figcaption>
-    </figure>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Тольятти знают по Ладе и проезжают мимо. А город стоит рядом с национальным парком и Самарской Лукой.">People know Togliatti for Lada cars and pass through. The city sits next to a national park and the Samara Bend.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Гид красивый, честный и полезный на тропе: у каждой главы свой цвет пейзажа и звуковой фон, которые сменяются при скролле.">A guide that is beautiful, honest and useful on the trail: each chapter has its own landscape colour and soundscape that crossfades as you scroll.</p></div>
-      <div><b class="mk" data-ru="[03] ПРОЦЕСС">[03] PROCESS</b><p data-ru="Я вёл ИИ как продакшн-команду: бриф, референсы, скетч в Figma, ревью. Первая версия на ChatGPT вышла тесной, и я пересобрал её с Claude. Вкус, факты и права на фото остались за человеком.">I directed AI like a production team: brief, references, a Figma sketch, review. The first ChatGPT version was cramped, so I rebuilt it with Claude. Taste, facts and photo rights stayed human.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Продукт: планировщик маршрута, карта с тропами и слоями, свёрстанный PDF">Product: route planner, map with trails and layers, designed PDF</span></li><li><span data-ru="Арт-дирекшн: у каждой главы свой цвет и звук">Art direction: a colour and a soundscape per chapter</span></li><li><span data-ru="Контент: тексты, факты, 29 постеров с животными, пять языков">Content: texts, facts, 29 wildlife posters, five languages</span></li><li><span data-ru="Режиссировал ИИ как продакшн-команду; вторая версия по отзывам читателей">Directed AI as the production team; v2 from readers' feedback</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/togliatti/v-site-2.mp4" data-poster="https://seifrinat.com/media/cases/togliatti/posters/v-site-2.jpg" style="aspect-ratio:1.9552" muted loop playsinline preload="none" aria-label="Togliatti. The Other Side, the guide, part 2 · map, history, languages"></video><figcaption class="mk"><span data-ru="РИС. 02 · ГИД, ЧАСТЬ 2 · КАРТА, ИСТОРИЯ, ЯЗЫКИ">FIG. 02 · THE GUIDE, PART 2 · MAP, HISTORY, LANGUAGES</span><span><span data-ru="ЖИВОЙ САЙТ">LIVE</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <a class="case-art" href="https://vc.ru/ai/3235819-gid-po-tolyatti-s-kartoy-i-zvukom" target="_blank" rel="noopener" aria-label="Read the article on VC.RU: One designer, AI and a home town: how I built a guide to Togliatti with sound, a map and mammoths">
-      <div class="case-art-top mk"><span data-ru="ЗАМЕТКИ С ПРОИЗВОДСТВА">FIELD NOTES · MAKING OF</span><span>VC.RU · 04.11.2026 · <span data-ru="СТАТЬЯ НА РУССКОМ">ARTICLE IN RU</span></span></div>
-      <div class="case-art-in">
-        <div class="case-art-h"><p class="case-art-t" data-ru="Один дизайнер, AI и&amp;nbsp;родной город: как я&amp;nbsp;собрал гид по&amp;nbsp;Тольятти со&amp;nbsp;звуком, картой и&amp;nbsp;мамонтами">One designer, AI and a home town: how I built a guide to Togliatti with sound, a map and mammoths</p><p class="case-art-en mk" data-ru="ТЕКСТ: РИНАТ СЕЙФ">BY RINAT SEIF · THE ARTICLE IS IN RUSSIAN</p></div>
-        <ol class="case-art-pts">
-        <li><span class="case-art-k mk">01</span><b class="mk" data-ru="AI: КОМАНДА, Я АРТ-ДИРЕКТОР">AI IS THE TEAM, I DIRECT IT</b><p data-ru="Код писал Claude. Дизайн, тексты, факты и каждое «нет» остались за мной.">Claude wrote the code. Design, text, facts and every “no” stayed with me.</p></li>
-        <li><span class="case-art-k mk">02</span><b class="mk" data-ru="ПЕРВАЯ ВЕРСИЯ БЫЛА ПЛОХОЙ">THE FIRST VERSION WAS BAD</b><p data-ru="Без направления AI выдаёт среднее. Черновик в ChatGPT был безликим, и я собрал гид заново.">Without direction AI gives you the average. The ChatGPT draft was generic, so I rebuilt it.</p></li>
-        <li><span class="case-art-k mk">03</span><b class="mk" data-ru="ЛЮДИ СДЕЛАЛИ САЙТ ЛУЧШЕ">PEOPLE MADE IT BETTER</b><p data-ru="Читатели присылали места и фото; большое обновление вышло через неделю после запуска.">Readers sent places and photos; a big update shipped a week after launch.</p></li>
-        </ol>
-      </div>
-      <div class="case-art-foot mk"><span data-ru="СТАТИЧНЫЙ HTML/JS · LEAFLET + OSM · PDF-LIB · WEB AUDIO · БЕСПЛАТНЫЙ VERCEL · БЮДЖЕТ 0">STATIC HTML/JS · LEAFLET + OSM · PDF-LIB · WEB AUDIO · VERCEL FREE TIER · BUDGET 0</span><span class="case-art-go" data-ru="ЧИТАТЬ НА VC.RU ↗">READ ON VC.RU ↗</span></div>
-    </a>
-    <div class="case-nums">
-      <div><span class="case-n">29</span><span class="mk" data-ru="АВТОРСКИХ ПОСТЕРОВ С ЖИВОТНЫМИ">ORIGINAL WILDLIFE POSTERS</span></div>
-      <div><span class="case-n">5</span><span class="mk" data-ru="ЯЗЫКОВ, ВЫБОР ПО БРАУЗЕРУ">LANGUAGES, CHOSEN BY BROWSER</span></div>
-      <div><span class="case-n">1</span><span class="mk" data-ru="НЕДЕЛЯ ДО ПЕРВОГО ОБНОВЛЕНИЯ ПО ОТЗЫВАМ">WEEK TO THE FIRST USER-LED UPDATE</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="ПЛАНИРОВЩИК МАРШРУТА В ГОТОВЫЙ PDF · КАРТА С ТРОПАМИ, ТОПОГРАФИЕЙ И ДОИСТОРИЧЕСКИМ СЛОЕМ · ПОСЕТИТЕЛИ ДОБАВЛЯЮТ МЕСТА И ФОТО">ROUTE PLANNER TO A DESIGNED PDF · MAP WITH TRAILS, TOPO AND A PREHISTORIC LAYER · VISITORS ADD PLACES AND PHOTOS</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://tolyatti-nature-routes.vercel.app" target="_blank" rel="noopener" data-ru='ЖИВОЙ САЙТ &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'>LIVE SITE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-numbers" aria-label="Next case: ivi — Numbers made by AI">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.12 · REF IVI-NM</span>
-      <span class="case-next-t">ivi — Numbers made by AI <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="AI · CRM · ИЛЛЮСТРАЦИЯ">AI · CRM · ILLUSTRATION</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-ivi-numbers" style="--ink:#C2410C;--rule:rgba(194,65,12,.25);--field:#C2410C" role="dialog" aria-modal="true" aria-label="ivi — Numbers made by AI, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.12 · REF IVI-NM · КРАСКА ОРАНЖЕВАЯ">SHEET 03.12 · REF IVI-NM · INK ORANGE</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="AI · CRM · ИЛЛЮСТРАЦИЯ">AI · CRM · ILLUSTRATION</span></div>
-        <h2 class="case-h">ivi —<br>Numbers made by AI</h2>
-        <p class="body" style="max-width:44ch" data-ru="Цифры к годовщине работы для каждого сотрудника иви, перерисованные в Midjourney в 3D-стиле нового бренда.">Work-anniversary numbers for every ivi employee, redrawn with Midjourney in the 3D style of the new brand.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="АРТ-ДИРЕКТОР · ДИЗАЙН-КОМАНДА ИВИ">ART DIRECTOR · IVI DESIGN TEAM</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2024</span></div>
-        <div><b data-ru="ИНСТРУМЕНТЫ">TOOLS </b><span data-ru="MIDJOURNEY · FIGMA · PHOTOSHOP · ILLUSTRATOR">MIDJOURNEY · FIGMA · PHOTOSHOP · ILLUSTRATOR</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-b"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="РУКА + ИИ">HAND + AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="IVI-NM" preserveaspectratio="none" aria-hidden="true"></svg><span>*IVI-NM*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-numbers/v-908584964.mp4" data-poster="https://seifrinat.com/media/cases/ivi-numbers/posters/v-908584964.jpg" style="aspect-ratio:1.5267" muted loop playsinline preload="none" aria-label="ivi — Numbers made by AI"></video><figcaption class="mk"><span data-ru="РИС. 01 · ДВИЖЕНИЕ · 6 ЛЕТ">FIG. 01 · MOTION · YEAR 6</span><span><span data-ru="ИВИ">IVI</span></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Иви поздравляет каждого сотрудника с годовщиной работы письмом. После ребрендинга 2022 года старые цифры перестали совпадать с брендом.">ivi congratulates every employee on their work anniversary by email. After the 2022 rebrand the old numbers no longer matched the brand.</p></div>
-      <div><b class="mk" data-ru="[02] ИДЕЯ">[02] IDEA</b><p data-ru="Сделать каждый год объёмным объектом, похожим на шар, в новом стиле иви, чтобы письмо про 1 год и про 16 лет выглядели одной семьёй.">Treat each year as a balloon-like 3D object in ivi’s new style, so a letter about 1 year and one about 16 years feel like one family.</p></div>
-      <div><b class="mk" data-ru="[03] ПРОЦЕСС">[03] PROCESS</b><p data-ru="Midjourney даёт 5–6 вариантов на цифру, лучший выбирается и дорабатывается векторными элементами в Figma и Photoshop. Этот же пайплайн потом пошёл в другие CRM-визуалы иви.">Midjourney gives 5–6 variants per number, the best one is chosen and finished with vector elements in Figma and Photoshop. The same pipeline later fed other ivi CRM visuals.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Заметил, что старые цифры к годовщинам выпали из нового бренда">Saw the old anniversary numbers no longer matched the rebrand</span></li><li><span data-ru="Задал идею: каждый год как надувной 3D-объект в стиле иви">Set the idea: every year as a balloon-like 3D object in ivi's style</span></li><li><span data-ru="Собрал процесс: Midjourney, отбор лучшего, векторная доводка в Figma">Built the pipeline: Midjourney, best pick, vector finish in Figma</span></li><li><span data-ru="16 цифр; тот же процесс потом пошёл в другие CRM-визуалы">16 numbers; the same pipeline then fed other CRM visuals</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-numbers/01.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/01_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/01.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1114" alt="ivi — Numbers made by AI, ai based · the brief" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · НА ОСНОВЕ AI · БРИФ">FIG. 02 · AI BASED · THE BRIEF</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.4953" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-numbers/v-907471029.mp4" data-poster="https://seifrinat.com/media/cases/ivi-numbers/posters/v-907471029.jpg" style="aspect-ratio:1.4953" muted loop playsinline preload="none" aria-label="ivi — Numbers made by AI, motion · year 2"></video><figcaption class="mk"><span data-ru="РИС. 03 · ДВИЖЕНИЕ · 2 ГОДА">FIG. 03 · MOTION · YEAR 2</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.4953" class="case-fig"><video src="https://seifrinat.com/media/cases/ivi-numbers/v-907471115.mp4" data-poster="https://seifrinat.com/media/cases/ivi-numbers/posters/v-907471115.jpg" style="aspect-ratio:1.4953" muted loop playsinline preload="none" aria-label="ivi — Numbers made by AI, motion · year 3"></video><figcaption class="mk"><span data-ru="РИС. 04 · ДВИЖЕНИЕ · 3 ГОДА">FIG. 04 · MOTION · YEAR 3</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-numbers/03.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/03_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/03.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1372" alt="ivi — Numbers made by AI, old vs new · 2016 → 2022 → 2023" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · БЫЛО И СТАЛО · 2016 → 2022 → 2023">FIG. 05 · OLD VS NEW · 2016 → 2022 → 2023</span><span></span></figcaption></figure>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-numbers/06.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/06_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/06.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="944" alt="ivi — Numbers made by AI, process · midjourney → best pick → vector" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · ПРОЦЕСС · MIDJOURNEY → ЛУЧШИЙ ВАРИАНТ → ВЕКТОР">FIG. 06 · PROCESS · MIDJOURNEY → BEST PICK → VECTOR</span><span></span></figcaption></figure>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-numbers/07.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/07_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/07.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1108" alt="ivi — Numbers made by AI, ai mode · ivi’s 3d style" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 07 · AI-РЕЖИМ · 3D-СТИЛЬ ИВИ">FIG. 07 · AI MODE · IVI’S 3D STYLE</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:0.8503" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-numbers/09.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/09_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/09.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="2258" alt="ivi — Numbers made by AI, variations · 1 to 16" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 08 · ВАРИАЦИИ · ОТ 1 ДО 16">FIG. 08 · VARIATIONS · 1 TO 16</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.4491" class="case-fig"><img src="https://seifrinat.com/media/cases/ivi-numbers/10.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/10_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/10.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1325" alt="ivi — Numbers made by AI, year 12" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 09 · 12 ЛЕТ">FIG. 09 · YEAR 12</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/ivi-numbers/v-907471343.mp4" data-poster="https://seifrinat.com/media/cases/ivi-numbers/posters/v-907471343.jpg" style="aspect-ratio:1.4414" muted loop playsinline preload="none" aria-label="ivi — Numbers made by AI, motion · year 4"></video><figcaption class="mk"><span data-ru="РИС. 10 · ДВИЖЕНИЕ · 4 ГОДА">FIG. 10 · MOTION · YEAR 4</span><span></span></figcaption></figure>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/ivi-numbers/08.jpg" srcset="https://seifrinat.com/media/cases/ivi-numbers/08_m.jpg 1200w, https://seifrinat.com/media/cases/ivi-numbers/08.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1174" alt="ivi — Numbers made by AI, x16 numbers" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 11 · 16 ЦИФР">FIG. 11 · X16 NUMBERS</span><span></span></figcaption></figure>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">16</span><span class="mk" data-ru="ЦИФР, ПО ОДНОЙ НА КАЖДЫЙ ГОД">NUMBERS, ONE FOR EACH YEAR</span></div>
-      <div><span class="case-n">2.9K</span><span class="mk" data-ru="ПРОСМОТРОВ НА BEHANCE">VIEWS ON BEHANCE</span></div>
-      <div><span class="case-n">5–6</span><span class="mk" data-ru="AI-ВАРИАНТОВ НА ЦИФРУ">AI VARIANTS PER NUMBER</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="ДИЗАЙН-КОМАНДА ИВИ: MITYA OSADCHUK, ILYA VAKHRUSHEV, RINAT SEIF, ANGELINA DUMAS, GRAG MERNIY, IGOR RYZHOV">IVI DESIGN TEAM: MITYA OSADCHUK, ILYA VAKHRUSHEV, RINAT SEIF, ANGELINA DUMAS, GRAG MERNIY, IGOR RYZHOV</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/190213573/ivi-numbers-made-by-AI" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#celestial" aria-label="Next case: Celestial Cyber: Prophecy">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.13 · REF CLS-CY</span>
-      <span class="case-next-t">Celestial Cyber: Prophecy <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="AI-КИНО · ТРЕЙЛЕР · ИВИ">AI CINEMA · TRAILER · IVI</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-celestial" style="--ink:#A3128C;--rule:rgba(163,18,140,.25);--field:#A3128C" role="dialog" aria-modal="true" aria-label="Celestial Cyber: Prophecy, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.13 · REF CLS-CY · КРАСКА СЛИВОВАЯ">SHEET 03.13 · REF CLS-CY · INK PLUM</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="AI-КИНО · ТРЕЙЛЕР · ИВИ">AI CINEMA · TRAILER · IVI</span></div>
-        <h2 class="case-h">Celestial Cyber:<br>Prophecy</h2>
-        <p class="body" style="max-width:44ch" data-ru="Трейлер к фильму, которого не существует, целиком сделанный AI-инструментами для иви: сценарий, кадры, голоса, движение и музыка.">A trailer for a film that does not exist, made end to end with AI tools for ivi: script, frames, voices, motion and score.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="КЛИЕНТ">CLIENT </b><span data-ru="ИВИ · СТРИМИНГОВЫЙ СЕРВИС">IVI · STREAMING SERVICE</span></div>
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ИДЕЯ, АРТ-ДИРЕКШН, МОНТАЖ">IDEA, ART DIRECTION, EDIT</span></div>
-        <div><b data-ru="ГОД">YEAR </b><span>2023</span></div>
-        <div><b data-ru="ИНСТРУМЕНТЫ">TOOLS </b><span data-ru="CHATGPT · MIDJOURNEY · RUNWAY · SUNO · AFTER EFFECTS">CHATGPT · MIDJOURNEY · RUNWAY · SUNO · AFTER EFFECTS</span></div>
-        <div class="hai"><b data-ru="СДЕЛАНО">MADE BY </b><span class="hai-l"><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="ИДЕЯ">IDEA</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-h"><i aria-hidden="true"></i><em data-ru="РЕЖИССУРА">DIRECTION</em><span data-ru="РУКА">HAND</span></span><span class="hai-s hai-a"><i aria-hidden="true"></i><em data-ru="ПРОИЗВОДСТВО">MAKING</em><span data-ru="ИИ">AI</span></span></span></div>
-        <div class="case-bc"><svg class="bc" data-bc="CLS-CY" preserveaspectratio="none" aria-hidden="true"></svg><span>*CLS-CY*</span></div>
-      </div>
-    </div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/celestial/v-trailer.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-trailer.jpg" style="aspect-ratio:2.1333" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy"></video><figcaption class="mk"><span data-ru="РИС. 01 · ТРЕЙЛЕР">FIG. 01 · THE TRAILER</span><span><span data-ru="ИВИ">IVI</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-    </div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ЗАДАЧА">[01] TASK</b><p data-ru="Показать, что модные AI-инструменты уже умеют в контенте: кинотрейлер без съёмки, актёров и студии.">Show what trendy AI tools can already do for content: a cinematic trailer with no shoot, no actors and no studio.</p></div>
-      <div><b class="mk" data-ru="[02] ПРОЦЕСС">[02] PROCESS</b><p data-ru="ChatGPT написал сценарий, его разложили на раскадровку, Midjourney построил мир и каждый кадр, AI-боты озвучили героев, Runway оживил кадры, Suno написал музыку.">ChatGPT wrote the script, it was broken into a storyboard, Midjourney built the world and every frame, AI bots voiced the characters, Runway put the frames in motion and Suno wrote the score.</p></div>
-      <div><b class="mk" data-ru="[03] МОЯ РОЛЬ">[03] MY PART</b><p data-ru="Идея, образ и темп: выбрать, что оставить из сотен генераций, и смонтировать из этого минуту кино в After Effects.">Idea, look and pacing: choosing what to keep from hundreds of generations and cutting it into one minute of film in After Effects.</p></div>
-    </div>
-    <div class="case-did"><b class="mk" data-ru="ЧТО Я СДЕЛАЛ">WHAT I DID</b><ol><li><span data-ru="Идея: трейлер к фильму, которого нет">Idea: a trailer for a film that does not exist</span></li><li><span data-ru="Написал сценарий с ChatGPT и разбил его на раскадровку">Wrote the script with ChatGPT and broke it into a storyboard</span></li><li><span data-ru="Режиссировал мир в Midjourney, движение в Runway, музыку в Suno">Directed the world in Midjourney, motion in Runway, score in Suno</span></li><li><span data-ru="Отбирал из сотен генераций и смонтировал минуту в After Effects">Picked from hundreds of generations and cut one minute in After Effects</span></li></ol></div>
-    <div class="case-gal">
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/celestial/01.jpg" srcset="https://seifrinat.com/media/cases/celestial/01_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/01.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1080" alt="Celestial Cyber: Prophecy, poster · prophecy" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · ПОСТЕР · ПРОРОЧЕСТВО">FIG. 02 · POSTER · PROPHECY</span><span></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894448829.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894448829.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, shot · the prophet"></video><figcaption class="mk"><span data-ru="РИС. 03 · КАДР · ПРОРОК">FIG. 03 · SHOT · THE PROPHET</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894448915.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894448915.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, shot · the ice city"></video><figcaption class="mk"><span data-ru="РИС. 04 · КАДР · ЛЕДЯНОЙ ГОРОД">FIG. 04 · SHOT · THE ICE CITY</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.8011" class="case-fig"><img src="https://seifrinat.com/media/cases/celestial/03.jpg" srcset="https://seifrinat.com/media/cases/celestial/03_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/03.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1066" alt="Celestial Cyber: Prophecy, scene 01 · script with chatgpt" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 05 · СЦЕНА 01 · СЦЕНАРИЙ С CHATGPT">FIG. 05 · SCENE 01 · SCRIPT WITH CHATGPT</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.5360" class="case-fig"><img src="https://seifrinat.com/media/cases/celestial/04.jpg" srcset="https://seifrinat.com/media/cases/celestial/04_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/04.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1250" alt="Celestial Cyber: Prophecy, scene 02 · storyboard" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 06 · СЦЕНА 02 · РАСКАДРОВКА">FIG. 06 · SCENE 02 · STORYBOARD</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894448946.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894448946.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, shot · the heroine"></video><figcaption class="mk"><span data-ru="РИС. 07 · КАДР · ГЕРОИНЯ">FIG. 07 · SHOT · THE HEROINE</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894448986.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894448986.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, shot · the order"></video><figcaption class="mk"><span data-ru="РИС. 08 · КАДР · ОРДЕН">FIG. 08 · SHOT · THE ORDER</span><span></span></figcaption></figure>
-      </div>
-      <div class="case-row">
-      <figure style="flex-grow:1.2582" class="case-fig"><img src="https://seifrinat.com/media/cases/celestial/05.jpg" srcset="https://seifrinat.com/media/cases/celestial/05_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/05.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1526" alt="Celestial Cyber: Prophecy, scene 03 · world in midjourney" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 09 · СЦЕНА 03 · МИР В MIDJOURNEY">FIG. 09 · SCENE 03 · WORLD IN MIDJOURNEY</span><span></span></figcaption></figure>
-      <figure style="flex-grow:0.9897" class="case-fig"><img src="https://seifrinat.com/media/cases/celestial/06.jpg" srcset="https://seifrinat.com/media/cases/celestial/06_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/06.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="1940" alt="Celestial Cyber: Prophecy, scene 04 · visual scenes" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 10 · СЦЕНА 04 · ВИЗУАЛЬНЫЕ СЦЕНЫ">FIG. 10 · SCENE 04 · VISUAL SCENES</span><span></span></figcaption></figure>
-      </div>
-      <figure class="case-fig wide"><img src="https://seifrinat.com/media/cases/celestial/08.jpg" srcset="https://seifrinat.com/media/cases/celestial/08_m.jpg 1200w, https://seifrinat.com/media/cases/celestial/08.jpg 1920w" sizes="(max-width: 900px) 100vw, 1400px" width="1920" height="820" alt="Celestial Cyber: Prophecy, scene 05 · voices by ai" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 11 · СЦЕНА 05 · ГОЛОСА ОТ AI">FIG. 11 · SCENE 05 · VOICES BY AI</span><span></span></figcaption></figure>
-      <figure class="case-fig wide"><video src="https://seifrinat.com/media/cases/celestial/v-soundtrack.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-soundtrack.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, soundtrack · made in suno"></video><figcaption class="mk"><span data-ru="РИС. 12 · САУНДТРЕК · СДЕЛАН В SUNO">FIG. 12 · SOUNDTRACK · MADE IN SUNO</span><span><span data-ru="АУДИО">AUDIO</span><button class="snd" type="button" aria-pressed="false" data-ru="ЗВУК ○">SOUND ○</button></span></figcaption></figure>
-      <div class="case-row">
-      <figure style="flex-grow:1.3722" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894474838.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894474838.jpg" style="aspect-ratio:1.3722" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, searching for the mood"></video><figcaption class="mk"><span data-ru="РИС. 13 · ПОИСК НАСТРОЕНИЯ">FIG. 13 · SEARCHING FOR THE MOOD</span><span></span></figcaption></figure>
-      <figure style="flex-grow:1.7778" class="case-fig"><video src="https://seifrinat.com/media/cases/celestial/v-894560891.mp4" data-poster="https://seifrinat.com/media/cases/celestial/posters/v-894560891.jpg" style="aspect-ratio:1.7778" muted loop playsinline preload="none" aria-label="Celestial Cyber: Prophecy, neural ivi · end card"></video><figcaption class="mk"><span data-ru="РИС. 14 · НЕЙРО-ИВИ · ФИНАЛЬНЫЙ КАДР">FIG. 14 · NEURAL IVI · END CARD</span><span></span></figcaption></figure>
-      </div>
-    </div>
-    <div class="case-nums">
-      <div><span class="case-n">1 MIN</span><span class="mk" data-ru="ТРЕЙЛЕРА БЕЗ КАМЕРЫ">OF TRAILER, NO CAMERA</span></div>
-      <div><span class="case-n">2.7K</span><span class="mk" data-ru="ПРОСМОТРОВ НА BEHANCE">VIEWS ON BEHANCE</span></div>
-      <div><span class="case-n">6</span><span class="mk" data-ru="AI-ИНСТРУМЕНТОВ В ОДНОМ ПАЙПЛАЙНЕ">AI TOOLS IN ONE PIPELINE</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="RINAT SEIF, LEONID BURAVLEV, GRAG MERNIY, MITYA OSADCHUK · ДИЗАЙН-КОМАНДА ИВИ">RINAT SEIF, LEONID BURAVLEV, GRAG MERNIY, MITYA OSADCHUK · IVI DESIGN TEAM</p>
-    <div class="case-foot">
-      <a class="cta mk" href="#contact" data-close data-ru='ОБСУДИТЬ ПРОЕКТ &lt;span aria-hidden="true"&gt;→&lt;/span&gt;'>START A PROJECT <span aria-hidden="true">→</span></a>
-      <a class="cta mk" href="https://www.behance.net/gallery/186763145/The-trailer-of-Celestial-Cyber-creating-in-AI-cinema" target="_blank" rel="noopener">BEHANCE <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-sans" aria-label="Next case: ivi Sans, Display and Base">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.01 · REF IVI-SB</span>
-      <span class="case-next-t">ivi Sans <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="ШРИФТ · БРЕНД · ИНТЕРФЕЙС">TYPEFACE · BRAND · UI</span>
-    </a>
-  </div>
-</section>
-<section class="case" id="case-hauricki" style="--ink:#1E5A44;--rule:rgba(30,90,68,.25);--field:#1E5A44" role="dialog" aria-modal="true" aria-label="Hauricki · Wall Writings, case" hidden data-lenis-prevent>
-  <div class="case-bar mk">
-    <span data-ru="ЛИСТ 03.15 · REF HAU-WW · КРАСКА ПОДЪЕЗДНАЯ">SHEET 03.15 · REF HAU-WW · INK STAIRWELL</span>
-    <svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg>
-    <span class="case-r"><button class="lang case-lang" type="button" aria-label="Switch language"><span data-l="en">EN</span>/<span data-l="ru">RU</span></button><button class="case-x" type="button" aria-label="Close case" data-ru="ЗАКРЫТЬ ×">CLOSE ×</button></span>
-  </div>
-  <div class="sheet case-in">
-    <div class="case-head grid">
-      <div class="case-t">
-        <div class="mk"><b>REF </b><span data-ru="ЖИВОПИСЬ · ОБЪЕКТЫ · ВЫСТАВКА">PAINTING · OBJECTS · SOLO SHOW</span></div>
-        <h2 class="case-h">Hauricki.<br>Wall Writings</h2>
-        <p class="body" style="max-width:44ch" data-ru="Под именем Hauricki я пишу стены подъездов: слои краски, выключатели, копоть и имена прохожих. Серия стала моей первой персональной выставкой в Белграде.">As Hauricki I paint stairwell walls: layers of paint, light switches, soot and names left by passers-by. The series became my first solo show, in Belgrade.</p>
-      </div>
-      <div class="case-spec mk">
-        <div><b data-ru="МОЯ РОЛЬ">MY ROLE </b><span data-ru="ХУДОЖНИК · ЖИВОПИСЬ, ОБЪЕКТЫ, АФИША">ARTIST · PAINTING, OBJECTS, POSTER</span></div>
-        <div><b data-ru="СЕРИЯ">SERIES </b><span>2024—2026</span></div>
-        <div><b data-ru="ВЫСТАВКА">SHOW </b><span data-ru="AUDITORIA, БЕЛГРАД · С 30.05.2026, 4 НЕДЕЛИ">AUDITORIA, BELGRADE · FROM 30.05.2026, 4 WEEKS</span></div>
-        <div><b data-ru="ТЕХНИКА">MEDIUM </b><span data-ru="СМЕШАННАЯ ТЕХНИКА НА ХОЛСТЕ И ПАНЕЛИ">MIXED MEDIA ON CANVAS AND PANEL</span></div>
-        <div class="case-bc"><svg class="bc" data-bc="HAU-WW" preserveaspectratio="none" aria-hidden="true"></svg><span>*HAU-WW*</span></div>
-      </div>
-    </div>
-    <div class="case-gal"><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/01.jpg" srcset="https://seifrinat.com/media/cases/hauricki/01_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/01.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Hauricki holding the Wall Writings diptych by the Danube" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 01 · ДИПТИХ НА ДУНАЕ">FIG. 01 · THE DIPTYCH ON THE DANUBE</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/02.jpg" srcset="https://seifrinat.com/media/cases/hauricki/02_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/02.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="The diptych standing as a stairwell corner" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 02 · УГОЛ ПОДЪЕЗДА, 2 ПАНЕЛИ">FIG. 02 · A STAIRWELL CORNER, 2 PANELS</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/03.jpg" srcset="https://seifrinat.com/media/cases/hauricki/03_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/03.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Detail: a burnt light switch set into the paint" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 03 · ОБГОРЕВШИЙ ВЫКЛЮЧАТЕЛЬ">FIG. 03 · A BURNT SWITCH, CAST AND PAINTED</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/04.jpg" srcset="https://seifrinat.com/media/cases/hauricki/04_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/04.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Detail: a red switch that lights up" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 04 · ВЫКЛЮЧАТЕЛЬ ВСЁ ЕЩЁ СВЕТИТСЯ">FIG. 04 · THE SWITCH STILL GLOWS</span><span><span>HAURICKI</span></span></figcaption></figure></div>
-    <div class="case-cols">
-      <div><b class="mk" data-ru="[01] ИДЕЯ">[01] IDEA</b><p data-ru="Стена подъезда в постсоветском доме работает как архив: её красят поверх, на ней пишут, жгут и чинят. Я переношу её на холст как самостоятельный объект.">A stairwell wall in a post-Soviet block works like an archive: it gets painted over, written on, burnt and patched. I move it onto canvas as an object of its own.</p></div>
-      <div><b class="mk" data-ru="[02] МАТЕРИАЛ">[02] MATERIAL</b><p data-ru="Промышленная краска, штукатурка, настоящие выключатели и провода, огонь, маркер. Часть надписей оставляют зрители: стену можно дописать.">Industrial paint, plaster, real switches and wires, fire, marker. Some of the writing comes from visitors: the wall stays open.</p></div>
-      <div><b class="mk" data-ru="[03] ВЫСТАВКА">[03] THE SHOW</b><p data-ru="Первая персональная выставка «Wall Writings / Подъездная живопись» в культурном центре Auditoria открылась 30 мая 2026 и шла четыре недели. Афишу я сделал сам.">My first solo show, “Wall Writings”, opened at the Auditoria cultural centre on 30 May 2026 and ran for four weeks. I designed the poster too.</p></div>
-    </div>
-    <div class="case-gal"><figure class="case-fig"><video src="https://seifrinat.com/media/cases/hauricki/v-texture.mp4" data-poster="https://seifrinat.com/media/cases/hauricki/posters/v-texture.jpg" style="aspect-ratio:.5625" muted loop playsinline preload="none" aria-label="Close-up of a silver mixed-media work"></video><figcaption class="mk"><span data-ru="РИС. 05 · СЕРЕБРЯНЫЕ СЛОИ ВБЛИЗИ">FIG. 05 · SILVER LAYERS, UP CLOSE</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><video src="https://seifrinat.com/media/cases/hauricki/v-switch.mp4" data-poster="https://seifrinat.com/media/cases/hauricki/posters/v-switch.jpg" style="aspect-ratio:.5625" muted loop playsinline preload="none" aria-label="Hand on the diptych next to an embedded switch"></video><figcaption class="mk"><span data-ru="РИС. 06 · ВЫКЛЮЧАТЕЛЬ В СТЕНЕ">FIG. 06 · A SWITCH IN THE WALL</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/05.jpg" srcset="https://seifrinat.com/media/cases/hauricki/05_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/05.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Green stairwell panel with a glowing switch and names" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 07 · 2 ЭТАЖ, СО СВЕТОМ">FIG. 07 · 2ND FLOOR, WITH A LIGHT</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/06.jpg" srcset="https://seifrinat.com/media/cases/hauricki/06_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/06.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Blue and white panel with writings and a pink figure" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 08 · ГОЛУБОЙ ПОДЪЕЗД">FIG. 08 · SKY-BLUE STAIRWELL</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/07.jpg" srcset="https://seifrinat.com/media/cases/hauricki/07_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/07.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Large silver work against a trailer, the artist in front" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 09 · СЕРЕБРЯНАЯ СТЕНА">FIG. 09 · SILVER WALL, TWO METRES</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/08.jpg" srcset="https://seifrinat.com/media/cases/hauricki/08_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/08.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Black work with spatter, objects and the words Completed when broken" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 10 · ЗАКОНЧЕНО, КОГДА СЛОМАНО">FIG. 10 · COMPLETED WHEN BROKEN</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/09.jpg" srcset="https://seifrinat.com/media/cases/hauricki/09_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/09.jpg 1500w" sizes="(max-width: 900px) 100vw, 700px" width="1500" height="2000" alt="Small work with a sculpted camera" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 11 · ОБЪЕКТ: ФОТОАППАРАТ">FIG. 11 · AN OBJECT: THE CAMERA</span><span><span>HAURICKI</span></span></figcaption></figure><figure class="case-fig"><img src="https://seifrinat.com/media/cases/hauricki/10.jpg" srcset="https://seifrinat.com/media/cases/hauricki/10_m.jpg 900w, https://seifrinat.com/media/cases/hauricki/10.jpg 1168w" sizes="(max-width: 900px) 100vw, 700px" width="1168" height="1569" alt="Wall Writings exhibition poster" loading="lazy" decoding="async"><figcaption class="mk"><span data-ru="РИС. 12 · АФИША ВЫСТАВКИ · МОЯ РАБОТА">FIG. 12 · THE SHOW POSTER · DESIGNED BY ME</span><span><span>AUDITORIA</span></span></figcaption></figure></div>
-    <div class="case-did"><b class="mk" data-ru="ПРЕССА И ССЫЛКИ">PRESS AND LINKS</b><ol>
-      <li><span><a href="https://polakohedonist.club/ru/events/opening-wall-writings-by-hauricki-auditoria-2026-05-30-17-00-1" target="_blank" rel="noopener" data-ru="Polako Hedonist · анонс открытия ↗">Polako Hedonist · opening listing ↗</a></span></li>
-      <li><span><a href="https://www.instagram.com/auditoria_belgrade/" target="_blank" rel="noopener" data-ru="Auditoria Belgrade · площадка ↗">Auditoria Belgrade · the venue ↗</a></span></li>
-      <li><span><a href="https://www.instagram.com/hauricki/" target="_blank" rel="noopener" data-ru="@hauricki · все работы ↗">@hauricki · all works ↗</a></span></li>
-    </ol></div>
-    <div class="case-nums">
-      <div><span class="case-n">1</span><span class="mk" data-ru="ПЕРСОНАЛЬНАЯ ВЫСТАВКА">SOLO SHOW</span></div>
-      <div><span class="case-n">4</span><span class="mk" data-ru="НЕДЕЛИ В AUDITORIA">WEEKS AT AUDITORIA</span></div>
-      <div><span class="case-n">3</span><span class="mk" data-ru="ГОДА СЕРИИ, 2024—2026">YEARS OF THE SERIES, 2024—2026</span></div>
-    </div>
-    <p class="case-credit mk" data-ru="ТА ЖЕ ИДЕЯ, ЧТО У ЭТОГО САЙТА: ПОВЕРХНОСТЬ, КОТОРАЯ ХРАНИТ СЛЕДЫ">THE SAME IDEA AS THIS SITE: A SURFACE THAT KEEPS ITS MARKS</p>
-    <div class="case-foot">
-      <a class="cta mk" href="https://www.instagram.com/hauricki/" target="_blank" rel="noopener">@HAURICKI <span aria-hidden="true">↗</span></a>
-      <button class="cta mk case-x2" type="button" data-ru="НАЗАД К ЛИСТУ">BACK TO THE SHEET</button>
-    </div>
-    <a class="case-next" href="#ivi-sans" aria-label="Next case: ivi Sans, Display and Base">
-      <span class="mk"><span data-ru="СЛЕДУЮЩИЙ ЛИСТ">NEXT SHEET</span> · 03.01 · REF IVI-SB</span>
-      <span class="case-next-t">ivi Sans <span class="case-next-a" aria-hidden="true">→</span></span>
-      <span class="mk" style="opacity:.55" data-ru="ШРИФТ · БРЕНД · ИНТЕРФЕЙС">TYPEFACE · BRAND · UI</span>
-    </a>
-  </div>
 </section>
 
 <div class="cur" id="cur" aria-hidden="true"><svg class="ic"><use href="#m-loc"></use></svg></div>
@@ -4477,7 +3436,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     document.getElementById('vlSave2').addEventListener('click', function(){ send({ save: true }); });
     /* a sent brief reprints the slip as the order's receipt, right here */
     window.__printOrder = function(rec){
-      order = rec; fpLock = null; if(rec.name) nameIn.value = rec.name;
+      order = rec; document.getElementById("vl").hidden = false; fpLock = null; if(rec.name) nameIn.value = rec.name;
       printed = false; started = false; reach = 0; shown = 0; lastStep = -1; done.hidden = true; why.hidden = false; vlSlot.classList.remove('printing');
       if(!frame.getAttribute('src')) frame.src = 'press/index.html' + '#embed';
       if(ready) full();
@@ -5152,61 +4111,4 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     close(); label(); b.classList.remove('dxgo'); void b.offsetWidth; b.classList.add('dxgo'); });
   label();
 })();</script>
-<!-- Awwwards nominee ribbon: their own markup, inked in the sheet's red with a paper edge so it holds on the red sections too -->
-<div id="awwwards" style="position:fixed;z-index:999;transform:translateY(-50%);top:50%;right:0" aria-label="Original Marking Sheet design nomination"><a href="https://www.awwwards.com/sites/rinat-seif-marking-sheet" target="_blank" rel="noopener" aria-label="Nominee on Awwwards: vote for Rinat Seif · Marking Sheet"><svg width="53.08" height="171.358"><path class="js-color-bg" fill="#D52D29" d="M0 0h53.08v171.358H0z"></path><g class="js-color-text" fill="#F5F3EE"><path d="M20.048 153.585v-2.002l6.752-3.757h-6.752v-1.9h10.23v2.002l-6.752 3.757h6.752v1.9zM29.899 142.382a3.317 3.317 0 0 1-1.359 1.293c-.575.297-1.223.446-1.944.446-.721 0-1.369-.149-1.944-.446a3.317 3.317 0 0 1-1.359-1.293c-.331-.564-.497-1.232-.497-2.003 0-.769.166-1.437.497-2.002a3.332 3.332 0 0 1 1.359-1.294c.575-.297 1.224-.445 1.944-.445.722 0 1.369.148 1.944.445a3.326 3.326 0 0 1 1.359 1.294c.33.565.496 1.233.496 2.002.001.77-.166 1.438-.496 2.003m-1.703-3.348c-.435-.331-.967-.497-1.601-.497s-1.167.166-1.601.497c-.434.332-.65.78-.65 1.345s.217 1.014.65 1.346c.434.33.967.496 1.601.496s1.166-.166 1.601-.496c.434-.332.649-.78.649-1.346.001-.565-.215-1.013-.649-1.345M22.912 134.996v-1.812h1.185c-.43-.283-.752-.593-.973-.929-.219-.336-.329-.732-.329-1.19 0-.479.127-.902.38-1.272.254-.37.635-.633 1.141-.79-.478-.262-.851-.591-1.118-.985a2.221 2.221 0 0 1-.402-1.265c0-.682.2-1.218.599-1.607.4-.391.957-.585 1.668-.585h5.218v1.812H25.37c-.682 0-1.023.303-1.023.907 0 .467.264.85.789 1.146.527.299 1.286.446 2.28.446h2.865v1.813H25.37c-.682 0-1.023.303-1.023.906 0 .468.275.851.826 1.147.551.298 1.352.446 2.404.446h2.704v1.812h-7.369zM21.626 122.457c-.225.224-.502.336-.833.336s-.608-.112-.833-.336a1.128 1.128 0 0 1-.336-.833c0-.331.111-.609.336-.833.225-.225.502-.336.833-.336s.608.111.833.336c.225.224.337.502.337.833 0 .332-.112.608-.337.833m1.286-1.739h7.366v1.813h-7.366v-1.813zM22.912 118.668v-1.812h1.185a3.348 3.348 0 0 1-.951-1.009 2.434 2.434 0 0 1-.351-1.272c0-.681.19-1.229.57-1.644.38-.414.931-.621 1.651-.621h5.263v1.812h-4.722c-.418 0-.727.096-.92.285-.195.19-.293.447-.293.769 0 .302.116.58.351.833.233.254.577.458 1.03.613.453.156.992.234 1.615.234h2.938v1.812h-7.366zM29.833 109.129a3.33 3.33 0 0 1-1.432 1.169 4.535 4.535 0 0 1-1.805.373 4.537 4.537 0 0 1-1.807-.373c-.579-.248-1.057-.638-1.432-1.169s-.563-1.196-.563-1.995c0-.771.183-1.413.549-1.93a3.28 3.28 0 0 1 1.382-1.141 4.221 4.221 0 0 1 1.709-.364h.746v5.071c.447-.02.838-.183 1.168-.49.332-.307.498-.724.498-1.248 0-.41-.093-.754-.277-1.031-.186-.278-.473-.529-.863-.753l.542-1.462c.69.303 1.224.724 1.592 1.265.371.541.556 1.235.556 2.083 0 .799-.188 1.464-.563 1.995m-4.085-3.574c-.41.088-.746.261-1.009.52-.262.258-.395.61-.395 1.06 0 .428.137.784.409 1.067.272.282.604.458.994.525v-3.172zM29.833 100.878c-.375.531-.852.921-1.432 1.169a4.552 4.552 0 0 1-3.612 0c-.579-.248-1.057-.638-1.432-1.169s-.563-1.196-.563-1.995c0-.77.183-1.412.549-1.93a3.278 3.278 0 0 1 1.382-1.14 4.222 4.222 0 0 1 1.709-.365h.746v5.072a1.794 1.794 0 0 0 1.168-.49c.332-.307.498-.724.498-1.249 0-.41-.093-.753-.277-1.031-.186-.277-.473-.528-.863-.753l.542-1.462c.69.302 1.224.724 1.592 1.265.371.541.556 1.234.556 2.083 0 .799-.188 1.464-.563 1.995m-4.085-3.573c-.41.088-.746.261-1.009.519-.262.258-.395.611-.395 1.06 0 .429.137.784.409 1.067.272.282.604.458.994.526v-3.172zM35.481 16.926l-4.782 14.969h-3.266l-2.584-9.682-2.584 9.682h-3.268l-4.781-14.969h3.713l2.673 10.276 2.524-10.276h3.445l2.524 10.276 2.674-10.276zM37.979 27.083c1.426 0 2.495 1.068 2.495 2.495 0 1.425-1.069 2.495-2.495 2.495-1.425 0-2.495-1.07-2.495-2.495-.001-1.427 1.07-2.495 2.495-2.495"></path></g></svg></a></div>
-<style>#awwwards a{display:block;box-shadow:-1.5px 0 0 #F5F3EE,0 -1.5px 0 #F5F3EE,0 1.5px 0 #F5F3EE;transition:transform .45s cubic-bezier(.2,.9,.25,1.25)}#awwwards a::after{content:"";position:absolute;top:0;bottom:0;left:100%;width:14px;background:#D52D29;box-shadow:0 -1.5px 0 #F5F3EE,0 1.5px 0 #F5F3EE}@media(hover:hover){#awwwards:hover a{transform:translateX(-9px)}}#awwwards svg{display:block}@media(max-width:700px){#awwwards{transform:translateY(-50%) scale(.72)!important;transform-origin:right center}}@media print{#awwwards{display:none}}</style>
-<style>#awwwards .aw-heat{position:absolute;left:0;top:0;width:53.08px;height:171.358px;pointer-events:none}
-#awwwards .aw-vt{position:absolute;right:100%;bottom:10px;margin-right:6px;display:flex;align-items:stretch;white-space:nowrap;background:#EBEAE5;color:#C8271F;border:1.5px solid #C8271F;box-shadow:2px 2px 0 #C8271F;font:500 10px/1.2 'Martian Mono',ui-monospace,monospace;letter-spacing:.08em;opacity:0;transform:translateX(14px);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1);touch-action:pan-y}
-#awwwards .aw-vt.on{opacity:1;transform:none;pointer-events:auto}
-#awwwards .aw-vt a{color:inherit;text-decoration:none;padding:6px 4px 5px 9px}#awwwards .aw-vt b{font-weight:500;font-variant-numeric:tabular-nums}
-#awwwards .aw-vt button{all:unset;cursor:pointer;padding:0 8px;display:flex;align-items:center;font-size:12px;border-left:1px solid rgba(200,39,31,.35)}#awwwards .aw-vt button:hover{background:#C8271F;color:#EBEAE5}</style>
-<script>
-/* the nominee ribbon is printed in the same thermochromic ink as the photo: rub it and the red clears to paper where it is warm, then sets again in patches.
-   once per visit it warms up by itself, and the vote countdown slides out next to it, once, until the visitor closes it */
-(function(){
-  var a = document.querySelector('#awwwards a'); if(!a) return; var box = a.parentNode;
-  /* the paper print is drawn on a canvas, cut by the heat map every frame: no mask images, so nothing flickers while rubbing */
-  var c = a.querySelector('svg').cloneNode(true); c.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
-  c.querySelector('.js-color-bg').setAttribute('fill', '#EBEAE5'); c.querySelector('.js-color-text').setAttribute('fill', '#C8271F');
-  var DPR = Math.min(2, window.devicePixelRatio || 1), cv = document.createElement('canvas'), cx2 = cv.getContext('2d'), pimg = new Image(), ready = false;
-  cv.width = Math.round(53.08 * DPR * 2); cv.height = Math.round(171.358 * DPR * 2); cv.className = 'aw-heat'; cv.setAttribute('aria-hidden', 'true');
-  pimg.onload = function(){ ready = true; }; pimg.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(c));
-  a.style.position = 'relative'; a.appendChild(cv);
-  var MW = 27, MH = 87, hc = document.createElement('canvas'), hx = hc.getContext('2d'), warm = 0, raf = 0, lastP = null; hc.width = MW; hc.height = MH;
-  function paint(){ cx2.globalCompositeOperation = 'source-over'; cx2.clearRect(0, 0, cv.width, cv.height); if(!ready) return; cx2.drawImage(pimg, 0, 0, cv.width, cv.height); cx2.globalCompositeOperation = 'destination-in'; cx2.drawImage(hc, 0, 0, cv.width, cv.height); cx2.globalCompositeOperation = 'source-over'; }
-  function blob(fx, fy, al, r){ var g = hx.createRadialGradient(fx, fy, 0, fx, fy, r); g.addColorStop(0, 'rgba(0,0,0,' + al + ')'); g.addColorStop(.55, 'rgba(0,0,0,' + (al * .55) + ')'); g.addColorStop(1, 'rgba(0,0,0,0)'); hx.fillStyle = g; hx.fillRect(fx - r, fy - r, r * 2, r * 2); }
-  function cool(){ if(warm > 0){ warm--; raf = requestAnimationFrame(cool); } else { raf = 0; }
-    if(warm < 60){ hx.globalCompositeOperation = 'destination-out'; hx.fillStyle = 'rgba(0,0,0,.022)'; hx.fillRect(0, 0, MW, MH);
-      for(var i = 0; i < 5; i++){ var px = Math.random() * MW, py = Math.random() * MH; blob(px, py, .35, 2 + Math.random() * 4); } hx.globalCompositeOperation = 'source-over'; }
-    paint(); }
-  function wake(n){ warm = Math.max(warm, n); if(!raf) raf = requestAnimationFrame(cool); }
-  function rub(e){ var b = a.getBoundingClientRect(), fx = (e.clientX - b.left) / b.width * MW, fy = (e.clientY - b.top) / b.height * MH;
-    if(lastP){ var dx = fx - lastP[0], dy = fy - lastP[1], n = Math.min(10, Math.ceil(Math.hypot(dx, dy) / 1.5)); for(var i = 1; i <= n; i++) blob(lastP[0] + dx * i / n, lastP[1] + dy * i / n, .22, 7); } else blob(fx, fy, .22, 7);
-    lastP = [fx, fy]; wake(110); }
-  paint();
-  a.addEventListener('pointermove', rub); a.addEventListener('pointerleave', function(){ lastP = null; });
-  a.addEventListener('touchmove', function(e){ rub(e.touches[0]); }, { passive: true }); a.addEventListener('touchend', function(){ lastP = null; });
-  /* the countdown: shown once per visit, closed for good by × or a swipe */
-  var END = Date.parse('2026-12-02T10:44:00Z'), vt = null, gone = false, seen = false;
-  try{ gone = localStorage.getItem('rs-vote-x') === '1'; seen = sessionStorage.getItem('rs-vote-seen') === '1'; }catch(err){}
-  function bye(forever){ if(!vt) return; vt.classList.remove('on'); if(forever){ try{ localStorage.setItem('rs-vote-x', '1'); }catch(err){} } }
-  if(!gone && !seen && Date.now() < END){
-    vt = document.createElement('div'); vt.className = 'aw-vt'; var ln = document.createElement('a'), bx = document.createElement('button');
-    ln.href = a.href; ln.target = '_blank'; ln.rel = 'noopener'; bx.type = 'button'; bx.textContent = '×'; vt.appendChild(ln); vt.appendChild(bx); box.appendChild(vt);
-    var txt = function(){ var ms = END - Date.now(); if(ms <= 0){ bye(); return; } var m = Math.floor(ms / 60000), hh = Math.floor(m / 60), mm = m % 60, ru = window.__lang === 'ru';
-      bx.setAttribute('aria-label', ru ? 'Закрыть' : 'Close');
-      ln.innerHTML = (ru ? 'ГОЛОСУЙТЕ · ' : 'VOTE · ') + '<b>' + hh + (ru ? 'Ч ' : 'H ') + (mm < 10 ? '0' : '') + mm + (ru ? 'М' : 'M') + '</b>' + (ru ? ' ОСТАЛОСЬ' : ' LEFT'); };
-    txt(); setInterval(txt, 20000);
-    bx.addEventListener('click', function(){ bye(true); }); ln.addEventListener('click', function(){ bye(true); });
-    var sx = null; vt.addEventListener('pointerdown', function(e){ sx = e.clientX; }); vt.addEventListener('pointerup', function(e){ if(sx !== null && e.clientX - sx > 30) bye(true); sx = null; });
-    vt.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, { passive: true }); vt.addEventListener('touchend', function(e){ if(sx !== null && e.changedTouches[0].clientX - sx > 30) bye(true); sx = null; });
-  }
-  setTimeout(function(){
-    if(vt){ vt.classList.add('on'); try{ sessionStorage.setItem('rs-vote-seen', '1'); }catch(err){} setTimeout(function(){ bye(false); }, 15000); }
-    var once = false; try{ once = sessionStorage.getItem('rs-aw-heat') === '1'; sessionStorage.setItem('rs-aw-heat', '1'); }catch(err){}
-    if(once || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-    var t0 = performance.now(); (function grow(t){ var k = Math.min(1, (t - t0) / 700); blob(MW / 2, MH / 2, .5, 8 + k * 60); wake(150); if(k < 1) requestAnimationFrame(grow); })(t0);
-  }, 9000);
-})();
-</script>
 <script src="plate/shift.js"></script></body></html>
