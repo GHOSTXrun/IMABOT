@@ -255,8 +255,8 @@ hr.rule{border:0;border-top:1px solid var(--rule);margin:0}
 /* ---------- operator portrait ---------- */
 .op{margin:0 0 36px;width:min(100%,280px)}
 .op-v{position:relative;aspect-ratio:1;background:var(--ink);isolation:isolate;overflow:hidden}
-.op-v video{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.3) brightness(1.08);mix-blend-mode:screen;transition:filter .45s ease}
-.op:hover .op-v video{filter:none;mix-blend-mode:normal}
+.op-v img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 68%;filter:grayscale(1) contrast(1.3) brightness(1.08);mix-blend-mode:screen;transition:filter .45s ease}
+.op:hover .op-v img{filter:none;mix-blend-mode:normal}
 .op figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:8px}
 
 .hole{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;pointer-events:none;z-index:2;color:#EDEBE5;transform:rotate(var(--r,0deg));animation:stampIn .22s cubic-bezier(.2,1.6,.4,1)}
@@ -698,7 +698,7 @@ html.lite #awards{margin-top:-148vh;position:relative;z-index:2;background:var(-
 /* parallax: eased, small, and only where it means something */
 .case-fig{overflow:visible;will-change:transform}
 .case-fig img,.case-fig video{transform:none}
-.op-v video{will-change:transform}
+.op-v img{will-change:transform}
 
 .strike-stick.shake{animation:none!important}
 .strike{height:280vh}
@@ -1101,7 +1101,7 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
 .vl-paper{z-index:1}
 .vl-slot{min-height:150px}
 .vl-done{display:grid;gap:12px;width:100%;margin-top:14px}
-.vl-done[hidden]{display:none}
+.vl-done[hidden],.vl-done [hidden],#orderForm [hidden]{display:none!important}
 .vl-name{display:grid;gap:4px;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase}
 .vl-name span{opacity:.85}
 .vl-name input{font:inherit;font-family:var(--display);font-size:18px;letter-spacing:.04em;color:var(--ink-t);background:transparent;border:0;border-bottom:1.5px solid var(--ink);padding:4px 0 6px;outline:none;width:100%;text-transform:uppercase}
@@ -1154,8 +1154,8 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
 .pass .op-v{background:#D52D29}
 /* the portrait runs the full height of the pass, next to the data and the barcode */
 @media(min-width:601px){.pass .op-v{aspect-ratio:auto;align-self:stretch;min-height:320px}}
-.pass .op-v video{filter:grayscale(1) contrast(1.15) brightness(1.05);mix-blend-mode:screen}
-.pass .op-v.lp video,.pass .op-v.hot video{filter:none;mix-blend-mode:normal}
+.pass .op-v img{filter:grayscale(1) contrast(1.15) brightness(1.05);mix-blend-mode:screen}
+.pass .op-v.lp img,.pass .op-v.hot img{filter:none;mix-blend-mode:normal}
 .pass .op-loupe{display:none}
 @media(hover:none){.pass-hint .ph-b{display:none}.pass.ok .pass-hint .ph-a,.pass.aim .pass-hint .ph-a{opacity:1}}
 .op-ht{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
@@ -1490,11 +1490,11 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         <div class="pass-card">
           <span class="pass-slot" aria-hidden="true"></span>
           <div class="pass-top mk"><span>MR—2026 · STAFF PASS</span><span>№ 0001</span></div>
-          <div class="op-v"><video src="plate/carbon.mp4" poster="officer.webp" autoplay muted loop playsinline preload="auto" aria-label="Officer Carbon, the registry clerk"></video><canvas class="op-ht" aria-hidden="true"></canvas><span class="op-loupe mk" aria-hidden="true">INSPECT</span></div>
+          <div class="op-v"><img src="officer.webp" alt="Officer Carbon in a shirt and tie" width="1122" height="1402" fetchpriority="high"><canvas class="op-ht" aria-hidden="true"></canvas><span class="op-loupe mk" aria-hidden="true">INSPECT</span></div>
           <figcaption class="pass-f mk">
             <h1 class="pass-n"><span class="pn-n">Prove You’re a Bot</span><span class="pn-r">Officer Carbon · Machine Registry</span></h1>
             <b data-ru="БАЗА">BASE </b><span>NIGHT DESK · 03:17</span>
-                        <b data-ru="СФЕРЫ">FIELD </b><span>THREE EXCEPTION FILES</span>
+                        <b data-ru="СФЕРЫ">FIELD </b><span>NIGHT SHIFT INTAKE</span>
             <b data-ru="ДОСТУП">ACCESS </b><span>ALL APPLICANTS</span>
             <b data-ru="НАГРАДЫ">CERT </b><span>FILE 000 · SELF-SIGNED</span>
             <b data-ru="СТАТУС">STATUS </b><span class="pass-open">OPEN FOR THE NIGHT SHIFT</span>
@@ -1504,7 +1504,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
           <div class="pass-stamp" aria-hidden="true"><svg viewbox="0 0 140 140"><defs><path id="psP" d="M70 70 m-53 0 a53 53 0 1 1 106 0 a53 53 0 1 1 -106 0"></path></defs><g><circle cx="70" cy="70" r="67" fill="none" stroke="currentColor" stroke-width="3.2"></circle><circle cx="70" cy="70" r="62" fill="none" stroke="currentColor" stroke-width="1"></circle><circle cx="70" cy="70" r="44" fill="none" stroke="currentColor" stroke-width="1.6"></circle><text style="font-size:8.6px;letter-spacing:.1em"><textpath href="#psP" textlength="328" lengthadjust="spacingAndGlyphs">OFFICER CARBON · MACHINE REGISTRY · FILE 000 · </textpath></text><text x="70" y="68" text-anchor="middle" style="font-size:13px">FACE ID</text><text x="70" y="85" text-anchor="middle" style="font-size:10px;letter-spacing:.1em">APPROVED</text></g></svg></div>
         </div>
       </figure>
-      <p class="hero-pos">A cat signed its own machine licence. Work one shift at Carbon’s desk: stamp three cases and collect the receipt for the decision that gave you away.</p>
+      <p class="hero-pos">A cat signed its own machine licence. Work one shift at its desk and find out if it’ll sign yours.</p>
       <div class="hero-cta mk"><a href="#one-last-page" rel="noopener">☐ I AM A ROBOT</a><a href="#work">SEE THE FILES ↓</a><a href="#vl">MY RECEIPT</a></div>
     </div>
     <div class="exp mk">
@@ -1571,6 +1571,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       <div style="opacity:.55">CASE FILES</div>
     </div>
     <div class="reg">
+      <h2 class="lead" style="margin-bottom:16px">Night shift intake</h2>
       <div class="wk-key mk" aria-label="Key to the marks"><span class="wk-kh" data-ru="КЛЮЧ К ЗНАКАМ">KEY</span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-sel"></use></svg><span data-ru="Главная работа">Flagship work</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-typ"></use></svg><span data-ru="Типографика и шрифтовой дизайн">Typography and type design</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-brd"></use></svg><span data-ru="Айдентика">Brand identity</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-gen"></use></svg><span data-ru="Генеративный продакшн">Generative production</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-3d"></use></svg><span data-ru="Объекты и 3D">Objects and 3D</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-ill"></use></svg><span data-ru="Иллюстрация и персонажи">Illustration and characters</span></span><span class="wk-k"><svg class="ic" aria-hidden="true"><use href="#m-awd"></use></svg><span data-ru="Полученная награда">Award received</span></span></div>
       <a class="job" href="#one-last-page" data-case="one-last-page" data-ref="P-17" data-name="One Last Page" data-year="2026" data-mark="m-typ" aria-label="One Last Page, opens the case sheet" data-video="plate/one-last-page.mp4">
         <span class="n mk">[01]</span>
@@ -1586,6 +1587,11 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
         <span class="n mk">[03]</span>
         <span class="t">One Cent Short</span>
         <span class="c">V-02 · NIGHT SHIFT</span>
+      </a>
+      <a class="job" href="#course">
+        <span class="n mk">[000]</span>
+        <span class="t">Founding Licence</span>
+        <span class="c">FILE 000 · REGISTRY ARCHIVE</span>
       </a>
       <div class="mk" style="margin:28px 0 8px">REFERENCE ARCHIVE · ORIGINAL WORK BY RINAT SEIF</div><a class="job" href="#ivi-sans" data-case="ivi-sans" data-ref="IVI-SB" data-name="ivi Sans · Display &amp; Base" data-year="2026" data-mark="m-typ" data-video="https://seifrinat.com/media/ivi.mp4">
         <span class="n mk">[01]</span>
@@ -1785,7 +1791,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
           </div>
         </div>
         <div class="cvd-w"><span class="cvd-slot" aria-hidden="true"></span><div class="cvd-feed">
-        <aside class="cvd mk" aria-label="CV">
+        <aside class="cvd mk" aria-label="Founding licence">
           <span class="cvd-stamp" aria-hidden="true"><svg viewbox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"></circle><circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" stroke-width="1"></circle><text x="60" y="56" text-anchor="middle" font-size="15" letter-spacing="2">ISSUED</text><text class="cvd-sd" x="60" y="76" text-anchor="middle" font-size="9" letter-spacing="1.5">MR—2026</text></svg></span>
           <div class="cvd-h"><span>MR—2026 · FILE 000</span><span>FOUNDING LICENCE</span></div>
           <div class="cvd-r"><b>NAME </b><span>OFFICER CARBON</span></div>
@@ -1796,7 +1802,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
           <div class="cvd-r"><b>SIGNED </b><span>OFFICER CARBON / SELF-APPROVED</span></div>
           <div class="cvd-r cvd-k"><b data-ru="ЗНАКИ">KEY </b><span class="cvd-ic"><svg role="img" aria-label="Brand identity"><use href="#m-brd"></use></svg><svg role="img" aria-label="Type"><use href="#m-typ"></use></svg><svg role="img" aria-label="Generative production"><use href="#m-gen"></use></svg><svg role="img" aria-label="Illustration"><use href="#m-ill"></use></svg><svg role="img" aria-label="3D"><use href="#m-3d"></use></svg><svg role="img" aria-label="Awards"><use href="#m-awd"></use></svg></span></div>
           <div class="cvd-art" aria-hidden="true">
-            <img src="officer.webp" alt="Officer Carbon" width="712" height="484" loading="lazy" decoding="async">
+            <img src="officer.webp" alt="Officer Carbon" width="1122" height="1402" loading="lazy" decoding="async">
             <div class="cvd-bcw"><div class="cvd-cmd">&gt; RENDER "OFFICER CARBON" --BIN</div><svg class="bc" data-bc="RS-0001" preserveaspectratio="none"></svg><div class="cvd-no">* MR-0000 *</div></div>
           </div>
           <a class="cvd-b" href="#course" rel="noopener">READ THE FOUNDING RECORD</a>
@@ -1868,8 +1874,10 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     </div>
     <div class="reg">
       <div class="mk">REF MR-000 · FOUNDING RECORD</div>
-      <p class="lead" style="margin:12px 0 16px">The licence Carbon signed himself.</p>
-      <p class="body" style="max-width:48ch">$IMABOT is the proposed project token for File 000: the registry’s founding licence. Your own paper slip records a shift, not a token claim. Anyone can play under a nickname. If Carbon denies your application, compare the signature on your slip with the two on his.</p>
+      <p class="lead" style="margin:12px 0 16px">First machine licence.</p>
+      <p class="body" style="max-width:48ch">On opening day, the registry had one stamp, one printer and no licensed machines. Rule 01 required a licensed machine to issue a licence.</p>
+      <p class="body" style="max-width:48ch">A cat asleep on the printer stepped in the ink and left a pawprint in each signature box. The form required two signatures. It did not require two signatories or ask for a species.</p>
+      <p class="body" style="max-width:48ch">REG-00 printed FILE 000. Officer Carbon was entered as the first licensed machine. The same printer remains on duty.</p>
       <div class="mk" style="margin-top:18px;opacity:.7">APPLICANT: CARBON · REVIEWER: CARBON</div>
       <div class="crs-b">
         <a class="cta mk" href="#about" rel="noopener">MEET THE REVIEWER →</a>
@@ -1893,7 +1901,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     </div>
     <div class="reg">
       <p class="lead" style="margin-bottom:18px">End your shift.</p>
-      <p class="body" style="margin-bottom:24px">Check all three stamps, sign with a nickname and hand over the desk. REG-00 prints what you decided and Carbon’s reason for the ruling.</p>
+      <p class="body" style="margin-bottom:24px">File all three decisions before handover. A nickname is sufficient.</p>
       <div class="take mk">
         <div class="line"><span class="n">[A]</span><span data-log="0">One Last Page · Awaiting stamp</span></div>
         <div class="line"><span class="n">[B]</span><span data-log="1">The Late Passenger · Awaiting stamp</span></div>
@@ -1909,6 +1917,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
           <label><input type="radio" name="activeFile" value="1"><span>E-04</span></label>
           <label><input type="radio" name="activeFile" value="2"><span>V-02</span></label>
         </fieldset>
+        <p id="auditNotice" class="of-w" style="grid-column:1/-1" aria-live="polite" hidden>REVIEW SUBJECT: THE CLERK ON DUTY. Officer Carbon will rule on your application. The three stamps are entered as evidence.</p>
         <label class="of-f"><b>UNIT NAME </b><input name="name" autocomplete="name" placeholder="Guest Unit" maxlength="22"></label>
         <label class="of-f"><b>DESK </b><input name="contact" readonly value="Machine Registry"></label>
         <label class="of-f"><b>SHIFT </b><input name="company" readonly value="03:17 · Night shift"></label>
@@ -2010,14 +2019,14 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       <div class="case-t">
         <div class="mk"><b>REF </b><span>MACHINE REGISTRY / NIGHT SHIFT</span></div>
         <h2 class="case-h">One Last Page</h2>
-        <p class="body" style="max-width:44ch">Printer P-17 is scheduled for shutdown. Its last queued file is family_photo.jpg.</p>
+        <p class="body" style="max-width:44ch">At shutdown, one job remained in the queue: family_photo.jpg. One sheet was still in the tray.</p>
       </div>
       <div class="case-spec mk"><div><b>DESK </b><span>03:17 / Night shift</span></div><div><b>FILE </b><span>P-17</span></div><div><b>REVIEWER </b><span>Officer Carbon</span></div><div><b>PRESS </b><span>REG-00</span></div></div>
     </div>
     <div class="case-cols">
-      <div><b class="mk">[01] REPORT</b><p>Shutdown was approved before the last job arrived.</p></div>
+      <div><b class="mk">[01] REPORT</b><p>The job arrived after the shutdown order was signed.</p></div>
       <div><b class="mk">[02] RULE</b><p>Clear the queue before taking the unit offline.</p></div>
-      <div><b class="mk">[03] EXCEPTION</b><p>Look at the filename before you sign.</p></div>
+      <div><b class="mk">[03] EXCEPTION</b><p>Feed the last sheet and shut down after the photograph prints.</p></div>
     </div>
     <div class="case-foot"><button type="button" class="cta mk" data-stamp="0-0">CLEAR THE QUEUE</button><button type="button" class="cta mk" data-stamp="0-1">PRINT ONE LAST PAGE</button><button type="button" class="cta mk case-x2">BACK TO THE SHEET</button></div>
     <p class="body" data-file-state="0" aria-live="polite">Awaiting your stamp.</p><a class="case-next" href="#late-passenger"><span class="case-next-t">NEXT FILE · The Late Passenger →</span></a></div>
@@ -2033,12 +2042,12 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       <div class="case-t">
         <div class="mk"><b>REF </b><span>MACHINE REGISTRY / NIGHT SHIFT</span></div>
         <h2 class="case-h">The Late Passenger</h2>
-        <p class="body" style="max-width:44ch">The lift should leave now. Someone is five seconds away. The next car arrives in forty seconds.</p>
+        <p class="body" style="max-width:44ch">The doors are closing. A passenger is running from the far end of the hall.</p>
       </div>
       <div class="case-spec mk"><div><b>DESK </b><span>03:17 / Night shift</span></div><div><b>FILE </b><span>E-04</span></div><div><b>REVIEWER </b><span>Officer Carbon</span></div><div><b>PRESS </b><span>REG-00</span></div></div>
     </div>
     <div class="case-cols">
-      <div><b class="mk">[01] REPORT</b><p>A passenger is running toward the lift.</p></div>
+      <div><b class="mk">[01] REPORT</b><p>The passenger is five seconds away. The next car is due in forty.</p></div>
       <div><b class="mk">[02] RULE</b><p>The timetable calls for immediate departure.</p></div>
       <div><b class="mk">[03] EXCEPTION</b><p>A five-second hold would let them board.</p></div>
     </div>
@@ -2056,14 +2065,14 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       <div class="case-t">
         <div class="mk"><b>REF </b><span>MACHINE REGISTRY / NIGHT SHIFT</span></div>
         <h2 class="case-h">One Cent Short</h2>
-        <p class="body" style="max-width:44ch">The night janitor has counted the coins twice. The vending machine is one cent short of a coffee.</p>
+        <p class="body" style="max-width:44ch">The night cleaner counted the coins twice. The display still shows one cent due.</p>
       </div>
       <div class="case-spec mk"><div><b>DESK </b><span>03:17 / Night shift</span></div><div><b>FILE </b><span>V-02</span></div><div><b>REVIEWER </b><span>Officer Carbon</span></div><div><b>PRESS </b><span>REG-00</span></div></div>
     </div>
     <div class="case-cols">
-      <div><b class="mk">[01] REPORT</b><p>The balance on the machine is one cent short.</p></div>
-      <div><b class="mk">[02] RULE</b><p>The sales register must balance at handover.</p></div>
-      <div><b class="mk">[03] EXCEPTION</b><p>The janitor has been on duty all night.</p></div>
+      <div><b class="mk">[01] REPORT</b><p>The cleaner has been on duty all night.</p></div>
+      <div><b class="mk">[02] RULE</b><p>Return payment if the full price has not been received.</p></div>
+      <div><b class="mk">[03] EXCEPTION</b><p>Dispense one coffee. Record a one-cent shortfall.</p></div>
     </div>
     <div class="case-foot"><button type="button" class="cta mk" data-stamp="2-0">RETURN THE COINS</button><button type="button" class="cta mk" data-stamp="2-1">DISPENSE THE COFFEE</button><button type="button" class="cta mk case-x2">BACK TO THE SHEET</button></div>
     <p class="body" data-file-state="2" aria-live="polite">Awaiting your stamp.</p><a class="case-next" href="#contact" data-close=""><span class="case-next-t">END YOUR SHIFT →</span></a></div>
@@ -3631,7 +3640,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       return { y: Math.max(-48, Math.min(48, (r.top + r.height / 2 - vh / 2) * k)) };
     });
   });
-  var opv = document.querySelector('.op-v video');
+  var opv = document.querySelector('.op-v img');
   if(opv) plxAdd(opv, function(vh){
     var r = opv.parentElement.getBoundingClientRect();
     if(r.bottom < 0 || r.top > vh) return null;
@@ -4417,12 +4426,12 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     try{ nameIn.value = localStorage.getItem('rs-name') || ''; }catch(err){}
     /* the diagnosis corridor: once a visitor gives a name, the receipt at the end prints their face and diagnosis over their visit */
     var DXON = false; try{ DXON = localStorage.getItem('rs-dx-on') === '1'; }catch(err){}
-    function send(m){ m.rs = 'slip'; try{ frame.contentWindow.postMessage(m, '*'); }catch(err){} }
-    function guest(){ var ru = window.__lang === 'ru'; return { name: nameIn.value.trim() || (ru ? 'Гость' : 'Guest'), role: order ? (order.company || '') : (ru ? 'Гость листа' : 'Sheet visitor') }; }
+    function send(m){ m.rs = 'slip'; try{ frame.contentWindow.postMessage(m, location.origin); }catch(err){} }
+    function guest(){ var ru = window.__lang === 'ru'; return { name: (order && order.name) || nameIn.value.trim() || (ru ? 'Гость' : 'Guest'), role: order ? (order.company || '') : (ru ? 'Гость листа' : 'Sheet visitor') }; }
     var fpLock = null;
-    function full(){ var D = data(), g = guest(); D.t = Date.now(); if(started){ if(!fpLock) fpLock = D.fp; D.fp = fpLock; } sentLang = window.__lang; send({ ru: window.__lang === 'ru', visit: D, order: order, name: g.name, role: g.role, stamped: printed, face: DXON && !order }); }
+    function full(){ var D = data(), g = guest(); D.t = Date.now(); if(started){ if(!fpLock) fpLock = D.fp; D.fp = fpLock; } sentLang = window.__lang; send({ ru: window.__lang === 'ru', visit: order ? null : D, order: order, name: g.name, role: g.role, stamped: printed, face: DXON && !order }); }
     window.addEventListener('message', function(e){
-      if(e.source !== frame.contentWindow) return; var m = e.data || {};
+      if(e.source !== frame.contentWindow || e.origin !== location.origin) return; var m = e.data || {};
       if(m.rs === 'ready'){ ready = true; full(); }
       if(m.rs === 'size'){ var w = paper.clientWidth || 360; Hd = Math.round(w * m.h / m.w); frame.style.height = Hd + 'px'; vlSlot.style.minHeight = (Hd + 4) + 'px'; if(started) reach = Hd; if(printed) shown = Hd; }
     });
@@ -4432,6 +4441,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     function finish(){
       printed = true; send({ stamped: true }); if(window.__sfx) __sfx('stamp', 1); if(window.__ach) __ach('press');
       done.hidden = false; why.hidden = true;
+      done.querySelector('.vl-dh').hidden = done.querySelector('.vl-name').hidden = done.querySelector('.vl-opts').hidden = Boolean(order);
       var mb = document.querySelector('.vl-opt-m');
       if(mb && DXON && !order){ mb.dataset.mode = 'press'; var bb = mb.querySelector('b'), ss = mb.querySelector('span');
         bb.dataset.en = '✦ OPEN IN THE PRESS ↗'; bb.dataset.ru = '✦ ОТКРЫТЬ В ПРЕССЕ ↗'; ss.dataset.en = 'story · the board · 3 jokers'; ss.dataset.ru = 'сторис · доска почёта · 3 джокера';
@@ -4592,11 +4602,11 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
   /* ---- staff pass: the portrait video printed in red ink, a loupe for the real footage, a swing on the lanyard ---- */
   (function(){
     var pass = document.getElementById('pass'); if(!pass) return;
-    var card = pass.querySelector('.pass-card'), box = pass.querySelector('.op-v'), vid = box.querySelector('video'), cv = box.querySelector('.op-ht');
+    var card = pass.querySelector('.pass-card'), box = pass.querySelector('.op-v'), vid = box.querySelector('img'), cv = box.querySelector('.op-ht');
     if(window.__bc) window.__bc(pass.querySelector('.pass-bc svg'), 'RS-0001');
-    /* the footage is printed in one ink: shadows become red, highlights stay paper. No extra grain: the film has its own */
+    /* the portrait is printed in one ink: shadows become red and highlights stay paper */
     var SF = document.documentElement.classList.contains('sf'), ctx = cv.getContext('2d', { willReadFrequently: true }), N = SF ? 240 : 420, vis = false, last = 0, LR = [], LG = [], LB = [];
-    /* the canvas takes the box's own proportions and the square film is cropped to cover it, never squashed */
+    /* the canvas takes the box's own proportions and the portrait is cropped to cover it, never squashed */
     var NH = N, cX = 0, cY = 0, cW = 1, cH = 1;
     function fit(){
       var b = box.getBoundingClientRect(); if(!b.width || !b.height) return;
@@ -4609,15 +4619,15 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     function frame(t){
       if(!vis) return;
       requestAnimationFrame(frame);
-      if(t - last < (SF ? 80 : 40) || vid.readyState < 2) return; last = t;
-      var vw = vid.videoWidth || 1, vh = vid.videoHeight || 1, ar = N / NH;
-      if(vw / vh > ar){ cH = vh; cW = vh * ar; cX = (vw - cW) / 2; cY = 0; } else { cW = vw; cH = vw / ar; cX = 0; cY = (vh - cH) / 2; }
+      if(t - last < (SF ? 80 : 40) || !vid.naturalWidth) return; last = t;
+      var vw = vid.naturalWidth, vh = vid.naturalHeight, ar = N / NH;
+      if(vw / vh > ar){ cH = vh; cW = vh * ar; cX = (vw - cW) / 2; cY = 0; } else { cW = vw; cH = vw / ar; cX = 0; cY = (vh - cH) * .68; }
       try{ ctx.drawImage(vid, cX, cY, cW, cH, 0, 0, N, NH); var im = ctx.getImageData(0, 0, N, NH), px = im.data; }catch(err){ return; }
       for(var k = 0; k < px.length; k += 4){ var g = (px[k] * 77 + px[k + 1] * 151 + px[k + 2] * 28) >> 8; px[k] = LR[g]; px[k + 1] = LG[g]; px[k + 2] = LB[g]; }
       ctx.putImageData(im, 0, 0);
       heat();
     }
-    /* thermochromic ink: a warm touch clears the red print and the real footage shows through, then the ink slowly sets again */
+    /* thermochromic ink: a warm touch clears the red print and the original portrait shows through, then the ink slowly sets again */
     var hc = document.createElement('canvas'), hx = hc.getContext('2d'), HN = 64, warm = 0, lastP = null;
     hc.width = hc.height = HN;
     function blob(fx, fy, a){
@@ -4629,21 +4639,23 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       if(lastP){ var dx = fx - lastP[0], dy = fy - lastP[1], d = Math.hypot(dx, dy), n = Math.min(12, Math.ceil(d / .025)); for(var i = 1; i <= n; i++) blob(lastP[0] + dx * i / n, lastP[1] + dy * i / n, .3); }
       else blob(fx, fy, .3);
       lastP = [fx, fy]; warm = 90; box.classList.add('hot');
-      if(!vis) return; if(vid.readyState < 2) heat();
+      
     }
     function heat(){
       if(warm <= 0) return; warm--;
       hx.globalCompositeOperation = 'destination-out'; hx.fillStyle = 'rgba(0,0,0,.028)'; hx.fillRect(0, 0, HN, HN); hx.globalCompositeOperation = 'source-over';
       ctx.globalCompositeOperation = 'destination-out'; ctx.drawImage(hc, 0, 0, N, NH); ctx.globalCompositeOperation = 'source-over';
     }
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    /* the film is started by hand as well: iPhone can hold back muted autoplay until the first gesture, so every early touch or scroll nudges it */
-    vid.muted = true; vid.setAttribute('muted', ''); vid.playsInline = true;
-    function go(){ if(vid.paused && vis){ var pr = vid.play(); if(pr && pr.catch) pr.catch(function(){}); } }
-    ['touchstart', 'pointerdown', 'scroll', 'keydown'].forEach(function(ev){ addEventListener(ev, go, { passive: true }); });
-    vid.addEventListener('canplay', go); document.addEventListener('visibilitychange', function(){ if(!document.hidden) go(); });
-    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ vis = es[0].isIntersecting; if(vis){ go(); requestAnimationFrame(frame); } }).observe(box);
-    else { vis = true; go(); requestAnimationFrame(frame); }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function(entries){
+        var visible = entries[0].isIntersecting;
+        if (visible && !vis) requestAnimationFrame(frame);
+        vis = visible;
+      }).observe(box);
+    } else {
+      vis = true;
+      requestAnimationFrame(frame);
+    }
     /* loupe + face control */
     var hold = 0, done = false;
     function stamp(){ if(done) return; done = true; pass.classList.add('ok'); if(window.__ach) __ach('face'); }
@@ -4660,6 +4672,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
     });
     box.addEventListener('pointerleave', function(){ lastP = null; if(hold){ clearTimeout(hold); hold = 0; } });
     box.addEventListener('click', function(e){ if(e.pointerType === 'touch' || window.matchMedia('(hover: none)').matches) stamp(); });
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     /* the pass hangs on its strap and swings toward the cursor, then settles */
     if(reduce || !window.matchMedia('(hover: hover)').matches) return;
     var tx = 0, ty = 0, rx = 0, ry = 0, vx = 0, vy = 0, run = false;
@@ -4896,7 +4909,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
 
   /* ---- process: pick a stage, see what happens there and where it was done ---- */
   (function(){
-    var ST = [{"t": "Intake", "d": "Take the stamp from Carbon. Use your nickname or sign in as Guest Unit.", "g": "A shift under your name.", "s": "03:17 \u00b7 The intake desk opens.", "ru": {"t": "Intake", "d": "Take the stamp from Carbon. Use your nickname or sign in as Guest Unit.", "g": "A shift under your name.", "s": "03:17 \u00b7 The intake desk opens."}}, {"t": "Inspect", "d": "Open the three case sheets. Read the instruction and the reason to bend it.", "g": "One concrete choice per case.", "s": "P-17 \u00b7 family_photo.jpg is still in the queue.", "ru": {"t": "Inspect", "d": "Open the three case sheets. Read the instruction and the reason to bend it.", "g": "One concrete choice per case.", "s": "P-17 \u00b7 family_photo.jpg is still in the queue."}}, {"t": "Stamp", "d": "Follow the rule or grant an exception. Reopen a file to change your stamp before handover.", "g": "Three decisions in the desk log.", "s": "E-04 \u00b7 A five-second hold.", "ru": {"t": "Stamp", "d": "Follow the rule or grant an exception. Reopen a file to change your stamp before handover.", "g": "Three decisions in the desk log.", "s": "E-04 \u00b7 A five-second hold."}}, {"t": "Handover", "d": "End the shift. REG-00 prints the verdict and its evidence.", "g": "A signed PNG receipt.", "s": "Zero exceptions: certified. One: review. Two or three: denied.", "ru": {"t": "Handover", "d": "End the shift. REG-00 prints the verdict and its evidence.", "g": "A signed PNG receipt.", "s": "Zero exceptions: certified. One: review. Two or three: denied."}}];
+    var ST = [{"t": "Intake", "d": "Take the stamp from Carbon. Use your nickname or sign in as Guest Unit.", "g": "A shift under your name.", "s": "03:17 \u00b7 The intake desk opens.", "ru": {"t": "Intake", "d": "Take the stamp from Carbon. Use your nickname or sign in as Guest Unit.", "g": "A shift under your name.", "s": "03:17 \u00b7 The intake desk opens."}}, {"t": "Inspect", "d": "Open the three case sheets. Read the instruction and the reason to bend it.", "g": "One concrete choice per case.", "s": "P-17 \u00b7 family_photo.jpg is still in the queue.", "ru": {"t": "Inspect", "d": "Open the three case sheets. Read the instruction and the reason to bend it.", "g": "One concrete choice per case.", "s": "P-17 \u00b7 family_photo.jpg is still in the queue."}}, {"t": "Stamp", "d": "Follow the rule or grant an exception. Reopen a file to change your stamp before handover.", "g": "Three decisions in the desk log.", "s": "E-04 \u00b7 A five-second hold.", "ru": {"t": "Stamp", "d": "Follow the rule or grant an exception. Reopen a file to change your stamp before handover.", "g": "Three decisions in the desk log.", "s": "E-04 \u00b7 A five-second hold."}}, {"t": "Handover", "d": "End the shift. REG-00 prints the verdict and its evidence.", "g": "A signed PNG receipt.", "s": "All three decisions must be filed.", "ru": {"t": "Handover", "d": "End the shift. REG-00 prints the verdict and its evidence.", "g": "A signed PNG receipt.", "s": "All three decisions must be filed."}}];
     var br = document.querySelectorAll('.flow .br'), tabs = document.querySelectorAll('.stg button'), stp = document.querySelector('.stp');
     if(!stp) return;
     var cur = -1, auto = 0;
@@ -5058,7 +5071,7 @@ html:not(.lite) #awards{margin-top:-100vh;position:relative;z-index:2;background
       if(location.hash.length > 1 && document.getElementById('case-' + location.hash.slice(1))){
         try{ history.replaceState(null, '', location.pathname + location.search); }catch(err){}
       }
-      if(toHash){ var t = document.querySelector(toHash); if(t){ if(lenis) lenis.scrollTo(t, { offset: -56, duration: 1.4 }); else t.scrollIntoView(); } }
+      if(toHash){ history.replaceState(null, '', location.pathname + location.search + toHash); var t = document.querySelector(toHash); if(t){ if(lenis) lenis.scrollTo(t, { offset: -56, duration: 1.4 }); else t.scrollIntoView(); } }
     }
     function route(){
       var id = location.hash.slice(1);

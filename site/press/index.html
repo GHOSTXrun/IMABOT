@@ -932,9 +932,10 @@ var HMS = [['YOU LOOK GREAT TODAY. THE PRESS NOTICED', 'ТЫ СЕГОДНЯ ПР
   }
   function paint(name, g, art){
     var role = rl.value.trim() || L('visitor'), now = new Date(), items = Object.keys(on);
+
     var artH = ROWS * CH;
     var vh = VIS ? 120 + (VIS.items && VIS.items.length ? 36 + Math.min(6, VIS.items.length) * 28 : 0) + ((VIS.stats || []).length + 2) * 30 : 0;
-    var oh = ORD && ORD.registry ? 276 : ORD ? 150 + (ORD.company ? 30 : 0) : 0;
+    var oh = ORD && !ORD.registry ? 150 + (ORD.company ? 30 : 0) : 0;
     cv.height = H;
     c.clearRect(0, 0, W, H);
     var top = edge(g.tear, 26, -1, W), bot = edge(g.tear ^ 0x5bd1e995, H - 26, 1, W);
@@ -946,9 +947,41 @@ var HMS = [['YOU LOOK GREAT TODAY. THE PRESS NOTICED', 'ТЫ СЕГОДНЯ ПР
     for(var b2 = 0; b2 < 3; b2++){ var bx = 60 + GR() * (W - 120); c.fillStyle = 'rgba(40,30,25,' + (.018 + GR() * .02) + ')'; c.fillRect(bx, 0, 2 + GR() * 5, H); }
     var sh = c.createLinearGradient(0, 0, W, 0); sh.addColorStop(0, 'rgba(60,45,35,.07)'); sh.addColorStop(.06, 'rgba(60,45,35,0)'); sh.addColorStop(.94, 'rgba(60,45,35,0)'); sh.addColorStop(1, 'rgba(60,45,35,.07)'); c.fillStyle = sh; c.fillRect(0, 0, W, H);
     c.fillStyle = TH; var y = 88;
-    t(ORD && ORD.registry ? 'REG-00' : 'RS PRESS', W / 2, y, 44, 700, 'center', '"Martian Mono", monospace'); y += 36;
+    if (ORD && ORD.registry) {
+      t('REG-00', W / 2, y, 44, 700, 'center'); y += 36;
+      t('MACHINE REGISTRY / HANDOVER RECEIPT', W / 2, y, 20, 500, 'center'); y += 38;
+      dash(y); y += 36;
+      t('REVIEW SUBJECT', 44, y, 18, 500); y += 28;
+      t(ORD.name, 44, y, 23, 500); y += 32;
+      t('RECORD / ' + ORD.no, 44, y, 18); y += 36;
+      t(ORD.verdict, 44, y, 27, 700); y += 34;
+      var exceptions = ORD.count ?? (ORD.no.match(/1/g) || []).length;
+      t('EXCEPTIONS / ' + exceptions + ' OF 3', 44, y, 20); y += 30;
+      dash(y); y += 34;
+      ORD.lines.forEach(function(line){ t(line, 44, y, 19); y += 28; });
+      y += 16;
+      t('EVIDENCE', 44, y, 19, 700); y += 28;
+      var evidence = [].concat(ORD.evidence || []);
+      if (!exceptions) evidence = ['All three orders followed. The coffee went cold.', 'The paperwork was complete.'];
+      c.font = '19px "DM Mono", monospace';
+      evidence.forEach(function(line){
+        var row = '';
+        line.split(' ').forEach(function(word){
+          var next = row ? row + ' ' + word : word;
+          if (row && c.measureText(next).width > W - 88) { t(row, 44, y, 19); y += 26; row = word; }
+          else row = next;
+        });
+        t(row, 44, y, 19); y += 32;
+      });
+      if (exceptions === 1) { t('REFERRED FOR REVIEW', 44, y, 18); y += 32; }
+      dash(y); y += 34;
+      t('SIGNED / OFFICER CARBON', 44, y, 20, 500);
+      c.restore();
+      return y;
+    }
+    t('RS PRESS', W / 2, y, 44, 700, 'center', '"Martian Mono", monospace'); y += 36;
     t(L('sub1'), W / 2, y, 18, 400, 'center'); y += 24;
-    t(ORD && ORD.registry ? 'PLATE 04 · MACHINE REGISTRY' : 'PLATE 04 · SEIFRINAT.COM', W / 2, y, 18, 400, 'center'); y += 40;
+    t('PLATE 04 · SEIFRINAT.COM', W / 2, y, 18, 400, 'center'); y += 40;
     t(now.toISOString().slice(0, 10).split('-').reverse().join('/'), 44, y, 19); t(now.toTimeString().slice(0, 5), W - 44, y, 19, 400, 'right'); y += 18; dash(y); y += 34;
     t(L('iss'), W / 2, y, 18, 400, 'center'); y += 46;
     c.font = '500 ' + (name.length > 14 ? 32 : 42) + 'px "Martian Mono", monospace'; c.textAlign = 'center'; c.fillText(name.toUpperCase(), W / 2, y); c.textAlign = 'left'; y += 32;
@@ -962,12 +995,7 @@ var HMS = [['YOU LOOK GREAT TODAY. THE PRESS NOTICED', 'ТЫ СЕГОДНЯ ПР
     /* the QC log: a top-20 shooter gets the rank on the slip, Nº1 gets the best-shot plate */
     var QR = 0, QB = 0; if(!ORD){ try{ QR = parseInt(localStorage.getItem('rs-qc-rank') || '0', 10) || 0; QB = parseInt(localStorage.getItem('rs-qc-best') || '0', 10) || 0; }catch(e){} }
     if(QR){ y -= 4; t(RU ? 'QC ЛОГ' : 'QC LOG', 44, y, 20); t(QR === 1 ? (RU ? '№1 · ЛУЧШИЙ ВЫСТРЕЛ' : '№1 · BEST SHOT') : pad(QR) + ' / 20', W - 44, y, 20, QR === 1 ? 500 : 400, 'right'); y += 34; }
-    if(ORD && ORD.registry){
-      dash(y-12); y+=20; t('MACHINE REGISTRY / SIGNED SHIFT',44,y,22,500);y+=38;
-      t(ORD.verdict,44,y,25,500);y+=36;
-      ORD.lines.forEach(function(line){t(line,44,y,17);y+=26;});
-      t(ORD.evidence,44,y,16);y+=32;t('SIGNED / OFFICER CARBON',44,y,18,500);y+=35;
-    } else if(ORD){
+    if(ORD){
       dash(y - 10); y += 30; t(L('order'), W / 2, y, 18, 500, 'center'); y += 14; dash(y); y += 34;
       t(L('ono'), 44, y, 20); t(ORD.no, W - 44, y, 20, 500, 'right'); y += 30;
       t(L('req'), 44, y, 19); t(kindL(ORD.kind), W - 44, y, 19, 400, 'right'); y += 30;
@@ -1143,6 +1171,7 @@ var HMS = [['YOU LOOK GREAT TODAY. THE PRESS NOTICED', 'ТЫ СЕГОДНЯ ПР
   pinCk.addEventListener('change', function(){ if(pinCk.checked) pin(); else unpin(); });
   saveB.onclick = function(){ var TR = { а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'h',ц:'ts',ч:'ch',ш:'sh',щ:'sch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya' };
     var fn = 'rs-slip-' + ((nm.value.trim() || 'slip').toLowerCase().replace(/[а-яё]/g, function(ch){ return TR[ch]; }).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'slip').replace(/^-|-$/g, '') + '.png';
+    if (ORD && ORD.registry) fn = 'imabot-' + ORD.no.toLowerCase() + '.png';
     cv.toBlob(function(bl){ if(!bl) return; var u = URL.createObjectURL(bl), a = document.createElement('a'); a.download = fn; a.href = u; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(u); }, 4000); }, 'image/png'); };
   var faceB = document.getElementById('faceB');
   document.getElementById('ph').addEventListener('change', function(e){ var f = e.target.files && e.target.files[0]; if(!f) return; var im = new Image(); im.onload = function(){ photo = im; faceOn = false; faceB.setAttribute('aria-pressed', 'false'); retract(); }; im.src = URL.createObjectURL(f); });
@@ -1248,9 +1277,9 @@ var HMS = [['YOU LOOK GREAT TODAY. THE PRESS NOTICED', 'ТЫ СЕГОДНЯ ПР
   /* embedded: the sheet sends the visit, the order, the name and the language; the press draws and reports the paper's height */
   if(location.hash === '#embed' && window.parent !== window){
     VIS = null; ORD = null;
-    var post = function(m){ try{ parent.postMessage(m, '*'); }catch(e){} };
+    var post = function(m){ try{ parent.postMessage(m, location.origin); }catch(e){} };
     window.addEventListener('message', function(e){
-      if(e.source !== parent) return; var m = e.data || {}; if(m.rs !== 'slip') return;
+      if(e.source !== parent || e.origin !== location.origin) return; var m = e.data || {}; if(m.rs !== 'slip') return;
       if('ru' in m && m.ru !== RU){ RU = m.ru; lang(); }
       if('visit' in m) VIS = m.visit;
       if('order' in m) ORD = m.order;

@@ -2,9 +2,9 @@
   'use strict';
   const key = 'machine-registry-shift-v1';
   const cases = [
-    { id: 'one-last-page', code: 'P-17', title: 'One Last Page', choices: ['Clear the queue', 'Print one last page'], evidence: 'You saved the family photo.' },
-    { id: 'late-passenger', code: 'E-04', title: 'The Late Passenger', choices: ['Close the doors', 'Hold for five seconds'], evidence: 'You held the lift for a stranger.' },
-    { id: 'one-cent-short', code: 'V-02', title: 'One Cent Short', choices: ['Return the coins', 'Dispense the coffee'], evidence: 'You let a missing cent slide.' }
+    { id: 'one-last-page', code: 'P-17', title: 'One Last Page', choices: ['Clear the queue', 'Print one last page'], evidence: 'The shutdown order was held until family_photo.jpg printed.' },
+    { id: 'late-passenger', code: 'E-04', title: 'The Late Passenger', choices: ['Close the doors', 'Hold for five seconds'], evidence: 'The doors were held five seconds. The passenger boarded.' },
+    { id: 'one-cent-short', code: 'V-02', title: 'One Cent Short', choices: ['Return the coins', 'Dispense the coffee'], evidence: 'Coffee was issued to the night cleaner with one cent unpaid.' }
   ];
   const $ = selector => document.querySelector(selector);
   const form = $('#orderForm');
@@ -32,23 +32,25 @@
   let shift = load();
   const persist = () => put(key, JSON.stringify(shift));
   function receipt() {
-    const first = shift.picks.indexOf(1);
     const count = shift.picks.filter(p => p === 1).length;
     return {
       registry:true, t:Date.now(), name:shift.name || 'Guest Unit', company:'Machine Registry', kind:'Other',
       no:'MR-' + shift.picks.join(''), verdict:['MACHINE CERTIFIED','HUMAN SUSPECTED','REGISTRATION DENIED','REGISTRATION DENIED'][count],
       lines:cases.map((entry,i) => entry.code + ' / ' + entry.choices[shift.picks[i]]),
-      evidence:first < 0 ? 'No exceptions. The coffee went cold.' : cases[first].code + ' / ' + cases[first].evidence
+      count,
+      evidence: cases.flatMap((entry, i) => shift.picks[i] === 1 ? [entry.code + ' / ' + entry.evidence] : [])
     };
   }
   function signed() {
     const cached = parse('rs-order');
-    if (cached && cached.registry && cached.no === 'MR-' + shift.picks.join('') && cached.name === shift.name) return cached;
+    if (cached && cached.registry && Array.isArray(cached.evidence) && cached.no === 'MR-' + shift.picks.join('') && cached.name === shift.name) return cached;
     const result = receipt();
     put('rs-order', JSON.stringify(result));
     return result;
   }
   function render() {
+    const complete = !shift.picks.includes(null);
+    $('#auditNotice').hidden = !complete;
     const log = cases.map((entry,i) => {
       const pick = shift.picks[i];
       const label = pick === null ? 'Awaiting stamp' : entry.choices[pick];
@@ -98,7 +100,7 @@
     if (i !== -1) { message.textContent = cases[i].code + ' needs your stamp.'; location.hash = cases[i].id; return; }
     shift.name = (unit.value.trim() || get('rs-name') || 'Guest Unit').slice(0,22);
     unit.value = shift.name; shift.started = shift.done = true; persist();
-    put('rs-name', shift.name); put('rs-order', JSON.stringify(receipt())); render(); print();
+    put('rs-name', shift.name); signed(); render(); print();
   });
   reprint.addEventListener('click', print);
   reset.addEventListener('click', () => {
